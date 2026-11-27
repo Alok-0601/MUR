@@ -1,0 +1,26 @@
+{
+  "trial_id": "speaker06_hard_03",
+  "speaker": "speaker06",
+  "trial_type": "hard",
+  "vad_onset_ms": 3289.0,
+  "vad_offset_ms": 4889.0,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "hmm par rukiye kitna fine lagega",
+  "stt_events": [
+    {
+      "time_ms": 3569.0,
+      "text": "hmm",
+      "is_final": false
+    },
+    {
+      "time_ms": 3989.0,
+      "text": "hmm par rukiye",
+      "is_final": false
+    },
+    {
+      "time_ms": 4489.0,
+      "text": "hmm par rukiye kitna fine lagega",
+      "is_final": true
+    }
+  ]
+}

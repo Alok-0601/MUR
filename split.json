@@ -1,0 +1,7 @@
+{
+  "dev_speakers": ["cv_speaker_16"],
+  "test_speakers": ["cv_speaker_17"],
+  "corpus": "Mozilla Common Voice Hindi",
+  "license": "CC0-1.0",
+  "note": "Strictly speaker-disjoint split. Zero speaker leakage between dev and test."
+}

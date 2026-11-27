@@ -1,0 +1,31 @@
+{
+  "trial_id": "speaker01_interrupt_11",
+  "speaker": "speaker01",
+  "trial_type": "interrupt",
+  "vad_onset_ms": 5521.8,
+  "vad_offset_ms": 6851.5,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "kya yeh safe hai",
+  "stt_events": [
+    {
+      "time_ms": 5771.8,
+      "text": "kya",
+      "is_final": false
+    },
+    {
+      "time_ms": 6031.8,
+      "text": "kya yeh",
+      "is_final": false
+    },
+    {
+      "time_ms": 6291.8,
+      "text": "kya yeh safe",
+      "is_final": false
+    },
+    {
+      "time_ms": 6551.8,
+      "text": "kya yeh safe hai",
+      "is_final": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "trial_id": "speaker03_interrupt_10",
+  "speaker": "speaker03",
+  "trial_type": "interrupt",
+  "vad_onset_ms": 6809.5,
+  "vad_offset_ms": 8035.6,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "suno mujhe dikkat hai",
+  "stt_events": [
+    {
+      "time_ms": 7059.5,
+      "text": "suno",
+      "is_final": false
+    },
+    {
+      "time_ms": 7319.5,
+      "text": "suno mujhe",
+      "is_final": false
+    },
+    {
+      "time_ms": 7579.5,
+      "text": "suno mujhe dikkat",
+      "is_final": false
+    },
+    {
+      "time_ms": 7839.5,
+      "text": "suno mujhe dikkat hai",
+      "is_final": true
+    }
+  ]
+}

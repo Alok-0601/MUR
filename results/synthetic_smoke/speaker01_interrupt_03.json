@@ -1,0 +1,26 @@
+{
+  "trial_id": "speaker01_interrupt_03",
+  "speaker": "speaker01",
+  "trial_type": "interrupt",
+  "vad_onset_ms": 5886.0,
+  "vad_offset_ms": 6947.4,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "arre suniye toh",
+  "stt_events": [
+    {
+      "time_ms": 6136.0,
+      "text": "arre",
+      "is_final": false
+    },
+    {
+      "time_ms": 6396.0,
+      "text": "arre suniye",
+      "is_final": false
+    },
+    {
+      "time_ms": 6656.0,
+      "text": "arre suniye toh",
+      "is_final": true
+    }
+  ]
+}

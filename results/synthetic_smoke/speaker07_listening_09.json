@@ -1,0 +1,21 @@
+{
+  "trial_id": "speaker07_listening_09",
+  "speaker": "speaker07",
+  "trial_type": "listening",
+  "vad_onset_ms": 6883.4,
+  "vad_offset_ms": 7413.2,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "achha theek",
+  "stt_events": [
+    {
+      "time_ms": 7163.384056129356,
+      "text": "achha theek",
+      "is_final": false
+    },
+    {
+      "time_ms": 7533.157115595527,
+      "text": "achha theek",
+      "is_final": true
+    }
+  ]
+}

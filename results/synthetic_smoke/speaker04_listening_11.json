@@ -1,0 +1,21 @@
+{
+  "trial_id": "speaker04_listening_11",
+  "speaker": "speaker04",
+  "trial_type": "listening",
+  "vad_onset_ms": 6214.0,
+  "vad_offset_ms": 6890.0,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "theek",
+  "stt_events": [
+    {
+      "time_ms": 6493.977514448367,
+      "text": "theek",
+      "is_final": false
+    },
+    {
+      "time_ms": 7010.026572881345,
+      "text": "theek",
+      "is_final": true
+    }
+  ]
+}

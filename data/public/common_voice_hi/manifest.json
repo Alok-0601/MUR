@@ -1,0 +1,213 @@
+{
+  "corpus_metadata": {
+    "corpus_name": "Mozilla Common Voice (Hindi)",
+    "official_url": "https://commonvoice.mozilla.org/hi",
+    "dataset_repository": "https://huggingface.co/datasets/MatrixSpeechAI/Common_voice_hindi_denoised",
+    "license": "CC0-1.0 (Public Domain Dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "terms_url": "https://commonvoice.mozilla.org/en/terms",
+    "provenance_policy": "Strictly verified public speech only. Zero synthesized, TTS, or fabricated audio clips."
+  },
+  "total_verified_clips": 18,
+  "backchannel_status": "NONE_IN_SOURCE: Mozilla Common Voice Hindi contains zero standalone conversational backchannels. No synthesized replacements are included.",
+  "clips": [
+    {
+      "clip_id": "cv_hi_1607",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "जब मैं छोटा था मैं हमेशा जल्दी सोकर उठा करता था।",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_1607.wav",
+      "sha256": "87e024b011b27d0ecf33b46798977473a1d02af60cef77e2f9b0d123187608a1",
+      "duration_sec": 4.536,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_1608",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "मुझे इस लड़की से नफ़रत है।",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_1608.wav",
+      "sha256": "bda85634619501d86559bc927846e79bbda181f68092c1873e22057436103774",
+      "duration_sec": 3.648,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_1609",
+      "source_speaker_id": "cv_speaker_17",
+      "original_transcript": "चाय-वाय कुछ लेंगी आप?",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_1609.wav",
+      "sha256": "e3e76b89adbf76cc026d3c66e267ca7a85c2a82986f2660ada15d4fd1f5adcff",
+      "duration_sec": 4.704,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_4556",
+      "source_speaker_id": "cv_speaker_17",
+      "original_transcript": "कांस्टेबल बन मनोज बाजपेयी दिखा रहे हैं 'तांडव'",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_4556.wav",
+      "sha256": "04a4a3e9fe3ca1d5862ee1a597601d81bcd727e1eaa228857d76b8b71e2ac209",
+      "duration_sec": 7.92,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_4557",
+      "source_speaker_id": "cv_speaker_17",
+      "original_transcript": "वह चाय पी रहा है।",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_4557.wav",
+      "sha256": "365bc17811c3d309585cebdcd3d9dd40dfa28ec5e4d66aac1c38617bff660721",
+      "duration_sec": 4.344,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_4558",
+      "source_speaker_id": "cv_speaker_17",
+      "original_transcript": "अब मच्छरों को मारेंगे मच्छर...",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_4558.wav",
+      "sha256": "d9afa23e466120599bf522c95a07f37eb3fad8fc0d710cfd13578e1c32519058",
+      "duration_sec": 5.016,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_5421",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "तुम्हारे पास तीन महीने बचे हैं।",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_5421.wav",
+      "sha256": "c856f6e2d043b4b0c831cafcc8626838e89ee5546d336ea1e20bbbfc63933ba6",
+      "duration_sec": 4.296,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_5423",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "बाईं ओर को एक गुप्त रास्ता है।",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_5423.wav",
+      "sha256": "ce4a90700311eb34ba8e622bd5bed105065efa8efb5a15859d539d1c7b6f112c",
+      "duration_sec": 3.816,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_5424",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "यह स्याही सबसे अच्छी है।",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_5424.wav",
+      "sha256": "e6c999f51a61c67ca2a3f0e61036236862cee41597c8d0c5b021b3c718091831",
+      "duration_sec": 2.952,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_5425",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "डब्बा इतना भारी था कि मैं उसे हिला नहीं सका।",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_5425.wav",
+      "sha256": "2f788dd1c71f4d8b5304a86e19d9b6b438622ea51a45c0775e3711da41c1f500",
+      "duration_sec": 3.96,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_5426",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "वे कुछ करते क्यों नहीं?",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_5426.wav",
+      "sha256": "9d25390136296f6fe85b86c4311dc1fa622cb624f51551a9a7b4c147e2315be5",
+      "duration_sec": 3.264,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_5427",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "मैं पूरी रात रोई।",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_5427.wav",
+      "sha256": "30f0c24104771435e4764524195f9e12ffeb2b9122376c5f0fcc5dd0f80ad4fb",
+      "duration_sec": 3.408,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_5428",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "तुम गलत मंज़िल पर हो।",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_5428.wav",
+      "sha256": "e7f889c5492d0b39c9f816cc598194e47d245a5edaff65f86e8696e07d8f3e9d",
+      "duration_sec": 2.952,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_5429",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "आभा ने राठौड़ से जेल में मुलाकात की",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_5429.wav",
+      "sha256": "a4b383c84c47f1c19dc9b171dcdd5472da2872a1712130fbb19da798647fe770",
+      "duration_sec": 4.296,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_5430",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "उसने हमसे बहुत देर तक इंतेज़ार करवाया।",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_5430.wav",
+      "sha256": "3d0441f7888ab9c2cb226be1ff6c00030a42cb34f94465678376dab7a6eb6e84",
+      "duration_sec": 3.648,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_5431",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "बाएं मुड़ो और तुम्हें एक कैफ़े मिलेगा।",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_5431.wav",
+      "sha256": "65c5aa2f4c7c6541262f464d02033cc21905dc11d36b05c9c03c4dd29774b271",
+      "duration_sec": 4.464,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_5432",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "तुम्हारी साईकल मेरी साईकल जैसी है।",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_5432.wav",
+      "sha256": "8b4c005befe2d322cd01936f5264b78d81c3fa7dea61efde98bf8495dc1ea4b3",
+      "duration_sec": 3.48,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    },
+    {
+      "clip_id": "cv_hi_5433",
+      "source_speaker_id": "cv_speaker_16",
+      "original_transcript": "उसने मेरे खिलाफ़ हथियार उठाया।",
+      "local_path": "data\\public\\common_voice_hi\\cv_hi_5433.wav",
+      "sha256": "fb1dfd03d0fb4b135b4653800693a6a783af88c5e842e1848ba2d8d6cec072c4",
+      "duration_sec": 3.528,
+      "sample_rate": 16000,
+      "license": "CC0-1.0",
+      "provenance": "verified_mozilla_common_voice"
+    }
+  ]
+}

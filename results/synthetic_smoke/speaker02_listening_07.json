@@ -1,0 +1,21 @@
+{
+  "trial_id": "speaker02_listening_07",
+  "speaker": "speaker02",
+  "trial_type": "listening",
+  "vad_onset_ms": 6213.0,
+  "vad_offset_ms": 7042.2,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "haanji",
+  "stt_events": [
+    {
+      "time_ms": 6493.009298495987,
+      "text": "haanji",
+      "is_final": false
+    },
+    {
+      "time_ms": 7162.2414989780045,
+      "text": "haanji",
+      "is_final": true
+    }
+  ]
+}

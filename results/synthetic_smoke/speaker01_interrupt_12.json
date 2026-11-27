@@ -1,0 +1,46 @@
+{
+  "trial_id": "speaker01_interrupt_12",
+  "speaker": "speaker01",
+  "trial_type": "interrupt",
+  "vad_onset_ms": 4918.3,
+  "vad_offset_ms": 7052.7,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "dusre tareeqe se pay kar sakte hain",
+  "stt_events": [
+    {
+      "time_ms": 5168.3,
+      "text": "dusre",
+      "is_final": false
+    },
+    {
+      "time_ms": 5428.3,
+      "text": "dusre tareeqe",
+      "is_final": false
+    },
+    {
+      "time_ms": 5688.3,
+      "text": "dusre tareeqe se",
+      "is_final": false
+    },
+    {
+      "time_ms": 5948.3,
+      "text": "dusre tareeqe se pay",
+      "is_final": false
+    },
+    {
+      "time_ms": 6208.3,
+      "text": "dusre tareeqe se pay kar",
+      "is_final": false
+    },
+    {
+      "time_ms": 6468.3,
+      "text": "dusre tareeqe se pay kar sakte",
+      "is_final": false
+    },
+    {
+      "time_ms": 6728.3,
+      "text": "dusre tareeqe se pay kar sakte hain",
+      "is_final": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "trial_id": "speaker03_interrupt_09",
+  "speaker": "speaker03",
+  "trial_type": "interrupt",
+  "vad_onset_ms": 3509.1,
+  "vad_offset_ms": 4457.7,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "ek minute ruko",
+  "stt_events": [
+    {
+      "time_ms": 3759.1,
+      "text": "ek",
+      "is_final": false
+    },
+    {
+      "time_ms": 4019.1,
+      "text": "ek minute",
+      "is_final": false
+    },
+    {
+      "time_ms": 4279.1,
+      "text": "ek minute ruko",
+      "is_final": true
+    }
+  ]
+}

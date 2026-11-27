@@ -1,0 +1,26 @@
+{
+  "trial_id": "speaker06_interrupt_04",
+  "speaker": "speaker06",
+  "trial_type": "interrupt",
+  "vad_onset_ms": 5413.3,
+  "vad_offset_ms": 6433.6,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "kitna amount hai",
+  "stt_events": [
+    {
+      "time_ms": 5663.3,
+      "text": "kitna",
+      "is_final": false
+    },
+    {
+      "time_ms": 5923.3,
+      "text": "kitna amount",
+      "is_final": false
+    },
+    {
+      "time_ms": 6183.3,
+      "text": "kitna amount hai",
+      "is_final": true
+    }
+  ]
+}

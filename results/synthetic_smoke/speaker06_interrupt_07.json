@@ -1,0 +1,21 @@
+{
+  "trial_id": "speaker06_interrupt_07",
+  "speaker": "speaker06",
+  "trial_type": "interrupt",
+  "vad_onset_ms": 6451.5,
+  "vad_offset_ms": 7293.1,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "ruk jao",
+  "stt_events": [
+    {
+      "time_ms": 6701.5,
+      "text": "ruk",
+      "is_final": false
+    },
+    {
+      "time_ms": 6961.5,
+      "text": "ruk jao",
+      "is_final": true
+    }
+  ]
+}

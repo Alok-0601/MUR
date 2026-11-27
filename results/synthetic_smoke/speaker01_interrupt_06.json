@@ -1,0 +1,36 @@
+{
+  "trial_id": "speaker01_interrupt_06",
+  "speaker": "speaker01",
+  "trial_type": "interrupt",
+  "vad_onset_ms": 6452.5,
+  "vad_offset_ms": 8016.3,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "mera bill kab generate hua",
+  "stt_events": [
+    {
+      "time_ms": 6702.5,
+      "text": "mera",
+      "is_final": false
+    },
+    {
+      "time_ms": 6962.5,
+      "text": "mera bill",
+      "is_final": false
+    },
+    {
+      "time_ms": 7222.5,
+      "text": "mera bill kab",
+      "is_final": false
+    },
+    {
+      "time_ms": 7482.5,
+      "text": "mera bill kab generate",
+      "is_final": false
+    },
+    {
+      "time_ms": 7742.5,
+      "text": "mera bill kab generate hua",
+      "is_final": true
+    }
+  ]
+}

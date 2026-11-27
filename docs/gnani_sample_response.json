@@ -1,0 +1,44 @@
+{
+  "api": "Gnani Streaming STT (Prisma / Vachana WebSocket)",
+  "sample_rate": 16000,
+  "language": "hi-IN",
+  "encoding": "linear16",
+  "streaming_events": [
+    {
+      "time_offset_ms": 220,
+      "event_type": "vad_speech_start",
+      "speech_detected": true
+    },
+    {
+      "time_offset_ms": 480,
+      "event_type": "partial_transcript",
+      "transcript": "haan",
+      "is_final": false,
+      "confidence": 0.94
+    },
+    {
+      "time_offset_ms": 820,
+      "event_type": "partial_transcript",
+      "transcript": "haan theek",
+      "is_final": false,
+      "confidence": 0.91
+    },
+    {
+      "time_offset_ms": 1150,
+      "event_type": "final_transcript",
+      "transcript": "haan theek hai",
+      "is_final": true,
+      "confidence": 0.96
+    },
+    {
+      "time_offset_ms": 1280,
+      "event_type": "vad_speech_end",
+      "speech_detected": false
+    }
+  ],
+  "notes": {
+    "partial_results": true,
+    "chunk_size_ms": 20,
+    "observation": "Gnani emits intermediate partial transcripts with is_final=false approximately every 250-350ms, followed by final_transcript (is_final=true) upon silence detection. This low-latency partial emission is critical for BackchannelGate to evaluate early tokens before the user finishes speaking."
+  }
+}

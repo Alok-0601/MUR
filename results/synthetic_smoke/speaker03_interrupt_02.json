@@ -1,0 +1,31 @@
+{
+  "trial_id": "speaker03_interrupt_02",
+  "speaker": "speaker03",
+  "trial_type": "interrupt",
+  "vad_onset_ms": 6529.5,
+  "vad_offset_ms": 7813.3,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "mujhe kuch poochna hai",
+  "stt_events": [
+    {
+      "time_ms": 6779.5,
+      "text": "mujhe",
+      "is_final": false
+    },
+    {
+      "time_ms": 7039.5,
+      "text": "mujhe kuch",
+      "is_final": false
+    },
+    {
+      "time_ms": 7299.5,
+      "text": "mujhe kuch poochna",
+      "is_final": false
+    },
+    {
+      "time_ms": 7559.5,
+      "text": "mujhe kuch poochna hai",
+      "is_final": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "trial_id": "speaker06_interrupt_14",
+  "speaker": "speaker06",
+  "trial_type": "interrupt",
+  "vad_onset_ms": 1632.1,
+  "vad_offset_ms": 2704.1,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "stop please wait",
+  "stt_events": [
+    {
+      "time_ms": 1882.1,
+      "text": "stop",
+      "is_final": false
+    },
+    {
+      "time_ms": 2142.1,
+      "text": "stop please",
+      "is_final": false
+    },
+    {
+      "time_ms": 2402.1,
+      "text": "stop please wait",
+      "is_final": true
+    }
+  ]
+}

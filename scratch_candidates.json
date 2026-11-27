@@ -1,0 +1,2042 @@
+[
+  {
+    "type": "intr",
+    "row_idx": 21,
+    "speaker": "S4258001600313548",
+    "dur": 5.986,
+    "txt": "क्या कुर्ता मिंत्रा पर नीला रंग और नाप माध्यम में उपलब्ध है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/21/audio_filepath/audio.flac?Expires=1795786553&Signature=O0IMm4nn5YS31ZuQXjVskN5XYIWe7~TqR5BAs0AqayZ7cUOlYBS4JImMPpz-ciAKK6D-zYxxYwTbwxY2XK8I0Z8Q~lSJqaDqSQT-kJixgHNr-o7nt5VfVhgK2oOlOEPjmoK0586uUieaEZUv-HW4pLnGXIbOw2Yn-acZ6P1dt6PN88dKeX92flz-gSfEkyc0BEO53boyOxijxrVlgAUqly6ITJCw~WhEFor59Oo8LJ40hw0ldm81QLo4ZksVVj9Ux3M~aZjTfVAoHfpHGNhOTiT3H9x9eqNDG1R0Mqe~6k4btZhwzknkWpRdzg2RLaDuqmsRFI5s9i5nHywM9ACltw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 24,
+    "speaker": "S4258542300388489",
+    "dur": 0.746,
+    "txt": "ठीक है ठीक है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/24/audio_filepath/audio.flac?Expires=1795786553&Signature=VgQpbiEq-7aGhb7MpSiqZVtNpxk1H~ZKLcHOtsU17-KjUUzElLCrFyZEux4I1PI5gurocCMu1ElpFqnnOwdXNvGR-gzBUijsCVYGeoCz2RHfu0gcnu23l8ti2OQJ3q-NOUf42r3VmFrhQoKPU4uYgMPuLqpbvlpVvvotAR4QEddtxiZSBh-YVtkyLeYa4sghdZzaB~AsE98Imsg430GxlhMrow8t7IxzlqXkR79nwY7GGKPOK2lK6-aats1BD9qaqWYcwxZjT4sUjO-~y8fQXv13nR5DbbQXol8-1UrS6M8snAe3d5eZfkVHDYrUwRMTjx2wf~XAgvydOkHnYnKU0A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 25,
+    "speaker": "S4258542300388489",
+    "dur": 0.448,
+    "txt": "हाँ हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/25/audio_filepath/audio.flac?Expires=1795786553&Signature=OYR5M4Gs3MKgGT7Oob65ZEMxuYIDoOWvx92hnlQxDbCMp7wmqds~3US7s-mUwdh2QObypTSqlP4JiyiMQxQgP3pHi55nzwTRhILevj~T5wDjk2lklZXvtbo0UJmbykP2igFCppAXxaimBE1KC4E7sW3R5TRZ~WnQxYe87Xwv41oVDvFrv0GgOUbBKdsMn3fJoybvuP~aOc~CRmz0rcZFbl8i6z6SqXAgQ~FvFjARwD78tgl~9K2T8~cYb3snymwE4X4qzZihLN1pjiD2kGemoXx5m-Um4wq5Yxi0T1PO7hJq32sh~5tSppyTIWExv0Ee83reCGAQv3M4q3AMr-s5aA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 27,
+    "speaker": "S4258542300388489",
+    "dur": 1.79,
+    "txt": "हाँ हाँ हाँ हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/27/audio_filepath/audio.flac?Expires=1795786553&Signature=bDsznuQCfU7DW8qBsp1M9BJ1fI6WDgo819oaFUo~SmJoXyhFbn~93rFP671N7b5urHlWfgBAgmc~4ybxvgQOAyOl5wnn7los-OxipOB4K6o0EPLohkLuhJN8BNi34caKM6vVNCotQnJG0EBehotLpbzui3SeN6YEhuiVu6WmydBaMnli4kJywqsD80I2XGh2zc1~ccjeTLMlc0cc5hRnkRr1CO6QlWNdyiHG2ps-0BShLSx1gEbA5zQhyR7fb89fODA-btbEGAXrUFWPPxl-PrMpdRo3I7ENoHMhlbYqy16fmuExF2qYGYPkf-0trcpfLP9prTdfwB5Wz~gvE1jEww__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 32,
+    "speaker": "S4258542300388489",
+    "dur": 0.664,
+    "txt": "हाँ हाँ हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/32/audio_filepath/audio.flac?Expires=1795786553&Signature=D207R3U-02szZmA7ucrES7QRDpCeS~MHsyYFl5DqybAH0ug4Vl0CV3YDE9jKsKBZbCn13pyxn7hoQ7JUoYFLyhQo8~XIGyMOagh8PmT8kS8pV3fJ-jHHB8pkjFpwttNsRmZ4bP1vKAIaCsr9DMPFD6PwMR-5fLhe5cZTwA7UR~lXn~BGiz6sWWVtE7AKJd1J3bCZFPO2A2t0twbx7WKUylSl4gLCFp~yvW~xEGd2VXvhlPohwXd0u4AbS7f21842hmHyiXsSl7EvmXL0HarkIxkar0yEiHc2DOhB2YQUlAvAEaQa2LdFG~DLGQUJZuJi8T4yH~0HTkzQtfI70wlB~w__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 33,
+    "speaker": "S4258542300388489",
+    "dur": 2.003,
+    "txt": "आपके लिये हिसाब से लगा देंगे न हम",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/33/audio_filepath/audio.flac?Expires=1795786553&Signature=QVbARFTLaPM0zJM0Gkst54Ct1WUc5476u5J~VYbBOB7PBwZsl3ThvYi3jTGs825TOIv4aDkjHVWoTTiAP4Qr8TwXSki7Ropj2ipk3daR2fCVXSi9kzRbnxyuhl-ob-x-Vm4RSEFmMz43MRS1aP3ALEladjocyj0K21YrMNYejJCcShW7idUGYWrL4LM5NsmXPAPQ5lZjKR2R01CX9U17-QC7KvE4T7OnxtbjgxyBw4-VsxYzmz2fOolpCJgVdU7aguTCUD7DfxgDv3u4toe2EG1p1UB7tvo8pZsokkk6fGA8iuYzBWlWfzG2JSobSh7HyHP8dfjQzjbV7hUhucscuA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 36,
+    "speaker": "S4258542300388489",
+    "dur": 3.2179375,
+    "txt": "हाँ हाँ दो घंटे में आ जायेगा यहाँ पर आपको मिल जायेगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/36/audio_filepath/audio.flac?Expires=1795786553&Signature=MhLB2MitknenlwIjBiTLkjYbIXYyFn06djV7HA~SCLiJu9xnQX46~kQHVXTbqLyNOZgfSShDXgLi4cv3jQNjAJ5n5ci2E6RDjcx-O00vEdOLohuNYOpP~7psZECf0PVvycP-YwpePfAm6bKdaplE~a-Sw0t2C2-NdlgC5uUBvxjkF~RBdYqrHwU7d0XesnlEL9db3cTcybQgPudusageLN7NllH2T2M7YFCU2qlWrZeEsAX1Upe340SqPwc4EsgMxhpYwb~YfZVgEgSIMs-662hrXUFF9Njyq2vP3vUtJYPHQorY-~oNDALj9xBLYAC3AYB0e1zreAb-OlKPE2uT-Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 37,
+    "speaker": "S4258542300388489",
+    "dur": 2.735,
+    "txt": "हाँ बिल्कुल आपको मीठा मिलेगा बढ़िया मिलेगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/37/audio_filepath/audio.flac?Expires=1795786553&Signature=NyDdTMVYjJDhKkg70OV3DzkfPNEkJCHeTOzBMBGkA9C2LiPPj5ERalV6VpIxSS4m~DhggA19RNcND0YKmL~zQi9d2T9iNcepchr1IlCHUN1AjoJY2UU-4RKjl-su3U3WwBQBYVLeCdodQZepVcHxOkG8psA-UDTIKWro00GvQy1nIqHQ4mCZyYSmMGs3F1WRSC2UeHQneJmpzraSTTUb9m6IfigAT0y0e5~7Gj8y7DuuMaOgTruwfbEbxEU34qqaw2eGdxVOfV2hPje63TyARCRctDXuaSN2Nu3qvN~wQZ497u2RBmAyVSsZvHpbeNPXL0emDxS0Htr4GaewXh6~LA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 38,
+    "speaker": "S4258542300388489",
+    "dur": 1.312,
+    "txt": "अंगूर आपको कितना चाहिये",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/38/audio_filepath/audio.flac?Expires=1795786553&Signature=f-Sq-oGVQdB-Wf-oUmV9pegz8mHDYkHiB7HHG73BblZmeT0vu2jBxDo9T0-WjdUS6QjFqwysrTbacLNAQ4g8d8TLHbU3ZPHiF0QXrd1iJ8UqxBFk9UjFPVtKHWE1H-QRbFELNGA~GjVxsJbblG27tbsRyX9Ik8UtVVTnCA1oYs0-q19i~t1SsWRFiUYuzQSnI1mBAUblTFxusytGqjj8oEyd0Ev0uez~KmvSsf5PX0ehv-TeQkBvOjYj6OkUY9ZPKJtTEYKQzVflh~vZ5pHo5TsBL8TAn1fSdPLIrh942V5au1BhVj03p2p-RnwYy61XuPvOj3lqaBO9yz35mqufcw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 39,
+    "speaker": "S4258542300388489",
+    "dur": 1.2650625,
+    "txt": "अंगूर आपको कितना चाहिये",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/39/audio_filepath/audio.flac?Expires=1795786553&Signature=aepgux8vN3tws5uaOw3~EF72P5ZTHlxNRxqqJrakK61ciDY1ya6nEowp78FVh5383pal1kkWnKMCNia75W6I1Mf3VLgi3SLVdmJ7Y~WfbNW1VFGM8-Jt2kD8TyTQhuNwNqjhWOX9LpMUwXLJ4H9mdcw3NkTzKAserVdpNA4E6gYj1Qrw3HREo~QDjtD3ituT4z-pbIQemIfFHuHZ~4jTX-GTEK4JTSiIvZqbYZgaIsJIwW619UsLKUNe-vg89G-RfugBFsULk38xNa9RCb5KxHuvTONcjIwkUV8Q2OQz9CKnUHH9~dCOnsdq~vUZZIS6CP6y1Z-sWicj08jwNtDHvQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 43,
+    "speaker": "S4258542300388489",
+    "dur": 2.56,
+    "txt": "नहीं नहीं दागी मिलेगा तो आप वापस कर दीजियेगा न",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/43/audio_filepath/audio.flac?Expires=1795786553&Signature=wKF4Rz-ohD9Tw1q1jLtGmj-T9843Bkqe2X5fFoNoRpIpMhsKEMztsybZHIF53yTfccuPqUK~rIDiU9LJF-o7ziRefCTQ6ga5uedP-zAEwr72dfL0gsSGq~4qBgm-fLHXp7~CzfKZ-Qm6MM~UsCnIvQQqIeBWrAzXdA1NGDGiDyTMomawJmVcrd7~vYAciJfM00SNA-r2XIoQDJ76Bk-KtHYAZxxQElCRvtnClS5vzt5jQriLuSKFXoe4UOK03nr18CaiZ49bZS2~5xezwJfUBSdJ6n4CzHNKEZBxgVy3RSj3bX93djDZdP~cnWrko~VyLaxpc5Ssx11Pm3fvjr54hA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 44,
+    "speaker": "S4258542300388489",
+    "dur": 3.419,
+    "txt": "नहीं जैसे कि कुछ दागी आपको दिखा भी देगा उसका पैसा नहीं लेंगे हम",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/44/audio_filepath/audio.flac?Expires=1795786553&Signature=h~aJNHmr-aRttiKdYd-v1-ppzGyk-S86iLxuChLTboT2f6KSCB34nGdxZTEF~wsf3NFk7syKjPQQOq4UF-Uldi9qYSi6YULsTCQN2eOxKHD~vNUZnJDO1nuos~hd9e3lDvJCf-wCSQeCHRTRX04a99F0qYF5OkozH8oNa~eRpTKd9EbIfyR6V7rsp3HXsARc4tARatyKTFttSxBV7e7yyOh3TZyV3HAq1~rgyj2Mhx07E2sr~Bw-YL8XIIXvhCHQdqP9J~6gboZmEgeqJOam37Dx8q7VOJ2dwYrOZIAPjAPXg-HtFvxFuid4~IjUmbdDQT3lnkxp~pTsMN3bFbxH9Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 46,
+    "speaker": "S4258542300388489",
+    "dur": 1.31,
+    "txt": "अनार वनार नहीं ले जेगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/46/audio_filepath/audio.flac?Expires=1795786553&Signature=rzExy4QGSNqDKxdV3npr0UyBwqizVAJ2kngPrAc2w0Mqa3RhLxULzxcW6rhAJ1sg4LJsCMHUAesZVeLrVzfneJJjzfLy0lZCTNI2E2m~MuiEEvj888jMfKmLXqerdqgKsn-B4a6uhxMSPXXmvZ0n4xMiiNXTuwLOIBrbKNtRak9hC824B4XD8qyc-I8aNY1TOWizC1F1sx6WWwgkFMgELMhwBgZhF3zqx5ThM1EZOnxI3dHF8Q0~q5TlG7okQEJ3UixG16CZMsXShjv1qtBoEiljxeFldbr6GCME5kTI4ECeVnmYj9H2nH7m6-MZN2WsMHQZxx0PC-ZoIMRky8eFxw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 48,
+    "speaker": "S4258542300388489",
+    "dur": 1.901,
+    "txt": "हाँ आपके लिये कोई दिक्कत नहीं होता है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/48/audio_filepath/audio.flac?Expires=1795786553&Signature=cQykpWwzRCOX-ipBINucspfq9kY-fEdcF2VUSnOdMRgTcCLj6lyYf2cYR9WWBCzm1wuH9mrx38YOz4wS9WE8Rt9-CpOOGFDFwdnxgSL-JJthlgXS38IJ7muNPG3wPihh61ttfKBBzZ3KJS8C~0UwXPcYvYf6-jxNMlScn5LkSW0Ge4N7eB3L4ikk~cyMVrgPhZMSMnxdH1Tako4dq3sh3d6EmW~-znXXYyU7Z4krHTaz330u5QzH-SkZQlfrxcp1RJdS9mscM3lvlrNNYZvjDz-EKERnmlmVbTFY019u1lWfzgjHqBLl00eQWRXe9EACsCFZZQGg3nbpdvM1rV7VMw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 51,
+    "speaker": "S4258542300388489",
+    "dur": 2.803,
+    "txt": "अंगूर का पैंतीस नहीं लगाएंगे अंगूर अस्सी रुपया किलो है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/51/audio_filepath/audio.flac?Expires=1795786553&Signature=Os8Vn-DFfQcaSXj1LXs3hdScg5nO9JAqNXr~1ppwuXapS449gAiKQA3AI-W9TZMy~WoP~V2iwK3D4eoL~uDHHx0NAs88NJVr6yxQiGP6IYnIOnGlvUcATE1P52t3KQ8D342qnQ-o0SFc7NgDmgBfkEfUrd-i3V1Wmpaji700wC48Wf0Yy~qSKRYpAWOaz1e9MX3jF7YFcFLFjJKTCQtsw2xyRhkosIM1shWMLyF6mGdHq5VATbXJz1UMpin5TYdq7rlKRPcE9iwnYeMZy~FznTuJ9L4n92f7DwcCUa0O6EUqGGDwVuwwPRay-Xr9wLFImbktRnswOTu5PyQ2lustuA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 52,
+    "speaker": "S4258542300388489",
+    "dur": 1.887,
+    "txt": "देखिये आप दस पाँच कम दे दीजियेगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/52/audio_filepath/audio.flac?Expires=1795786553&Signature=maQZcirC~sJx5vnxpVTJyXwdX3Avzq77N16F7zCppRLdktEC9Q8ST6adF3hh~-voMuKUThQn13ujnnAdzd74zU4dMAOXZTyDVVbjUs8nJ99I5GQRpEyj6ivIfWmYEfxNpdu5cAoax28fMdFUvqIeK~M1e-EHQcFDXeCiL2CoeWsfUJco9GxqGO63DkjNRoldfzXj85Y77pmuIt~BclKguU3DIvOGzaodUWp7wIFgDKBbL2s~JLuhMoupgRAZPJywkEcoppNhq~UmURnuoqx-RQGqZdfxHn5ZeZmwELgntH768hxxdaoJoK0dDR0ODByDN4AirJp~u22-OuNlp1rkNg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 53,
+    "speaker": "S4258542300388489",
+    "dur": 1.983,
+    "txt": "नहीं नहीं नहीं आपको साठ में दे देंगे",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/53/audio_filepath/audio.flac?Expires=1795786553&Signature=BNNIrCIu~pCV7lZplwk5j5EuQijve267YGnyaFFFVfmzzTFrpmUgbl6DUbIrsUwHPHtetgp4yoY7ZXvSiNVe6p4mCXFDhy-rNCqeoaS9vIJ8~yQg3xibSh5-vLl3ZtIlZNFOVPAGlCpOry3Y9uHD4KZ3ir1BSZb68TJxByTQ~scILTVtU-eJxVUZd270VWjrRoK~8kF7VNTO1AvcC5KRbeULYLpR3ZcCErVMDN33mck03XSS6xnYkH6504v4Kmw7-W~S4LkCoAHOfrLy4-gyvlq-iT3pNQlC-xw15VSUvN0zoSCXp2pLRigLNmqMZt-EQiyiMs0ZFyGAiu8qyIDsvw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 57,
+    "speaker": "S4258542300388489",
+    "dur": 3.808,
+    "txt": "नहीं नहीं आप आइयेगा न हम दिला देंगे ठीक है भैया",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/57/audio_filepath/audio.flac?Expires=1795786553&Signature=iRosCzbwjVrV51cdQ3kDEUz5tTRlXWFmTCeZbeqazhIHl0LJNVbYsCyutzsdzyQGgAKIo-wLGdMvlve6dcNPP1qWlC43Us9~qwo2FopABkT11ITRq2eGAG~5gUgAgvLZL-ZBu0Q9Ia1Fe~PYt0tGIJlJ0c9BZBz9wyzuf-y3DKSC2E1aRLGb6PscYyzPJEvAuCRW4oEs30jBY-~YZcgOKZ9f9wCqs-2sZzmhGgDpJZzyn-DgXY9hdPuarSZI~xYQoo2SUtsESuYXStwfXQM5c9EJXxXvz5APzWdYHJmpSiq7OunclKmW3CVGpFX5RPwjwW42leCkXB4OFpe0NK2Sbg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 70,
+    "speaker": "S4257603900371180",
+    "dur": 4.098,
+    "txt": "ठीक है चलिए नालंदा चलिए घूमाने ही ले जाते हैं आपको",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/70/audio_filepath/audio.flac?Expires=1795786553&Signature=Tnj9-0LA1Bi67cvXUQVii6PN1TGcTHI0RqKKZdBVMaYp2Wu0WpNvJmsM9yuopSxLkUze59Jfn36c4O4qi1w9jwjSB3sxqIg9my9FZPctEitqL2Vp6IuKcz6zO~Htqjr1HSLJhjht2Qhwhzn1VDgICCLVCvnLWVE9O3YYIFZwIX-Tda7wXYqgOARNTD-P2~We0l8QAWTVfmZbXZhibNLMuOMRu5ZXypu9VMx576BVxz6milX~fz4jOa63cL7xxLVfSDhMH2~Qid-r4ABV5NOqajxb~eQoNnipdK3cX0~lvgzJ1Ql-ENxhF~bUnbC5Bn3q34-8Y8WKP0992wYKhpHGVA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 75,
+    "speaker": "S4257603900371180",
+    "dur": 0.934,
+    "txt": "ठीक है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/75/audio_filepath/audio.flac?Expires=1795786553&Signature=GpVF85vAKBDFoQsTNWx~cmNr6~oNu2-zPfc1NfOiiHa7ZsEFLWCtd85lLiuFZEh1pOikWbfgRnGjNev4704bbDKpUOcuL3EST8MVPiC06dGl4rxhJhv42p1~NOg-5WLZzX-~HZM5B0k5wdDbLyPqVzw1P4cKyDVVyJnhw8XebHfKK05VBqxNM6GBrOVndkuvk5IeZ6Oxh~VNMd2i-hAmHVJIDQjdAddgPiKoCb-6YK2C1gjZ-JqVQ88QDiDg4gz24lTpZ-0vsI2Iq5tIZjf3D9g2Ndo5IpD0I3rU6JzqQ3TxfUVgWtKdLrXHPhFKbPDxrqaKZOVZ7IvfnRHHLqizdw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 82,
+    "speaker": "S4257603900371180",
+    "dur": 8.389,
+    "txt": "जी अच् हाँ आपको चलिए और घुमाने ले जायेंगे पटना भी ले जायेंगे आपको",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/82/audio_filepath/audio.flac?Expires=1795786553&Signature=f7IOhnH6Snp2EPYLG1SB-J2IVFQB8eHTFjw7FPcxLQhQ9hQ-w-0DqzJEELuJdRFjHu6ti~bTrudN~xroM5XLiyC0rYj0~hmI9rHt8mIwY0oSP2rdbf20njbQO5UDoNkKzXvtvAT00k4vf~lcGywKuzvJyEauqr3XJLzX7CaGZyKTRSTH8PfL8sSqtYA4WVP1hK8gNy2RJxtJfucrpcUfIPypLBnOtRJr3cmq5rCV7uzzpogPDr-oqLOxOqQ~A4t5JqmfFKyDJrK1f36LolNXQm3VxGducaiVQr9GqJbqxwy00ySw3efjYQESzSgxbfUIKc7r-HCFghXulrWYxoY9AQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 85,
+    "speaker": "S4257603900371180",
+    "dur": 1.298,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/85/audio_filepath/audio.flac?Expires=1795786553&Signature=jwiPYtoydN04LH-NrMdT0MworlcCxmarr8BRi4D~-ADp6SAoaC7Vav2f7suTV4MctPTu9iYh7Zkifu~y7Z4FcG-oIc-t6oDfH9VsaFH8LSQ37mUkxyGowF89qJIwuxrz85iTVPCY2oYpNCvKfKsS1O7IFVQZCkFTE8Ng2MtLXfZgUt0EXDC9doBKh~4UmBcilD5bDx8xa1XTh05E4ISWh5-C9qqAvus1I4pgqyVAnIVyxmaEDY~pAjM7SDuwShk5S~uTVwUi3drw6Hmm0UwIOkG3VJL25l2W8Sx7B36cgQiY-z9eFLvlY9OG29fyOLW~Z~RhIuzBtzywixI0180UDw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 86,
+    "speaker": "S4257603900371180",
+    "dur": 2.616,
+    "txt": "हाँ ठीक है आइये",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/86/audio_filepath/audio.flac?Expires=1795786553&Signature=my1OEalBfpxMCYJcAUixCIZ9JYQKu5wwUpRLOMlmiYAqgGpRVeNgb9a-tea~lxzRTW6PPSSlGCcpoaTV8bjwsitC4XK8F2AebBhu1M7r9oAzpVxGgJKlhqrh-wat6lbJ4gPX4GfirXSi0s2MjdSZW7MVYfwt~KXBjfx0Lo8dIdgTSRDYHKG2CawgXRGNfsfvoo238nnj4xS5JkKu3XM312XU1ga~ChNQN8laTPYg-TAqGBMpJ221eOYdZZtEQxBN5Iuyxsy0Fp3-JQuV1m7iHGsy6vO-LTa4ROl5VehwBgKVfX1ybDWFcprsblN7G7woWUJVlqedlOS3wbqMjJH87w__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 88,
+    "speaker": "S4257603900371180",
+    "dur": 2.487,
+    "txt": "तो आइये यहाँ नहीं तो",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/88/audio_filepath/audio.flac?Expires=1795786553&Signature=e-CIE-lu0ZdRbVGjjlg-Fzs~u4cuTU6x0kZjM9xKbzVH24DmJVbyGGS0DWj6OA8mX1TCClxbaR4ybvUI-3k1Z3WjC~RDJ21ZIMDG7VYPFx4y6KnqSiQYAoA0UXLWdbB3XL6b~kVyCMlkuaMW7AwrQy7vjgNngcnjp9O7ayIOXQqJoyp95aW61FJxq5te2Z1IzMF8Mt~-IgUM~LaRfaB0BS3XjBdszvwlh~oY3C9CzdhGBRld4Ug7clyn9VJBxem6v9I~tmH-gOqD91A7TZn0rJD6bYJgG4N0x~CSsXr1gEh6LmUfPx10CBbd7q3XFg~DLOJwN-Y2T5zZ1944VdRVAQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 95,
+    "speaker": "S4259928600374556",
+    "dur": 0.544,
+    "txt": "अच्छा अच्छा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/95/audio_filepath/audio.flac?Expires=1795786553&Signature=r6YxyD1q~ZwpIBvFemqi6z9j2lZCCUXmvdHrvqn79SqQ9l3yGucqF09ZKiSKXNmWMzkXVeEybDSSmMFk7Bqsvte9J0ZYo1FIXOCYpo6xsIZHTMMz-fD4UBEO-ntbzBAUNUmhqtNeR~4ZNnUqFcNtOkhT5CqJfZuAeJRsy~aEn006j0qc2w9Agkt7J27kbezhNXGjN5fChByQgMxeEjy-LHkAZuUgyeSmv1D5LYhc4qBs6Yc3QDTEhQn2BiO0Q7F3Y7Uz8z8lVuX5TWN06zfno-cmP4cMJZZCpG3fnL~C8c7Ihcded9tfHxJhUmkCn2OQJaklBB75rMnHdGCjucgdtw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 240,
+    "speaker": "S4258279600343837",
+    "dur": 1.695,
+    "txt": "बताइए आपको क्या चहिए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/240/audio_filepath/audio.flac?Expires=1795786555&Signature=QNh0aju1JItPEvLo8JMp21L~Fcou8GBudwC2cq41kuLEqb~hO-PF3CvF6RamWWYUyiNTs8NCjPlVFRDRxcN6CkCInDtNk9PVrvladOr8JAP7HOjL3AfMfUkPHQ~Tf7VTY7L5Bz3n8UKFT4zTIRXcj71PM7vnnkiUo4dVW9~j~WqeLspErBtETeAZ6x83oLIZgpG3Jf41c2lLtf03jOUOMto9Iib1NL5vAB5CvWxBwhIRFXkK6iM3A7LuihiIdQxd5QBIyF9itzKq2tVyIKXHlCsx~eR~Z-ZrFp4o3RNoGF9e65~8CPHqJQpowb1CryOhyoSQUK~bvs6lRi0g~uaU3w__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 241,
+    "speaker": "S4258279600343837",
+    "dur": 11.201,
+    "txt": "ठीक है मैम मेरे मेरे यहाँ तो बहुत सारे खिलौने पड़े हैं आपको खिलौनों में क्या चाहिए मेरे यहाँ तो टेडी है छोटे छोटे बच्चों का खिलौना है फुटबॉल है जो क्या चाहिए आपको",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/241/audio_filepath/audio.flac?Expires=1795786555&Signature=RTlDRSWaH9nEccOzAVCqxaH8UrV2rSSFgH5D3txPMr8BQDXeQqCtuPzkQiUbrINUsvbwSjBetlwSTkKXV8GrhOdXJAOqA0HO68npfWv8-MFjUyRJGs9RSLso7-hMlRdQPl4fK8KVMdeAAB0xRL1TShPbdHArHccHruiUkfM65qeedUoaY-jjk692H9Sb9czZtGFDwlYx7GryR-PNydDD1sXn~4c07V~5A5ZGRqeIDX4pnl62vBTfNokaS3awTE8nROOyHD9jmRhrflZhqxgGuQjw4SFGMfG1OOld9WRL~Do7lyUaR86bBazu3Sd9cithY6oz0Ztr1h-MObJ0jIASTg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 242,
+    "speaker": "S4258279600343837",
+    "dur": 3.04,
+    "txt": "ठीक है मैम और क्या चहिए मैम",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/242/audio_filepath/audio.flac?Expires=1795786555&Signature=ogZ18ghorVeiVgxuVtfnGdNFzO963qTcY2uC2aGZlXt4GLLm8gj8dWIFRqX0puwdlXbaSm6tqKPyhq5flnZtrRf7iXIrRQTVG2aHb82kuTzrgf6tA-98UyTEBa8WRWkuCfEPr1h7yYRmSHPvCeRlTDGvTOG6x4P7YJA1CQiiw5323SbkLxX79e5Zh41XVL9~XwoHy-SZ7tSOCiBP8WbsgktocBquvSruNEE4ulWkvpLS6dcgxAw9QX38vsxxdmhoUQGCX6AxX6jUvTO9O1TXnkznbsyapxgpHYrxiPxRfsfLJnk~XRyiUufEhtlxRROltKB9IUUIYHVNQtfoQP8Vww__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 247,
+    "speaker": "S4258279600343837",
+    "dur": 1.468,
+    "txt": "आपको कौनसा चाहिए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/247/audio_filepath/audio.flac?Expires=1795786555&Signature=bc19kuF2QoJ-0VC5wCgCn94EhSWlYoKElq46npwweKe5~Zv9c2nBZVIb5D8YP6-1kK4NQgv30a381xo5MR0ZjwfRg5svCLjgFTl6mO7Vyad1S0zomlkL9BEmFd8ZNQJAcLazi0zeqep4uqBmsbPDBsgATG6zRxP8hYiBvpdQ9KuM09m9vY-qromfftBKOe0am8m82rlTVERpUYl67QSbAZ32-Z3gKY9RCDnhkgrd5GL5T16KvBxrniZDgHm4WbnG0h4tffZrtWCahq2r7alNAP2CigCGh44ms-mzN5rV~QCdd1~kowmTMOmz2fZS9u9aPX3Wl-rv5~nSTlPCidHy8w__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 248,
+    "speaker": "S4258279600343837",
+    "dur": 1.585,
+    "txt": "आपको कौनसा चाहिए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/248/audio_filepath/audio.flac?Expires=1795786555&Signature=cWLA1HR6z37tw2lPZjLBtJP7exvK0HCMrSRuemWq1CbH9UXjBd~ey0-s6a5K3mBNOeflJJxTR~F6bvgMzn8CauE~HRmZd4b-nn0dmK9XUk~PELXQ2DbTPL9EcwC~KdkPYkK-AKuITnQnCCgR-~l0fbEO6YEup2nL0gC6HUPS7K-Y39z0DI7CSWJBDyYsgHR~7KfLhaSYdIkGyHmkmPngxL0wpFMfTHLLI9rlmY3yLBLyiUg-E4F8fS6~32cJKusxpB5GIb-liqVNglKFxBgq4rATiO3BBN1tmljkgoCV-P9C8xMDZifxuO4uLjFjPkTxDSBiQG1zGieB659T3tl03w__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 250,
+    "speaker": "S4258279600343837",
+    "dur": 2.751,
+    "txt": "ठीक है मैम आपको हम नौ सौ लगा सकते हैं",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/250/audio_filepath/audio.flac?Expires=1795786555&Signature=A9dpdO2jXzv74SiMcsUAO5~4lEDQ~T-~YKHZYa4pljHWVAM28nJQGgY9rdddZuFgyfZWhAs7KNiXfPmk9ktckof7wrdCMqS15Xc7oF8dW1abIcdhj9sHVQJrBRJOLsJ7lIegc-ZmkkcFlzeqkEMFDQ77f~VB59QucMKadZ2D1UAX2~jWNa75lGUFQS4a~0lOmHTkbspqBulF70bBaMR4F1rjMDXa8x-K4IZFkH9iC06YaO3mzpOT7CaZB7x1BO8FSnFz989CqTAWQQF1UQR7cXxXvUpXvswTCJh-yFl66HGoNqHgW-vtS3pmXiKroHnBarzsHSlNn~XaklImSex~cg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 251,
+    "speaker": "S4258279600343837",
+    "dur": 1.121,
+    "txt": "और क्या चाहिए मैम",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/251/audio_filepath/audio.flac?Expires=1795786555&Signature=omgZAgOUTDyYgYvGuKKbDEUqlEU-DxJpSvOLjhiilSrVhMTH36W7NIDDzwlcLc2NQQHdhjpzXgDEaUHx27L9EJG48tHHhQADjzAYqvKYwdE~qJtMSQ-GEXVhMm4V~CO2lYqnS6tmkMV-qjpB7DlX7Am82FDYZE1BKdIa2LyS9~JMdX4Rz4M3ZeyfG9b24334~mMpQs8OnZUKls2lkNoUekTsyQgA4wwV9Q~sheNSvx28hKUFB9ZBLdkgv60CW9itHrRW~6Py4n0QBkc1gkYq7GdNESeCT5CX7bzWnj9gmsqKmlhZAF1Y~dH1z8xabAVVNHxwz7QkSNBgZmEu4iuSJA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 257,
+    "speaker": "S4258279600343837",
+    "dur": 1.94,
+    "txt": "आपको बॉल कौनसा चहिए मैम",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/257/audio_filepath/audio.flac?Expires=1795786555&Signature=Px5XBkgdu84qt7Oa2ZlYujmdlvnyZkks6E-yUEd432x8twrhcsKeylrljx3G5Sstfma1pq~ziJ1BLx3dCs~aX4nJksMY2UE9gWJ0CwiVD--Esp2pPHrHF2PBsvyyjH9Fhwa7qfvT6HCVXB3grVlwVqFXiVqxjneJJFyF8Jge1ux~AMztMN3LRftU6mBicZn9oiUavTTUdyicClD00ddeTHoLyZXIMYPsswZ2DyqtpShf7wBNmwg9qneeoOM8gdc3HS6qd-V6~6NRLK61NtcjD61kE~LI8ra1ehp2B~OpGsYxkiLvBF-Cl4jGEoEcw2p8cGL83EZeHFXuA4m016EcJA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 259,
+    "speaker": "S4258279600343837",
+    "dur": 5.043,
+    "txt": "ठीक है मैम नमस्ते ठीक है आपको मैं दे देती हूँ ठीक है ठीक नमस्ते",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/259/audio_filepath/audio.flac?Expires=1795786555&Signature=mxF2UFy7jX11C8Ewk1rGqEuOc74IeUd7XDSkLYDYd-IU05T3XBC6n6diiui3Yh2Zjhg7Swwz5KrO14AB0mn3r6JSeuE9xIaUTNjzgwB8PPtx2flLgHtA0kgW34mFZyXc1SSbnkU~LXOip8LHuHmkbLwFQnfPLOucOZLRVcIM2HASQ6f7XesdjSj8o~2z~Xz6WQw17Qxoftv19maDTvUb9paOu3damL5Qz76xo6fRKXfGBaf43pEGnAgDdfn6ku0kwgL7Nd9ESIKXuXATXxOVSsO3XqgGUiAF2d4yjpmMhqtBoL~NglmXcElWurkF1iouCvgYluds9lMevx-3ItGzBw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 263,
+    "speaker": "S4256676700324997",
+    "dur": 1.6,
+    "txt": "तो क्या करूँ भेजा दूँ क्या",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/263/audio_filepath/audio.flac?Expires=1795786555&Signature=IRfV--WcPhJGmPZSr6GD0APN7PN7GGJCayMHiq51uqS0rBDWBQar-Tkj2llsTjaynQ0pWWv4AFDNwpBp5Im4d6eFzK9cq1PjdSGKTPrbV~LoQHKAM6satJEa2rAEJt50zsQQXnl2IdMLuMnGMEoRXtRh7T6TFG2DU9501F16-tIx2~JX1a1SOvKk0h0eXYk0UkJXHLvKu-1OPT0AXy6lZhRWZPlgLMv1mwYjLvJSfXjT0P0IgGgydwvg6RASpU76jadl7JLGm66aPQu1l0Epcot50iEuzMuLiYgkX1VPGM13ghy~SsA9veXvdSm9iOQh2ZEwHPQOHj9s~PyAFeGnLA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 269,
+    "speaker": "S4256676700324997",
+    "dur": 0.436,
+    "txt": "जी सर",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/269/audio_filepath/audio.flac?Expires=1795786555&Signature=Lwgu7bjO31BIyaHaSfSjPCd30Pllx4HvgJpdKH-HI-dF0ft2Hu4KySeiM28jSiviJNN6sD~DzPGSx0pylBgeIgtueOKFbDsDZnYqMbvnnNhbwIm4aYopamkRB8EhmyKSu5lGCIswNOx-hOlzZuBAKWG09BisqhZ7M5kLEk-ZA2U1IlFFOXxW3utONSUbTVod~etuY0WyAj8ILH0D~IhBaJjE3t91xw2O0lSX50-VdskN3CmsYCn9A12XqPNsxKinpO2yNa-LvP7PZLxeaYkz2ipFabnHr4N1-TVtHuNR56-hEubzh4IcQ0hObaadeON0tZ1wFWi6qKB8gWp0x-EPdw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 283,
+    "speaker": "S4258088700310540",
+    "dur": 5.4879999999999995,
+    "txt": "हाँ कृपया अंदर आएँ बताएँ क्या हुआ क्या अब कोई गंभीर बात है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/283/audio_filepath/audio.flac?Expires=1795786555&Signature=dgmMSMzI2xgmWbD267IwU3vycZoD0kGkV64UmUySyDdhUQPX0fdDCgl7MYxaYyV2ccoBjoWzIuf7WBNdNVeU6tnCO~pdttIfPgnm5qjI5ll-HQh1i62mVE8Tf4vXB6t7sTzYxmdnjALQYbbxpOKpk2AP39snfkNixiHefNE036sOvBwr1n4dXeGNdznLZUqa5te2ICJg4~l5L~aJ~dhuYBNaFxmR35LlcWqKyyRhk1lwqZklSACrtJS4TtQoOyO6LERTniMBhUfjEtww6cDjYqPu6oG0ki6m-tBPde0sNzGMbN-LEIUrhq~4lsm2G2TXxtIivx862bw4QsTd6noyFQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 430,
+    "speaker": "S4259233400396632",
+    "dur": 1.024,
+    "txt": "आप भी कोशिश कीजिएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/430/audio_filepath/audio.flac?Expires=1795786556&Signature=NhPhenhv5ef8eUnmsaXQ-N4dy6bBd879JD3c-8I6BiKdx6gFCEHKmlU3Ox1633Bk~sqTSSKg82nrNTEOo51oKYMU6BaVryKDrvJN0GBmCzxjtyUYQ3V4HIeVRQa6PqdSMbndxpv9NedYuV0TxJFop9pDdwMLWWkta-CY889cKPjmGJkfa3bDl8sygmTuaYI9aBxAv6p7GSgRdGrOZfgqYoRN2aadyoZcWjTOMvDwggLoIfXeJpOEKB5Vs7vJzSkyKhgYJY7dMDCOACOiijvSf7bpODoO5PQUmGDwdoqQFBMUQzW-9sMcIMri-mCDoEA7up1efTKmB7WJuTqH-GklKQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 432,
+    "speaker": "S4259233400396632",
+    "dur": 5.92,
+    "txt": "जी हाँ जी हाँ तो वो ज़रूरी है क्योंकि अपन बहुत ज़्यादा पिछड़ गए हैं सेलेबस में सेमेस्टर भी करीब एक हफ़्ते बाद ही है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/432/audio_filepath/audio.flac?Expires=1795786556&Signature=PcKk8E8EThv4yujrF6-nHMqGEDlqoL2DZGLLBOsHABmWTq-4qgAErD3PVthPfEfBg0jEWx5Cj1AOFTvxK8BEkXaLN4JF~rZYCL4OyXf0PY5QrGu6AH-xUJFty1mufv5DIxssJjhOUmS7QeEV866hxElF8NCJ5L4w9iBDR5GUA1HyzH5RqykmPV6t4FzEA7kdqwnLOhMcjp2SMZ8jmKxKwpdIvYjK0~lYC4CDkc1hROhaVDgMZEqCt6COxABKHKEP8U6nx375Zy1T5VIzUyNIFN4katBhMZpOHscBMf7PC6eeYt3EM4NAvDo6oh5wLchMtHYItIR8ovPzbVDh22tggg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 434,
+    "speaker": "S4259233400396632",
+    "dur": 0.928,
+    "txt": "ठीक है गुड नाईट",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/434/audio_filepath/audio.flac?Expires=1795786556&Signature=V9jbTqV9pj8czH~-R4Z2-ErDMWfxfliQWU9~K-xr-6ViWry-Q8ptNxAenmz-~-Ash08JFNDxr9L-WSHEKDtGZFvJZS7p7o1-YFdQDB49C8C01pJE2R2XOncKtYmtA8LuhhaKuWcKpZT35TqXbYfFQx9LKhdtoTX6ylZd4O0q9gogW1RnJRd1vcbMZKD10-kxNu4r50873WLeGM7NlUNf8KKQQWD5cPK3uwf6G-oOaR0e-MH76WLIKBNYObasQT9u-MbtDo1U26F4qB5~hfcrVNRKDdF1AAuSswTVEgzHrWL2tcU0YB7BgHN4T2QuipIoCYjnLxNZtlrSRCZMmFHc4g__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 438,
+    "speaker": "S4259107900318565",
+    "dur": 3.112,
+    "txt": "आपको आप कहाँ घूमना चाहते हैं",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/438/audio_filepath/audio.flac?Expires=1795786556&Signature=wZ-nI9D28ONjAMoyzcM9pVvHgkyYhfyUqWXAu4~zv3c71hMnY5~mOHHRU3o3PGSIq2juwWSwkPaRJnTNHPQjEkwONC61vbuR~zo-fDM9~qMk34O2oigbgYg9D39MTCH7VIvxKOo5hE3t-LmxEOAmUnuAn9cxrBA~A-nQEfRZu0s57GurjF9rcfQPCbNIro8kgBdf1oCZl2l1cr-9ol~kCvWZU5pQcFTiJTTFghFfe0cfXYiN4cIOHAnB~UPnlPQ1BKgrxlELZrds8KsKynsko2uGoqrJc4dOBGGY6v6f025wacRf-Pbp~zyah9~Jg7n56tIs0ZPqW6NcoLspBxhD~A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 443,
+    "speaker": "S4259107900318565",
+    "dur": 1.9729999999999999,
+    "txt": "जी जी जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/443/audio_filepath/audio.flac?Expires=1795786556&Signature=v7RAoUT-0WWW06mjV5sLaQ1AwRxWXVFMBLZfp2IyY6bSm0gYbnOuMGusg655rhP8dpm9iGYcZ~Lrzgqe0WNJ~2zy0tOglbyfcgtL-jqio8PJivraJmivTjvNv1turgXI~Vxv8Os72vsJMERBuSUOu9B1uxi5F3LVCkKjI1fAcTmG8NAsATbC8dw2LlmMJs8uw1LeLMK20tcHjm~PxOUbYemC4RGXFjv9XgW5VGaN8WhULOTmBBaGWcoqwDn3gAlJOoYtqm0KixHfnnrEYAnxMINUdTwdFAqpr-Sk9mgIFQF4zD8tDRA5-LOqjCaFbpa4abWwBmtq-Uru9v8KAK5ldA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 444,
+    "speaker": "S4259107900318565",
+    "dur": 5.618,
+    "txt": "और जी पूछिए पूछिए आप",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/444/audio_filepath/audio.flac?Expires=1795786556&Signature=No5bWuHdmM5fpcYyWlF8bjQacUj7q5wK-sE~vEX86TnGSZX0yd06XANJYlZSixIEMhV9s-Ju2fAUz2FGlfKs~u2DTbh8R7MVYiqlpurTuMvIROQEtpFz7Ag5LJLArclt3zC~hD~h8f3Syzrvawj4MToknLn8h-J7kGGiH2AD1~5YU1ajyrZDdAqL5P4GER6BCB7A~tHUg~1oKDofKdywsHlVxWUhtqdqwqcEqElrlWtquXrO9KZpX6uOYGhBb9r1EcXKCUgCfVu66m5fi123V1C9OQLQ3kq0dDNwucdXetOjEUc69pHWfvovXbRKf5DapQqD3nsZV7jQyizve07Gew__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 445,
+    "speaker": "S4259107900318565",
+    "dur": 7.426,
+    "txt": "मान के चलिए टू थाउ दो हज़ार रुपये एक दिन का पड़ेगा आपका",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/445/audio_filepath/audio.flac?Expires=1795786556&Signature=e3M-oWoq3lDwU5sKwaFfuJuCDnbR-pf0XKZPYOnhd-4DI1hv7CmhgipT3n4DAmy6RKaGQhGVveTxaOQYH5aGhIEBDa2bkyh6ZOm5ASD0oy5nyK4Wzd8bvj5oH2n-fQD~JreL6UzLN9oQTt7wbvC28DGU--uQC1qnIR2yaTwftFVqrem8NUdk~xhM~QfmQYs1C3E5JquAyCyL4Yq~yBaHpxLbG~y8L7WeLabyRlhgHFJJuLbabnDrQA-bS6XrjZDBMMCvKDvY05zwRoIcoC8dfrIuvgxwFEAPknJi~6GoZwlvDlMW-X~XRCVvwJdseeJ~f0d-6af-PgTlWCbFhasZMg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 446,
+    "speaker": "S4259107900318565",
+    "dur": 5.4589375,
+    "txt": "और हम ज़्यादा से ज़्यादा जगह पे आपको घुमाएँगे",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/446/audio_filepath/audio.flac?Expires=1795786556&Signature=dlOphV4PVrNT5OHVLYW0Tj7VuVsLXWjA0qYpFmjERqw8VohIvJ0yCO-T0~nHzRyqis0aqC0v-0nvVdyxrTC083s85VNPXcTLm0q8HEgq7enof~WWqXg3XJY8k14lKkZb~7r1MXH1kK6O~UgVrUwj6RTqrUJg94wKlBg8LsfP~MMUThVh332ZSgKaqUTgPtrXx62ZyY2bVDZGI0VpGziXxFZ4HKiboAcM3L73lwTBjAOjsMCDLoFyrZjqQ~LwswMj6YvinydBDMuAK1lu8b0zwlx6dEMocA0KYN5zkHPpw~Ux9-hWwFKAddECNPj9SjtCBLPuVmnxu7~vd3UyHzgkeg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 448,
+    "speaker": "S4259107900318565",
+    "dur": 1.2530000000000001,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/448/audio_filepath/audio.flac?Expires=1795786556&Signature=eJHGntBKCjk98deNM2okenNsNKvjn0vV6VyoKl3bgQ1Y8AxgPpCppMecTlEPnM413o5R8fAJ2-bYp4Am18wJdjXKHNidr08CB4lk9tP8icu63cQtpwVa5WvC12UalfjSRPrVUNLzgrZpcfAEiIwbRPsJBapMbm5vgr9Klz-3ei4PBgJ1knnyMuAo0sOps6~aNWLJvrITsxYzoH7sPC-afT5GNdcl0oXEY6bH8Ebwu69pVl5ynItqqwtBwQecKV6smwrSefZzN72x5pWZJt8U1dJrc~Z930ozx2K1YlSOPcx0CxH5hg2Ct9kLNWAyXnonUEOhGWbUEcNYJ3NeSPRX3A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 449,
+    "speaker": "S4259107900318565",
+    "dur": 2.747,
+    "txt": "वहाँ पे आपको घुमाएँगे",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/449/audio_filepath/audio.flac?Expires=1795786556&Signature=soZQIz7fZrFMUkR1spYZhgV~Elg2AhAlIWdTgY2meYrfhblGlZg6HpT2QcgU03Bn1k2Prwb9sEdJv6TAM1r9254BqiUONi3TpN1PI6MIbBjYW3yQDi1Ld1DxuMumm1LtXioUW6GifmF0d~uC~6R-9hYSAuF8078fYNIdTiEMwtopMsjD4g42mDBYfSwIiJzrnj49~lEnfdd-2T-uhT~UVhUAhvhSX80YmVmevVM483l2J~egepvJHjzzz6FANUE6ZGJTXP25igpp~4JVMQE9Vy4x91oWl2w-Dh2npSPI81ltQ7iEvjvoQwuRpO2-uMhhyUJTvkrOBeMOJ5NrTIBo2Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 456,
+    "speaker": "S4259107900318565",
+    "dur": 5.082,
+    "txt": "ठीक ठीक ठीक दादा जब आप आइएगा तब आप हमें फ़ोन करिएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/456/audio_filepath/audio.flac?Expires=1795786556&Signature=v04yfNYqEWJ2w5Jg61Q0d6N6D1diwhn~lab83EMeRHCKWTE7Pr3B9S6nbKz-j8LPlUHkg7yhEWeCLIHVeHhuSVhbq~dndx1MDbKjmbOAg76T9Yo6MMohNvk6-2hzTYO7Hlrh6wNIEszi1xE9FBGf05ABrYk9FTjDXy3HMmiRkqo~8nupyY8eUXJ7OidxBujbfDlRpoHto-zVyiepsszaVGi~cnp-fbisgWImyiwuGUtLoD6E35go6V~gziDbBPJLCUsMk4Edy2mD1w9ADGG-9vPl8BSPJUNXE4ubw9ivm7uyvC8BI679JP7tPVBFVMjcxqoZv-KKDTra7DHl-o3Qkw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 459,
+    "speaker": "S4259306700361366",
+    "dur": 2.1310000000000002,
+    "txt": "हाँ बोलिये क्या बात है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/459/audio_filepath/audio.flac?Expires=1795786556&Signature=RFhVC-bQRAZfc~bwygDx8olmSTbbjV28oqtJ5TDAR2NFKwrF88Gxw7rHVxkfw0L46C2DHrv~olUI1f1PEypp4A6uQ2DgcRH~g8Q3QaOGpm0D6juJgUWnRNTUFhkf42VZYgM6YaTErL5p6647XNO-pJaVWi4x7OoZEPA2LXQo5pH5ejBQ35U1baAnvkW0WajmPpolfHpg~kwNVyUMy8gJD7TJJG0R61nrOalQUWc6~WU~UhuNzAzBTRydG32HjqXp4iFZz7sQuP~7J1acAky1YZNcu-r6CTPZtahhYwxe8qcxBLIgcA62bOPJteM-ZnKCxJxgnROEkyGUKMeoY2QlPA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 461,
+    "speaker": "S4259306700361366",
+    "dur": 0.871,
+    "txt": "आपको क्या चा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/461/audio_filepath/audio.flac?Expires=1795786556&Signature=XIQMdkCapMxYH-vVHyzJOlcJwImPgLQfb7Pzx3PrzIu3PTGj7us~QNB-DHKbBfKuibCEzJTqu~wUOHRwRSD7K7764timvrNAwbRnGU7p9l3T1f7qVdDQsV9taxrkU5Mm8Evjg8qN0Es9XB6d0qCWBUAAjglm~S861WDCc3D4Tq0pW8as8320b9eHxf6DYDXNzWSP3DGKVPCGW2WlYpRUd~BhG6ICMZoQZ8tZFK3Zb-0uyV4fDG1vPeYR1-G~gen8gvBColkwBZdgvMk7kkcx~46RRNg4rdrJ~jfZ6d5g8Hq27mRJvSt1J0CK20FmJK7MC0LchBHqn-K944Kf-3BpHA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 463,
+    "speaker": "S4259306700361366",
+    "dur": 8.991,
+    "txt": "हाँ सब व्यवस्था मिलेगी यहाँ ऐ सी का व्यवस्था है पंखा का व्यवस्था है पूरा साफ सफाई है कोई दिक्कत नहीं है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/463/audio_filepath/audio.flac?Expires=1795786556&Signature=aIbcCgfslq3J-0uQ5WzRzLU14-GS27gjfhbaZpvCiBz0aniDhTGgfBjIiU6SFLm6NDavDmwY7DaI6vp2uCCAiF~My6JQsqrNV2isghb2uuzzbOuMlOqye9PLyYvJb7ud-CvFhzYt~qh2umcpoHxraP6N6csSIyRt1NwZ1rRuood9BL~Hr47Kf09tFo5v8dbB0vFWZvpJOmzDdjJK4kJdHlIfMUpHmE7gjNCH7ElZzCTkIGnxYdxoMxebyfn4dduTj2n~8hCkSjAw8pBWMBIbzB5N4ey3KxMr9YXAOmW~ZGwMHhZlJzlS-nSjMPauqIXWJmsAp5ppom7Ha8WgPcnR4A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 465,
+    "speaker": "S4259306700361366",
+    "dur": 1.956,
+    "txt": "आप जो खाइयेगा सब मिलेगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/465/audio_filepath/audio.flac?Expires=1795786556&Signature=sZ4F-YHMrtgM59QoZdPvoG6hy~T3FSVpUeg6FsdeDNvvKRGXDSargqoOgl~RWk9E6-wM1TPeSRDRefOv0pHUBvKveRjkyNOw1-tGafzCHqGYcjyMIwXiAbfnUIdh3ldHUrqrzzJtDbGnYk6pKqHUPuhktbFKvbn~YKDiG6v2KFKBAw9HmRgQ40m143Bheb8ziTeetSErcuKozG6e66emMWNvForzQ2ymbYC6q5nInTymIsciXmi0wD5bPaAtCdiN5yBVc67Tdps5CYtVlLgROl8Jw2~-f0BqAtuykjYyPqWk7skh-HPmNzLFH~Zr2lZ19ScyfTB~Lg5SyV8fOLf5-A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 466,
+    "speaker": "S4259306700361366",
+    "dur": 0.93,
+    "txt": "हाँ पार्किंग",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/466/audio_filepath/audio.flac?Expires=1795786556&Signature=iUtmfRWfZ~8aTCssBKxH8Q-k5d4BZ3LSydk~PdPQHW1SeOGGXasUqZlb2EFwUbgdC4M7k8UR7O41zKWEXq2rcG8FEJLVHNo9b0AN9qLdD5sTlUsd5tDl-gI5~aD6gQVa-qKnKIplZhTF4G8ZOlW-eOPFAxgum61batZaSq~Joj629rUx5zvCsk~WJmqphUofRQNjYQnLY5nwXh7JF~QvLa27~SI00nCfFn5-k3jK~uIiOWRErQVr9QvfBqbddWuiHZv7NcDUhufusNyaYDfVlTQuTemh8-BdNEd9Chs55n1KGOOdCONtmK~pLKEjWtGYNXpGesLgr78kXNmg2gJTJw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 469,
+    "speaker": "S4259306700361366",
+    "dur": 7.359,
+    "txt": "हाँ पानी हाँ लेट्रिन बाथरूम भी है पानी का भी व्यवस्था है आपको कोई चीज का दिक्कत नहीं होगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/469/audio_filepath/audio.flac?Expires=1795786556&Signature=aJMRXNL8g7DlWWh10CT2Mh9dIgHUvJini~ZrjvMzBVirPTDwqvwbOmJ~jvXMYqhOfBCeA7sO9F86X~qBKfiiaNA6DsVGdO0BleJ7lTGI~VgslBwml7OZirV5Znuau7Q~ZywFSYnFMVh0HPsMJg98zNDIrsc9O1DQUM64GyZ6YPtN9B2WED4CcxtgAJ42vU8y1m5mmncSP3dFfiMEv~9QEaG-zbOZ1D1QxAF9~ywrzrBHKvp~Hx8HAqdZYx4ZPrpybFrH9PeMH4f9~6L3Fu4QRBox~UGCPZ0~hPHtfBuprsaVlfClYFcLb8HKzhIHrZjTRhcKl4eIkhEU19O2ZPWCEw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 473,
+    "speaker": "S4259306700361366",
+    "dur": 7.263,
+    "txt": "हाँ कहें ना हाँ आप आइये पहले सब देखिये सब हो जायेगा व्यवस्था कोई दिक्कत नहीं है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/473/audio_filepath/audio.flac?Expires=1795786556&Signature=p-NrOehrmWQVW~UlTYElDHEIBocZyZhXmW~EbJ2Lu-PYE~NV7hvCHFrGXFg8QXtFJQ5~6537UrNOUqatVp79l8onCsvXAfPAQfIcsg47ZKwACNnSvrBiQW9~zATQoTSakrSuRj5NrdxasM1oKt2f0CPb3nCKWo-gl0fpn9FMEUIGomGh6eh6Xl-h2AyZ0cz20So2Cp8k~qK90DO2JYou6DAxekua2U7jR7Boys8G9aeEWPWKGJ2FkuBsz8jV0L01nOjXC0yJMJHrAWTZtwGGDeTKHB2zCj2FaVRJErWzKPSpQwXgNUzBoy8zHm9L9G2xi7ZCclXfzHMASPKyQATbbA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 478,
+    "speaker": "S4259306700361366",
+    "dur": 4.0,
+    "txt": "आपका ढाई सौ रुपया प्लेट होगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/478/audio_filepath/audio.flac?Expires=1795786556&Signature=JR39z1SAKyROPetMdD9ZVPXajuOCBiG-8E8K0LnZcgZxEzVzCwV2l9~Em-kxmnmM1ALfvLOP3fBouhG8gTSR0TTHTH3KIwkYM5dlAMYiLcpZfzxVa7umpB9it28gjwjHM8x8lpbo8BvLu-mGEppQ8YBnIXJzI4BpTCiDlDYb5us5OCGRULQEXws93t-Dz-hamRo1gDmgoomyemMntUFp7LzJZEDDEw6efGZkHRHiu4muhMd3MbCE4cUc0wbzNY9xzwUiWTaEZ8MW70JD3FzWS77HKSEzGw2oGHKxI4MGAX1hPyx3AbafoS0EP0B-bbQ3lRXyQTOIxQyoLYYfYlSnLw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 480,
+    "speaker": "S4259306700361366",
+    "dur": 0.737,
+    "txt": "क्या जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/480/audio_filepath/audio.flac?Expires=1795786556&Signature=wb-fdKG7UeP2PC9R4WozHtWSusdODlRaIv3HVmIcuRBIjuygEew04mCsolgNWDTk1Z2fZ1WbrgQm7rpqKUr417fjVngEPWW8xhiaDtrj1n9mRgRcCeZnUT1fXBel0Ee2QT-QhT843jncW2qj~y2qpKIzh5W51lCEETF3xC2cee~T7P07R1C6EJnM8ZKUkfyOqsUk0DZCnDGMqwhBcbXWezL2qUujzr2P7Fxyw5RKk~7rxLsQEQ48x3pxPQGOA3UhwF8ecTvxZC4xl5cPt0ac9-chHfMKO7b5nj0tIU6C1JObzBL-EYc~MC5AgFEB1EfX37ysG6tSG-bxAF2nK55ILA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 482,
+    "speaker": "S4259306700361366",
+    "dur": 1.791,
+    "txt": "हाँ और क्या चाहिये",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/482/audio_filepath/audio.flac?Expires=1795786556&Signature=EkG0JK5YAb84VJ1NhaD93-PJwQuI05uxatbb6dRmow~FNeTxwPtLpx9j2ynyO2rTzMlX~eYosyE8QZTI3hMb5dCzWbGShBSgQWypOUPyBvMFFOzWZ1EHpfFM2YR7qSCR2K6uXfYZcRQswVdNxadjbZ4RO6sRaXXjaR0HIO3uphUkKF00Wv0BuC514rRAy0rd5tBhTnO~Rqcvw8pGnrnifRAODEIIlHi5IdV10zDkzcB5DIQUBhMqJ6W9RSA~L5sEyVZxb4~f8bIGtr56ViKTKU-sq42bxLobO3Q99BowfybcHNbFojMvRSv5O1J9vzlNAoH32XRfRTsVT975aQXotA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 497,
+    "speaker": "S4259185700345482",
+    "dur": 5.058,
+    "txt": "कोई भी शुल्क नहीं लगता है निःशुल्क में पोलियो पियाया जाता है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/497/audio_filepath/audio.flac?Expires=1795786556&Signature=vbmlYYU8YGVEH07JBA9xwXKym~b8LIRbZNwj6YhK0rpHnZjiW9x8PXW4sEKGIfKF1uVnqzfsI1ZmNRjQ47pj8H-TIZzejTeHk4HO8bhzntmt3POUw0HA0fM8JN2XSo~lPW5X6Ez1ku3I4v~x8hnl~K0JuLZilHWiz29ZCO2ZXbymE~wmk4n9FWIgM9B6kJKA6Wmcin5rRgcgu1AiOd9l8yQvTaWuMZ5~OHPjMNX6w8Q6J7zJ16CqH27AZfjoHYdiC~YM8e0WTZR96eJZNiF6QlY3p2tGu0-mWOoWQnxkM7MHpLip6M0nui3lOnAV808Oj~Qm5ckjJ8s8Umx49wY8gQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 499,
+    "speaker": "S4259185700345482",
+    "dur": 0.604,
+    "txt": "चल रहा है क्या",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/499/audio_filepath/audio.flac?Expires=1795786556&Signature=qkooG~WFk4TNt88-sHwSURxMJm96dlukRwUUmSSaJ2x8kzFkB5s9LJ7jxjroK6uJvnobu95EYU2AEI5Jja1jpPiTbqey9iuQ9qtPCKpPv0g5PbrWvNXZInXUnVmh2OPSaaivPrG1sersPSOLX4h2-cNnKXbUCF3Y9LLveqa03UtbUAW81tTmqCCjrcjyDJxiFAqcXCWwBYh0bxWKFs3dGPvnBm198xGM9CpRSN4~53FAfD9QZ1SsERL5-bNSjZloNQokFVLGNJdeO51twznDRBG5PRIbKsBmTn2RPfF4viqBIBh1XQK5tDmKG45agd-whPDNDER7mzDqF6aOB9qNjg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 600,
+    "speaker": "S4259324300316987",
+    "dur": 4.098,
+    "txt": "अच्छा बीस ग्राम है आपके पास ऐसा बताइए ना सर अरी भरी बताएँगे तो कैसे समझ में आएगा हमको",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/600/audio_filepath/audio.flac?Expires=1795786558&Signature=gRA5YUWGKpn2fJme7ckHsqhSPJ6W8t-lZGOxipkXjTKFZpyNg3OFZlfCRjWMGbHE7udG9RVYr1lERnZedabw8lHyFqOTlBVXch7yccSkkPnqsSHyHPL0xW~K~pNVrVmN3LL42p1gMAO4xYWtjAwHQolK4UabUrt7oazMYNpb7Jph4lNDa8eMkCO9MgZ37f3O7E7mcTz77JWslIOEPq9-2pVzMXWmGRCL4X1TkauJijZ9aIrHYwb4fOXuwHepxAWjF9l~wYcySLqEooRT-ic-qmpLoUhDDaDDN4zFaCH5JWTjyplTe8RC3OlobIvwC1fAdETHKRBQGoq2Yx7Gy4dmnw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 601,
+    "speaker": "S4259324300316987",
+    "dur": 1.217,
+    "txt": "अच्छा बीस ग्राम है आपके पास",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/601/audio_filepath/audio.flac?Expires=1795786558&Signature=EkCHzyfyv6sVLUm3Q0T29kFVtPEqPszWrDLywKNZ-QUEuKs64-SHS6EYyXU0~tT9dc5ujOCzJOszGVAoHUrHwPgYol3zHu2awvc6uIcZPyyTPbMp11e~r75s5ssF0-HMueuLy~T67SEerYlnr16fXnd11XSa-FwXZD0CDtka9lvtI4cBRCA4GMLoAyp59pUgG4hUZrFMBGJMzFJJBy2KULEKE3ut-QFJraM2xtkOkdBksuJy~SGSd3HL2nsuJJ6r3Q5ujpEQbTNYD8Tkr1Tjz6Qx7LGO0n9jQZg4UIpUtWty-P0GgfnUN--bPJHmdneRXdEjAzPdqWTzcSqc1pAFDg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 602,
+    "speaker": "S4259324300316987",
+    "dur": 3.616,
+    "txt": "सर बीस ग्राम है तो आपको थोड़ा पैसा कम मिलेगा सर",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/602/audio_filepath/audio.flac?Expires=1795786558&Signature=lRsiiQ4nuvFW9F-O48jjai8Aol4Ns5RSbpS6MBHOYM8mj-O-DhkDiBSip2BbtQz3iuhYDIyC74t4T7vB1yBZSS3dCgzymrOw6hut3KjHHf0s9a5LhWEXMh1UhbcCQUqS1sabeC9eFoVpkaE-vExbNeh2zQ0~iTvTZKRejr2hfiflQkN9iE~d-6-0uj4OK9Mdh1lNNlKo9vhqOUmRw7GtUBTl3WoyvXHnyWGIdjN8wMAUhShj~4oqgzqLuFSWeNboh16sRZrLcxXsV4nd0VJq2v~IB9p0BP7b6NMtq6Om4xGxQI2gZc0sUjuWyyly2qidPJZd38XUroFl9ROQiZ89Uw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 603,
+    "speaker": "S4259324300316987",
+    "dur": 2.079,
+    "txt": "अरे लगभग सर दो लाख रुपया आपको मिल सकता है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/603/audio_filepath/audio.flac?Expires=1795786558&Signature=mYHLKl88qEEAaxbJwxdepLMyG1SKQYql0zcrIPiQSQsRF2tfdedf2H4th3AtOnMtqZ2fdD3qO7GkKkqwK74fiTpI-3Fjn9eKbn5mmbjQVtbubtHOBk5i497kUbj0H-hhNnbLsIMK9TrTzHDl0y2bXUsTDHLCd~fBb0txE0amc2LNPlfAUFt01MaKM7keCsrLF7FAmC-6cZSN59-8BmltK16LBGgrJIasXRJrGayfnDTx7L75yVq71D0sR5pTlQI3HsVY4vOxEKxeXP~cxqm6MdhGqDDXleluiZ65IEmdCSN6JqFjG4w3Y8gNQLl8PS42MKZZ8bP2SPKMMM3wPd1m2w__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 604,
+    "speaker": "S4259324300316987",
+    "dur": 1.6,
+    "txt": "हाँ तो सर आपको मिल जाएगा लोन",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/604/audio_filepath/audio.flac?Expires=1795786558&Signature=DSxvCrKvL0akB9Oqm4gU384MZPjCyD1Mh6K8KPQDSVZReMRxHxZx8MV2YBK1Q9W9tFVShNfVr-jAjB3lxOLJ5izjJ-rTdzxeXACwQ2vRbYPxbb0wkK-6CEQrlj7BqOidmdnHvdTq4KM0oQAxSuCBZULa9xEo4cTD346vPy2oTvaud9P8GXzgKmHWu7rzDzz2iJCc-mVJB6xvJSKm8eAzSdaijVSgGMyJCSbWVSfmOn9UrBLz1eIi5QMNCfzBX0u6PF6YPXdfA5OLtxL1-LNziRaa1Fp8Q2TjWUQbHaYSWLU4kiSbCZjMEzEL7zWsgRSW1rbXktpeZ~7-S4-Co~2TFg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 605,
+    "speaker": "S4259324300316987",
+    "dur": 2.465,
+    "txt": "तो आपके पास बायोडाटा क्या है सर आपके पास",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/605/audio_filepath/audio.flac?Expires=1795786558&Signature=fuqQWEuvXv2AU7niXrpjLgeAXiacyt4725A-kmaprxTYBcWUBKfkLGSc4jdYWPHOVGkt1UgeCl9bhqLPXKKemU1G90br2W4vQs1NS-KNNqrX~Lh~HF9kOQrM-X56YAUZIX9DINwW3UQaUomQjs0t4VBNv5i~ZqtbvY1ufCNsNZcovEW8H8FuajDIVEKrhzKrUX~b-GL7rd3z4xRPezQaEi0uXzOYl9JwC8QLJcOUXIono5P1FAs7DWABHjOUgssnD8wvnZ2t~HYriNIwGLahXGBfCw~ozaYge6JK7J4A68Oso3rW1RcEtO488yERoyvxfzzkeM9FwKbbIm1Zf9jCuw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 607,
+    "speaker": "S4259324300316987",
+    "dur": 2.27,
+    "txt": "बस वही तो बायोडाटा पूछ रहा हूँ सर आपका",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/607/audio_filepath/audio.flac?Expires=1795786558&Signature=ESOtFdZzwAcq4cEoxHUAUTTJOXTrejW8vgPkmYtZrsvg3FxK1kiPA7bHHhNDHAMUXNbP54gIdK-XNg8TL5XJjkPW3fJNTcaLCw8SPSjC6VVrBRGzqtQreLkZe74Y4Rw6fvvpJPxe8KFwIOzTEQy0y-kWvdq0j2HwaUuOFUvprsgjExuMGPUBQ9C1JR5-yu0B~QKBrOSPcr6P8932VIwOWMcFHLgUfu9Rhx71xkQ4Xg-jgwdv07cvGq6qMNROuxyo3oN1t6C9X1rlT7za0Efx5cTuXgANMV2XHVtqSBcixiRlK-s4N-odE2a1Iv0IzQyLj0huPe-CUmzErr607HP3cg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 608,
+    "speaker": "S4259324300316987",
+    "dur": 3.903,
+    "txt": "नहीं आएगा सर आप टेन्शन मत लीजिए आपका आधार कार्ड दो तोला सोना",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/608/audio_filepath/audio.flac?Expires=1795786558&Signature=mJ0RlGPKQOcr6HT1JIE9X-mmQxfJH5WNF5wmyFAlmk-8Kkf4~bow0Tv6xmzuKHGF3wXx-0mxb6nb0ELTOw9DzNTK0EcewLS7EQZlj2vdsXhVUHIGhpSYbnC~w~ZNQ3WBu3qSOmWv8a9lNJdBUEKu36NEnNqj8yLgx9SQ2qtY253R9Kxp3~AWQsgiL0Lnm6vmfdRtAwO9QHExZVzfcbQkV0vNN1JP4fALin3RskSK6NTbaOjtG-KgKJnAtpwgqLrWPnnhTK71iMx9qxYetlzd05FTjQ~Y0oww-bdyt-kjxX2DVL~xnN-vsmxC4h8j6e88dgozNBkRFRv7bJSmP7h85Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 609,
+    "speaker": "S4259324300316987",
+    "dur": 2.946,
+    "txt": "आप लेकर आइएगा आपको सोना मिल जाएगा अरे लोन मिल जाएगा आपको",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/609/audio_filepath/audio.flac?Expires=1795786558&Signature=dLCsih~uYO07i1ehgb7-JnE6Gclc-Wo1WcHTcmrROE0HU2B8CWcsIDrsuT28FhyVwz7KQguROnyprE7LsJl00ZPCE4aawLHPpXjSKLo8W3ZEgdcnICTE9XJgOLnv5gSnxu~NMFjtE3NqGYLaqopejOpjGI5GqI80dZqmYtXPUURfJseuThaUnGNkbAr~evVdqfVoo8oz7hxQWNuPkK9nlNgl7WV3OUu73x26sKp0DdFLMe63JmWBj5y5TIe9nr4FBhiLlokbDuXs3J31X7ySCiv-dPKOr3tsO965NOTplgMYamUp9WfGXVDSAx24XlIyaFlMImKiywm4K0OpYHEeKA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 610,
+    "speaker": "S4259324300316987",
+    "dur": 2.6580624999999998,
+    "txt": "और और ज़्यादा की पैसे की ज़रूरत नहीं है ना सर आपको",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/610/audio_filepath/audio.flac?Expires=1795786558&Signature=ULfK01lk-ugxD8CZFoqfqOA~nneHdChM7zEXke854ANpdtr1v6AEsjiZpm0UKlObKgk86FWEYk-Lmbw~99XO4vVsHL5nD8YUQKWwfumaYJuhwMJcxhjkQKFaiLBrNje0kPWzFEl3dRsFS3wU9HmuLCsqZnKz9brMQv6C7lUHlkShv6l1OntWPQt966yNXZC-K~1jJIdhSowAcoUr4TPWz3zzq90JprujkGFY9NRcac4j44CqfXyPeuALCC6sc7idRA710eKao2PcfrgJ6tiNpAF1PQgSTbzCLUg2SgDwZUhJigBdIrynlGfuaFKjqVk~Jf9WEzStJMUuPfEHpTh2WQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 611,
+    "speaker": "S4259324300316987",
+    "dur": 1.887,
+    "txt": "दस परसेन्ट ब्याज़ लगेगा सर आपको",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/611/audio_filepath/audio.flac?Expires=1795786558&Signature=lQyI4~PKjAYb8HaLj6ql~UPsSNDnNMrrqxiOInnVeRYCQS56G7Yq0U2Zdyd0RCimW-TNHQn2AUsP2GaG3zG1Sl9Gm~Hf~XGhAi3UGH4TuiUD1TUfwoYAd9RFPAxlJ9ewp3QAX-yOoALq4U-5GRewjTpRhhRWpuScC86wgvi1yvGNEy7Q7VZCQvOnM85lrum5~uchVAgc2H6Z68GJwaCY-T3XGfDsy5WxwYi2NJLz75F4eX0iAHq766hzozI3vF6oufcvICgSNFFZXf9QA0x9Xbk1mghOCmju7aVofzd55GU~bkyFuaCUmclNM3a95KE8lJpY1xxDEJIC5B1Lq5yPWQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 612,
+    "speaker": "S4259324300316987",
+    "dur": 0.545,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/612/audio_filepath/audio.flac?Expires=1795786558&Signature=w9TLseE0zx~uXz0IdZ7em8Ld5f7icWMd7kcanHuRP2jz1YB0nkMEZ61XBLBc1mbqLa6fZxjRryE4SIim6HE2bI6~XaWar5qOo~U1M3052OoYbmIudKGN2wiW55QYmabFWQ82KwLxvEqedtNHfP1hGuxiTpC5YqMhB9IDgL7HBSs2vSwk4o5ymmT77LGp9xT4pv9nVisUtCkS146gXhIhVLKGkrP9KHlvkctWaP9z07kEj7tpWUaKV3W1hEwMzpDatU0A0gW2UdEkS0lzzHcKwi2GEq5-SsH-4A7WIoCqaCe2uxpWKntWfP3FOIs48CZ-2WsAVQfUVQ7sMZ7yUxSh5A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 613,
+    "speaker": "S4259324300316987",
+    "dur": 1.6,
+    "txt": "तो आप पक्का श्योर हो ना",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/613/audio_filepath/audio.flac?Expires=1795786558&Signature=Qab-q7sEmKqSbaiUaaLrQZxK-bZ1GAGEyA-Nz~J8yzri-xxVIL8tziiVMAKGEt6oK9QWbz9e1PuckYGzY9f8hOZByVdPjeHpL5LSpQ1ZrMFiN-ybp99YJtlvoUtfqSa5NIlAyrPzyy4Bz4tsnW3SvcotwcWojeatPMBYjI2hiSTZHkdXfUoDmBHrWJV7GSLlV49k1rGPZZMCuVf2SlRAZUl9HvN6Zpb95tJl~E8IthJ49o62C0ZJEwUbVmDSXUju-m3DxSMr15HErZMJawtWJhI2J7wtfv3h7cJ8nS45Uyhmt9UB74djlaqNa8g2oBDAE8cfkpb5RbM6nb9X6wEBOQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 614,
+    "speaker": "S4259324300316987",
+    "dur": 1.217,
+    "txt": "तो लेना ही है ना आपको",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/614/audio_filepath/audio.flac?Expires=1795786558&Signature=BS7Ic0aqhARH8yg0za8P4Pb~I3Vov~917dqszIA7sjVCcVxDFU8bPky5-0P9iVTzxAW2roGKwLR0FiRdZEfkp9NAaxC6~q6xDfl5sirVCcsxJXtbeo3uauvSH4S4iFH6J79Ulnq6t6yfpcVv8KN1NUZ11caWqY5nXl~VrtI6T1a8t6SPmpSjMYO-uNEUG7MtqeWO9mrALeTU7Us79hY8uOSzDV9I30Er~pUmqxU6gNzmJo18uHf5EjM8RwS3VlVom~gUgSfkOqQyT-AG1SAR8eHQM~U8MUbWH8H~u8jTsCxp4N-51AA9qpMoOREQOPCuYHkmhJT-uoMfv8uah4RHwQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 615,
+    "speaker": "S4259324300316987",
+    "dur": 1.791,
+    "txt": "ठीक है आप कब तक आएँगे",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/615/audio_filepath/audio.flac?Expires=1795786558&Signature=ItbbF2L8H9-hUdiiN03zcQq0DgnhxvqzCt0TEhuonyOsri-9GSylMQm7bo53gbrkc2gop6XAs58OoeXDtOs5PjVahq5R54xT9xSrYv6nwz3mwDCUKEaF3jgpUyM3rtXwWIygwPMUoqqNRxo8MICmoNB0NupqJoa2HUnXpad0Ce78NX9AOmVP6pova6yLRmDofZDtS41su0~Z6mmxdGg-vR-C0H1zl0SR7OcIs1JNqlW4ybaedhlJoelOTYa40FzI0lb9oRYie-srS9BwYDXJnWeUjzFZ2hDQv1iVe2voOZykIN21nP-I4I1Mo8wsX-dO-V2SPst37TrBz73mcZUbdA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 616,
+    "speaker": "S4259324300316987",
+    "dur": 0.737,
+    "txt": "अच्छा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/616/audio_filepath/audio.flac?Expires=1795786558&Signature=WAo2WcYqILP3lsfO-kSgWo-Qj9wdinBQXObQGzQno4h4enF4vh25cRpSOQk4BOGzs4U2Qp4fa2oy1DS6STa4A~aAnHjYE-ScE5s0qm-FHVqVpPXMtqm4Y3AlVOsLDDO0-9Qd3vNkqhdT4PuIzhN7cXimxjBKbazuV2GZeBh5hM0n-RBzdMLeNkZKIzSkOinhFrBr4JqUJu~7gxsOgL9HI0ea5u4TiOueBgc1WARcpNtnHrO4nuPLdEtHUcmzzKkY7yJWFsdRTtZxxf9ILYndqb2sLhjNTb16F6m9VCndQiGTVGaws4HoRZZu-BNCk-f-27H3I2np2XZ0UjBToTHdZw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 617,
+    "speaker": "S4259324300316987",
+    "dur": 1.888,
+    "txt": "तो आपको दस परसेन्ट ब्याज़ चल जाएगा ना",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/617/audio_filepath/audio.flac?Expires=1795786558&Signature=N0mOoFsXvELpTp0A8ytrCCu1XK92132QjNsOuFvwT3RNV9akyOtzDwVXE2MYEb8b0lxDiVpYsF5R3OVUYDcHFhy0kVzYFBpDVXMnlQbxwl91wapaNuBfB6hjEtHWZv9IzrZrMm6RFDNldl5WjiNJeCARsaoerT4ubejvWYmA4pwXJQWyJT3MakFrYM6meXPZW3Ocy9CAtGcuJsx2zvBM4MK-i79IRo0Dj17DxWZ-O~v30e5xVhBSvvc7gOjbKzF97F8yvZmVrTgU2BBS9fqpNLe-IlC9mwTTrRU373YSGxNatStsgg2JksCaUevJN0DGLhKL-MRGfBe~Gm90ucOU5g__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 619,
+    "speaker": "S4259324300316987",
+    "dur": 2.5380000000000003,
+    "txt": "बताइए सोना कहाँ बहत्तर हज़ार जा रहा है आपका",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/619/audio_filepath/audio.flac?Expires=1795786558&Signature=YOO78aloD~2NBT9xZH95dkpcVLrxwJHakMg9fRVmpDNL3Fkt3dQUc~o5~XZILmjm8iPSl07strL9EnuhkQSsDK3WnlT5zis9iK1EFPuQiJ0bqjql7Yvqf-O~g4gHCK3Z5WaZuq4cQlPtiyJA5AGMVlofXjDhbqOwOviyR02HCSn2OMV-GWkgu7DfEEuLVTskBBDpMCup51lL54HXEbOGtFMX8xnzEHpGs0ZfUGXlqlyjS36td57V5chugc7MtE59venRZMYGWjk~yp7DXSiWElwaQiVtTOWC8oFSLdTmh7xZZz6DIAuYqVkydieMxOk3Y7mMehFST~3i-TxD5POoEw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 620,
+    "speaker": "S4259324300316987",
+    "dur": 3.231,
+    "txt": "कहाँ आप दो बीस ग्राम सोना लेकर आए हैं",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/620/audio_filepath/audio.flac?Expires=1795786558&Signature=Mo1dAupo4dM485B0jmsTf35~JUwzlQZfotIrpM6WHCdM-xISmA98aVikr8EQttkb7LJnf90ZXg8XulgfSNgwyHvireeo4c2oWHV6mLEwMoEQ8r4CicXfEYAM6rsQxdQUxQ3k~zUyV5SxFIx3E~Zgj6TqQeJLe7W-OlxvW-4RPQm~2qWBzgX8KDAMm7GNdluwOcTzp5LG0qlERRz3eZBuC~Kzv53L9U4TgTDplSy8PnrtuIExbi9bxrpTH5zyBFW95CgvQt-FgECAhGkvCTOcr9ujQotjnOZ3xDL2diO5J6Av3wrffBSAzfJuoT~4s0yAfGiRdopWioBPybYowbXrWg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 623,
+    "speaker": "S4259324300316987",
+    "dur": 2.85,
+    "txt": "अब चौबीस कैरेट रहेगा तो आपको लोन थोड़ा कम लगेगा सर",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/623/audio_filepath/audio.flac?Expires=1795786558&Signature=dsP~uejyGiUkTaVSksbkmIBRTqj1d3zyJhs1wTg4pd9QPsfIGJxhKmrHo-tTkdX8RZ4blQ-XS-dKLTh3daqyMGgUe56P8CcmlCho8VRbM176Q7KjnMY1oFf9aHB4g0Y7SZX5rmjYboNzN0uWaXJBzOf3vPbj2kGlIXxUqOhz7GE5T6wiVO9RChdU05nKUiyfK3FvhChO6R84RPMeAt~Mj14IWNSXZtgcqPVcQl6dFK6Ie3kZKK-4xASyK8IY-NbWP2rV-q2y--fYZzlawDqR6oCQnP2SwxGALyMl13-U4G66UkQeGRSHB-vQGr4Yw3qvNvDGVPHJwhSmNEKGlho2MA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 625,
+    "speaker": "S4258823500301265",
+    "dur": 1.562,
+    "txt": "अरे क्या पढ़ रहे हो",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/625/audio_filepath/audio.flac?Expires=1795786558&Signature=lmNvW9bGE6LjeyAMdM1STKQFRWFZ1kwMGvjG9RQrhAUX0K97KY4iq3GmjqDOEQUchq1vvw~XAD8tqTD-c3jaBeeEZBaFdqHBPjnUbjsRuesiEAuMPJ90rTb-N25nQSuTyadg6nRHrND4U39gY-NoHo6FOjqIQVoUSFpXLUK6vWryi7VfNwfCou0pvRjYiIpqTPbtKvpeSNbA64pWBI~T3u5O~JyvMkM2L0UPtWH4XlCHRHyV8ilQCgOOoK2EEq9xVp7YYM1cvOJdscAwsd9K0qIEWouX1NZnKCVxQdyrHAKaWqzDewpK1QN4zzuhQydgxFCu6oEl5TXRlt2m-ssaLw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 631,
+    "speaker": "S4259063900331131",
+    "dur": 1.837,
+    "txt": "मेरी बात क्या चाहिता से हो रही है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/631/audio_filepath/audio.flac?Expires=1795786558&Signature=wBUhcYktw6xP3sH8nFdFoisTUzymFotadHWiRbFlxHZoyf~QH7~0vl9rZWCIMbUtsII3sHcn6xij~2l8lTqWX-k33Fpt0H37X4vxyiBHgcH-vK0rQ3F-uxplbF~U7rjM0i8-bF2xp-sP2ViYXS0B1w1vCFD8uVOtQvzcEffgD4Abz4yygsApqhdVdV0Nyj6SHeu1WkrvL568htj6vmu3rPgL~t0X0s6nf0vKetVqtwOGj39zhMd01fluXWRu8i74sDaYv5v13IsSvRDbdEfSD1r2~QPiHWXcpErgXiHMIRcFnvnoB939m0ADq2OyhbKZyqsMddizBsvtnKV~hIMz5Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 632,
+    "speaker": "S4259063900331131",
+    "dur": 4.304,
+    "txt": "हाँ चाहिता आपने लाइब्रेरी से कुछ बुक करवाई थी जिसमें साइंस की बुक भी थी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/632/audio_filepath/audio.flac?Expires=1795786558&Signature=L3wUpf4xSkpajRAZV6gBVP1Ln6PZpXoMdM8y~eRNK3U7gqG5ZTI9lXne2xT6SM~4EEWI91pVtd05a8O6AOA-cSpkHYucZltoQ0eaFegIzptRLG2tyuZpKfB4zdrojZKEkBpYAs1cOedjGdvyLu8zWUmIfvPDb6cGM3BUJTEoPWG-xKqLc4o8A~t4vZM603v35QU4HL~jEBNN4P0ZNrFWLzHGqXug9nL0cK4ZYvndATAzWxfAh3AOE02HODCqjHrYr-6V8Eu0aIRBqdoHYV0M2yw9drIrwvJwsi-CVt309doKn3W1xKh5nC3qor0W59wZRF1iTFg9aMklpVC2dyru9w__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 633,
+    "speaker": "S4259063900331131",
+    "dur": 4.277,
+    "txt": "आपने आपके वापस करने की डेट कल थी लेकिन आपने ना वापस नहीं करवाई",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/633/audio_filepath/audio.flac?Expires=1795786558&Signature=Ps5dHrYETqcZnWiQB-WZtfeNUUb47-8GsWTNyGd7hPZUIy3vIPnmAGjN7EJ-tUTQfFTz-bckG7aHgD250XKTS2m11gb6AVsrx9eVYdLuWepV3oHNP0vnD8kwluoMCVkTHgNI5YDZ2HUIfz~q3doxSeTGYYMSHRC1-AYPxJBjb3NtBAy3H2NW6JCGy01Nn-6dZGFrgDl7y5v2l4-h8S~EYuoNi~5IxaWtV1tCwab1i5FsUxkyZejv5KYcAXcNn89ZYd8EryIOAvCpYe9hoWoJyPxGo4Bgk~b49-jls51pUEtCEgpC4swLekFCB7TbWm2zDZA5dA0mGn9siAwhgj393A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 634,
+    "speaker": "S4259063900331131",
+    "dur": 2.997,
+    "txt": "तो मैं जान सकती हूँ कि किस वजह से आपने वापस नहीं करवाई",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/634/audio_filepath/audio.flac?Expires=1795786558&Signature=Fwph8Cau6Btv~LE-J0BMr9XREDA6eMK3egisW8PpbNi7R49a9x6WeiN3Bubq3WqKyPzj7xuoXXVkUOQ6AfPKS-YLEqdTckp7d9JUacymcm2pBzY1H~2Mniy0rPpHVviEK343LSMLxZ8t9vcdlOLDlxlU63Bpgw2FDTs4MMTpU8T9-Ew34KwhosfaUHmv9f6xdJe0T7pqKlWuoau-eqs1uBAnhKboPgDF48Lxuq83STnv-mJxsXrmE6dayZDwJPTYbQTvvaquo7edWU3kCpyWDj1wDKIpp6pZR1b5mmAJVIMvGEKm2XbD9eosg26-JYU2LRfTlaytR4YWt4A92KUpMg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 636,
+    "speaker": "S4259063900331131",
+    "dur": 3.9050000000000002,
+    "txt": "अगर आप वापस नहीं करवा पाए ना तो आपको अब पेनाल्टी लगेगी एक्स्ट्रा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/636/audio_filepath/audio.flac?Expires=1795786558&Signature=sFZ2EIEdEY4~phUTF0HgdDo--nf3Df3Otgw61dhyBSFeAPhYpOXLNGOLdXGHJ735iZwZokp6JxM4~ZEoWP3dr0jHT8GLZv46GlvSeDku7W4ZZXQSqmU5CzCGS2eFiidXzEe6SoridUu5CoEhZsPYuUCvr8mDTUbCTb2qAdzToT7kEjF-XbCumZWmfPbbGMBmGq7LLcKZrtYVQO7EaoI8iLQtoBL-IipcYu73OY9q~HdzIbfKRoOmlBBwcsG-IWFKxl1I2TMSCLiSIMdu9OkdKdRdzfcENAUZ7s8cM4vLzOMobPwfblWLeC4vFA0Cz1qZrn4sp1z-6zbsPxj0gS~17g__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 639,
+    "speaker": "S4259063900331131",
+    "dur": 5.515,
+    "txt": "हाँ वैसे ज़्यादा तो है लेकिन ये मतलब हमारे रूल के हिसाब से है ना तो आपको पाँच हजार ही देना पड़ेगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/639/audio_filepath/audio.flac?Expires=1795786558&Signature=C-ijisEPhO8mLdN4J~l5rAXbWVr1llPoorTgGmiFTkS1vVnHGZIkJLjDMa6m2xYPfAZeGtw3DCFkhIwJJ5xxNZPlOA0wEWufBZx1y6vgQMGUnznA4BpPLMdBE3yFU2BsqE-xDyIl82or9iSXeN0oOTbWhrAwkOnUSNrj0KN~Theov-k7r~-iH99djx31KJ4z1F5Q0nPvznLhyH4gUDw50xv8RjE3N~cYTEgz8a6wDviYIf6lh3vQ5W0Tx7SJh6kkobIDHD9WfRtXqdVoCm-4iRBM6SUORXFEQCp~rIcQIr~eFN-EbrnjpdbVrJvWVues02hYlz-bIiiIHjwaAAIyNQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 640,
+    "speaker": "S4259063900331131",
+    "dur": 6.519,
+    "txt": "हाँ लेकिन रूल के हिसाब से तो आपको देना ही पड़ेगा नहीं या फिर अगर आपको आप नहीं दे पा रहे हो तो आपने फिर डेट पे जमा करना चाहिए थी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/640/audio_filepath/audio.flac?Expires=1795786558&Signature=rcEDO1igiwlhLEbDCz8QD3QDxYrFOqgviyK0vXbPaguk3zdb6Fo-XyfmW8TqqnXdA8d2gsAAqqhclT95jpYyTyz6rgcShNCOIwFBg0NSKBjCEMmfnHUc9nGNU5-83ckLigP4YxMCVHucgqYZxoQrKRVjCJTDFduxro64-6JXiTV4ayeUhQH7y7oZcHzfE2bLexDNWBiuup2BtQbCdiZO3t31mDak8B4YvaGSfZzcrvfRhfn7nHdD744sJEp1mFYqMtB~2QXNSic4EuHsoci4PNHlvd4GdGtlRuJ3hgTpDqj1yc3u1ufd17vqp6ocV9M2-ECA7Ke1AEOR2wmTTUxNbA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 644,
+    "speaker": "S4259063900331131",
+    "dur": 3.451,
+    "txt": "आप कब वापस करवाओगे या फिर पेनाल्टी देना पड़ेगा आपको",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/644/audio_filepath/audio.flac?Expires=1795786558&Signature=MPTEgXv0YCwOeUqvvXAl57d3JaTjAW2KkiRXSza~KxGuUqgCSyCOpiQuPHV1riEwhlrO3nQO7GipMf-P3KYGGDjPnQA2r~lLpivp0KCZpnNTksDYBuTSnNOc2tJvMkH7~Mt2A2W6XqVRXqJvGTOikCHAmR7AC9CfmwaADt5UtJ1cKBnAImxZ1QeDMBtPLut11-KG41uz2novcFc2B~UmI0K2onWcaCqS6BafcyTznduv3CAa~kIMFbIAPBONpd6rFIEyAF3yCL4vZhZW1ycQUKCUho2mNRb1clTm9TZ8KCG14kZ~z83eRid5WOIbnpSXdDQtweDHTPfgWbhojNoggQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 645,
+    "speaker": "S4259063900331131",
+    "dur": 2.768,
+    "txt": "हाँ लेकिन आपको पेनाल्टी भी लगेगी याद रखिएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/645/audio_filepath/audio.flac?Expires=1795786558&Signature=TlYyhc7P1h29cW3AWcYy~Alft9u1oBFhTRsEGcTm65tp2h7w1FZcjdyY2LZvtjhZzRaO~xX4MErUHsgvyweyvOPDPafQmkT5iCvfbu~4QA0OkAOJ7tU~E5VWU~zx1vsNZy~Uoh-26qJyLlmi6TYcIu1-LW-9ytLNlRUcpgbi3otnh9m3dAVBMtDCBqqxUuTjrOWpTRTn5FtE~PsGq10Nr1pplMcjj2V-SM25vQ4331XM01tnTV89r5FXjiSNSyt~Q-RzAJ-2e8sl1k24~piuQ3ScuNEBZQLFRQuVl-Q5icRzgTZSISW5YOrGQta3RoreB9U38s5XiMHjLkXesnmwXA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 646,
+    "speaker": "S4259063900331131",
+    "dur": 2.875,
+    "txt": "वो तो कल करोगे आप तो फिर तीन हजार देना पड़ेगा आपको",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/646/audio_filepath/audio.flac?Expires=1795786558&Signature=koabqoVuBBOMgn4Var9alG~65917OCN9zyXOrVovj-nxuqPjNxibpNE~yWd1W7302GWB9hXooR9a3WWu0LyT-MBNIx-PbLR2SgDf8CqjBdPwuaycJEAOlri45RvN~2-e9zv3wqPdW9utEDipzCNswz0AUllQ6R7tEH9nAD3wZVvDEDBzM0QIuV~qpQhS6fW6NFctqAreh9xeYHABFVGYtEZp83VadZsJFz~uv4DeP9swq-kWdOtJaWX1eHEkK3K5Sf3emvYRQ9-qIvJ6c8crOHPsylUvJnzDFyQq-IxCvZr0IwC11IR3wPdAd-Dl5YIGmS1NNLAcuwmzm4xQgaPmxw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 647,
+    "speaker": "S4259063900331131",
+    "dur": 6.055,
+    "txt": "हाँ लेकिन आप टाइम पर आके जमा कर दीजिए क्योंकि आपको दस बजे के पहले वापस करना पड़ेगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/647/audio_filepath/audio.flac?Expires=1795786558&Signature=dxOvxG~tLj0RYbGCshDIF5HBhErc363fOYi6xPx64RzHZHWLr0G1BmZw0Gdk-r6hxt7VGxNyHyCuih4Pfl-rR2Wmr2~rVkslB3ut~rtMyNKJAjgOqq4mZ2EcLw9~2CIftLW-cAKVKfjxlYuLcLSZ5zfJLKf3chP7xurPbo30XIFIMa0Xl3iGDqwrQD8ZZ5mPMwgjL0nKyww4cOuJBn4yLNTY0ygfy2QpgN~gvXQ2GwNRiQ9NDkli8lUAUQmBywrn1I-~LgpxUusrTGo4Gifn~w7K-5fr0sDT9rtLiHvQe2mrCc8k27yIsknnYavFZDKdH5xty3Av7Oy17qcoCIXfDw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 651,
+    "speaker": "S4258029200389176",
+    "dur": 0.382,
+    "txt": "हाँ जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/651/audio_filepath/audio.flac?Expires=1795786558&Signature=HvQakCThPGeOusDkXO0OlGhZVDesvbWZ7Xnzs6lnP6bssYeV5EZGarpKiSOyzFCQSdNJQZ8tcB7sBroOuVAYVgGhQ2TGt-ZhEzw7MuuhFyWawGy1Hg9CQmF3Ndu5Tpi0ohlqYl1sUSRRCDC9SnbG-hvnJVY4n-d1J~PKmg~HThOKCEB3yzUAPCiTZ8gx9n9fKJ4PbSz-cSOk9wPyO3zlWcK7NQqqrIoFzqDioe3YNZmJg5uIkIv8gJ1VZMuKeDWTnwWQSRfKl2z2AtvmDxVDAs7Haf--mwokHbBp4SScMXwzv08YA8qONkKSjj32jSup~~IxTAWXTZH4nGhIKAaU6Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 653,
+    "speaker": "S4258029200389176",
+    "dur": 5.758,
+    "txt": "क्या सब क्या सब करेंगे अच्छे से खाएँगे अच्छे से रंग गुलाल लगाएँगे",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/653/audio_filepath/audio.flac?Expires=1795786558&Signature=GxnrotqFxnLKpw2mUkRwIbGwdckJeq6NK5Fp9sZM-iy6yB-6709n-ys1kEib4Pw5HWLbOVd2oeywvAuvB-7Fz4fuYPfoqCOJ1xcAvTokl4tdqMIrprrW4cZ83AgJiYnrgRdEztPvGQYV1BZH7vJFiHNHWg1wZ~A9WZahjNNSrTdUrwsX9hnDf2uEdsJjZ3WvJaoPCCGYAsMi10HpTSsVAdve3i2EWWoqRT94ILLnzEWFQ-xCNW-jcIY-utH7XAq3DnlSp7Q7jXt1tdErJuyAZpHaoPPMrrXJC5v9TzL1KfcWWmU3GHyIhAJhbbF71NHKqmNOh0X5cvDbJ568B6zHtg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 658,
+    "speaker": "S4258029200389176",
+    "dur": 0.609,
+    "txt": "हाँ जी हाँ जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/658/audio_filepath/audio.flac?Expires=1795786558&Signature=gXii1bRjmO1Zt5QCsJpboPYB4fQCHFi~XkpwDfUazDwQeihxbtTeubBcI5DArh5-YI1uuk-QQe1QMFrjQXVKGj7qN98K1Nwr2iHFWlkQ~LNebWpHmQe7RIHYtrN8KSVLkenMqnefTPsVOVvgXW3tXCl7YAn7RqHfiW2sX7BkZ0KgVoBnBUk7ZG42ow-x0ks9eoT~kUCqiPzvAn3Q2ZISeWuZuJtt9Y0qKcTW6OuWDG8aVg77SyN9u-ONDnMzGn466SkhNHMRRTpoD9uzacUdD88~udoERSM2qEok0ZlJGahc6CvhKPvMBtZRs2Joxf6SiL1JtRqpgKUojPGr8K-R7g__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 664,
+    "speaker": "S4258029200389176",
+    "dur": 0.639,
+    "txt": "हाँ जी हाँ जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/664/audio_filepath/audio.flac?Expires=1795786558&Signature=Gtk6PbfAciZfHUcRhZVHjcraNSTcGeae5HBFX7Ni1pN1VGUibUJ1F4ZojLYLcFNa2hNjUnHxOuLXTVJIwJz1wsTez8ESkrBhMdhG2P-JTbuxNx6PM9B0pCNcKFmGjs4Fpt6d7gqrNkdphFJZPHqMvqpjf3BHAdMiWKPxIUYDaizyr480QTZ7d2Ha5gehW8uzBRF8jmgHS7oiBHAzzpzj7vFy9b3lGfikeDriTnhwDaSn2Qu7F0MmGw06qUWgYoHWU3B4o9rUcIGRFrDXMyzNfHcVbCklaaBE2KzwDhIrRqQNTczU3ca8Vw90mKLe2t-ASTwU4Fuv9qg-j8cjUr2tqw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 665,
+    "speaker": "S4258029200389176",
+    "dur": 0.77,
+    "txt": "जी जी जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/665/audio_filepath/audio.flac?Expires=1795786558&Signature=gK3EsKJ8SSI35OFQrqEm3tdvus4VUnFfIuFziLGaiigY5AD4P9B3dGHiIZzhQPu7pUdUzTXwrmdTLdTBgW~wa7hvujRMiIU4oU9VS8eFnlbRRqT71NPYiQ7g8xHIy0y8UW7-mc-Qd9HFWcZCMb65x1Av2YBLBMVjnQEQhlFohDWO~xayHuZYz7lVRgcF6DzTGxyOlSovdf7LQ-kJBOZ3-VB~-nsFYuk6Q~m7GuQw5tI9GU~OfyTnHMfCpD~ywDnjRbYgPQOGd8JK5DHjw8GG3w7Qh8JEetD7avq-INcn3hCgWsCFxlYDzUV~eQmnBi3ZjSi7h-4yx8-3JZwkc6sdsQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 668,
+    "speaker": "S4258029200389176",
+    "dur": 0.8490624999999999,
+    "txt": "हाँ जी हाँ जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/668/audio_filepath/audio.flac?Expires=1795786558&Signature=wpoJwv-R2ZUUD3UMKyTCFSo3bdA7iRXuudxMs6b9csIMsq7wGK~JoXhcKDZEswqbWRJBHtRhbE78LFvatl1V7soey2WoOjdAo1mLTK2Gi9E7VBaJoBKltcGNwd4LIMBgUz2O~CWhM-cvFatud0qhnZex8zTH466829ojapbldhvipB2NeMgY1nt8XK5X1d5GQe25EWgwJ~qFnSICFZfijGAgS2jOp-dhZ8nlLx2VSui2vCUNHafRqtHE5njtzT9XApaneMzlFcuwgHOz7touG~DIyAhT7duRgMN3UNkHRlkX0XPjPIeAO0yiC9iESLLgKYLiHMGPIUpgM9FaY9sg9g__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 669,
+    "speaker": "S4258029200389176",
+    "dur": 8.03,
+    "txt": "होली होली हो सुनिए होली हो और मटन चिकेन ना हो तो फिर क्या मज़ा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/669/audio_filepath/audio.flac?Expires=1795786558&Signature=YwIO9GIq0N49pr6v0ieJNjVJU1qZ4c~cecrxqbx-BC3Lf6jeXoAcfFvlz0J7rFd2nc09QuqVxSvwLyiE6HxqudCdciQxWCBamQVwLp97aHfKBnOPpbvLebl~wiwC810vUtn9VakQj4qyXqj6w~K1fzN9F0dVq9~MKADTHcuFkGW1ZpP4s9PYzbf935qOCxaa4Lt4v-dgJCZrmpRAOvIV-4A~xICZpeRGSgO27lyXeEzPeBYV8HjPPz26ci18DyF5y4XAk8F554gPWrHkEYBIP-6L~hRQWieGllMsSZ3mccULbwSu0meI9~9TqIqMbxsvR21LvKK6lLJ6W-EZs2nPyQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 672,
+    "speaker": "S4258029200389176",
+    "dur": 0.784,
+    "txt": "हाँ जी हाँ जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/672/audio_filepath/audio.flac?Expires=1795786558&Signature=eCVK07wxs~WZJYKF7QybLQGgihkeSVa5WPf0rFzEC1Ie9wg7XjoJ8PBVczcU1qRT64jiq8v1XtSYkYJOkPIJ4z1YaEpcWDuBl9MYR2X~2M-U0~YPs-bFSH-4MXU46EW9wnywnfILHG7n1A0SZ8BjQxEED4VZDCvoOr2G5H2cUU5-QEs5PKdbVOkDm2N--9st75VdFpiy4MAT3Z4uJcWPcqBVE2Cn3hxJmRWczVWDDcNdUu-vYKgKC~1F8dtlae7r9gB1VVb5ioqsGsUU-PCsWzW8q6tsFm77iQaMwIk1zYzdR1Rjs5ibfVNzwNL~sDIDIEPfjvmI8AtvAp8aItI8rg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 812,
+    "speaker": "S4259658300359540",
+    "dur": 10.937,
+    "txt": "जी सर मैं आपको विवरण देती हूँ क्या मैं आ क्या मैं जान सकती हूँ कि आप कंपनी में कब आए थे",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/812/audio_filepath/audio.flac?Expires=1795786559&Signature=ubzl8yCjLiCMfp91TzzTioVvvTyH3niCqN6EJRFkeFGedZWnuAeERPscfJ~k5t~CLeYATNlfDV~iGBXV4aw4s9N~l9Y6VkiK2w5FRairdpyR446bQOdVMQceL1Ik2jSTOIpN9DvXLciBRMHoHOYbbb~-ZtvmZ3S34VlBpnuGbmYgSGzo5WychX4iBh-ds1QVC5kQA-LuZQmxlNtFUIu2yxgVeP8GzKxBaZw7SeXV-kGHgqkfiiDGBKrPdA5o7zzBDqVYTzaUeJxdOgLXgFzkAP6cxZjQmaDKOSP0aCa1xSQfxRVQu20n3z3oxgnjR4jTB8GTBXDAsMKobXdN7WYqQg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 817,
+    "speaker": "S4259055000395106",
+    "dur": 2.3689999999999998,
+    "txt": "हाँ डाॅक्टर मतलब आप ही हैं डॉक्टर",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/817/audio_filepath/audio.flac?Expires=1795786559&Signature=cwdRWLUSmsyAgG2KFyvVbnXmSUrsjbBPmi7MstM46PZ9fKysjiWlcGLiPyR6YUtCkiwsvgN3J0eClGS4zltYs6N2FcbDcXaKbMxg8TYnVPdQhR9RzBUZwukAVdeQ0a4LJfPvJpt7Elf~JEYpvMjm9007Cm97NI428yayTejfZtPrU4615VHNuboc1vkcelaW9K8ZjIIhcjA36n9YweA3qtT9MEPdtvbCAgM~riTlm3BVossSJ4Uy74vcwAqiCNDm4t5qU7C9Aopj8s9yc9WeceuDDgTtw5AiTkiB9uTfJa8ay5s-J1nZkcBfCZMHGQbOnR5xUj0GdOtP8jvHHLS5GQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 818,
+    "speaker": "S4259055000395106",
+    "dur": 2.401,
+    "txt": "हाँ हाँ तो आप ही से पूछताछ करना था",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/818/audio_filepath/audio.flac?Expires=1795786559&Signature=C1G-seJctfbiU0ZLs7dYGbsZiJvx1n8u8RMRxzEQpjNIYXQLmdzcYqsy8GrlrZ3pz0a-YNj67Yhvvj9P5nVfRj8mBX5Df62bb6XMueF4~rIgRvhTRZNl1Y-f5MPuDCtozXw90yw6yi1QUNln-23J57WCaLLErbfiXVzCbKsA5RefIswJ7YQ7LE5HCsNJmKai5WVqzFcxe8LrdVmuyzoX8td8F7Qs5ibCuwJE~D-z3rZTWBTTENekq~PSxU8USBXXGo~W7xnwimlnexuAjB4AqG3VbZqlDTr2gRcZ1ibJoG8j44G5XYxD-nLSrxfew1kC2tGyI7Uw4QmX6zAQncGqTQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 820,
+    "speaker": "S4259055000395106",
+    "dur": 3.24,
+    "txt": "हाँ नहीं नहीं मरीज को कोई दिक्कत नहीं ना होगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/820/audio_filepath/audio.flac?Expires=1795786559&Signature=gxfos55kRbOPCBbKmyRqaEhs8ZFlKAO-8EDC1P0TolTmM7~NDoZEL5-O42t0FBgbv3iaUdilFlipChZ6a1pjsRQ38L5YQeAQd3MkXM19zaqnLLeXRedZzLc7mH3QqZrISWBuj~vg0TDEdETo75HRB8lQqaiimnXdwYmI~q4wsUtm2QIXt0S5V~DJU4Y4l-9exx065omwmLPqpkTZ05ubKj6jyPiA50PweNUxj33am5yClUBmaI6vS2-mQUrLBitsw1zG1ggAeD~Ug3W4N3iuobqWAC79BwOySyf7TLxBFGw~uM~FRkoxvdOuIRV1OnaYqNsLZ0TH8Uh-8FXAUUmkNQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 821,
+    "speaker": "S4259055000395106",
+    "dur": 0.393,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/821/audio_filepath/audio.flac?Expires=1795786559&Signature=rbkT1-iYskJvMIjpnSZq5BpKSfF5kpB15JT8sodeKRFHsILgangLoEU5R4fXEsx5EMuXDIHygvcrlLMn--34aZFM2qKaVlVsaYHLdCcoPyzPFxtVU798h-qS~4lsBQF6VWrTff56MdY2mJj-OcJEuW6MhLwMbkiFpEXrfIYsfUyCaUgNGTy2VCNhOM2fyXNZaO2Sn6VjXh5wihOqp7yOBr8VVyoyEpJUySfGA6Q-Jwg1EsC31h9lxKxgJXe-9cwa5NZ-tJASU2xxqXD16rIJdG92UDM~jaBeQMv9e27m-KQqgXGsrV7qhtJNOgOSi5Ttxz1KfH9k5darCT417OVM~Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 822,
+    "speaker": "S4259055000395106",
+    "dur": 0.325,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/822/audio_filepath/audio.flac?Expires=1795786559&Signature=D9WP~8Cs6mybw1WkLnSaJnXKd0kW9pwga9BLsJUlOgwttsIlB3LUMsQ2mr~4t-1HIbgXlA7oalXJd2S0Eh7NgUtJTbbZAB5DjGUOB4ImBmN8zUqts4QcAyLRDpHOKVF2PXW5s95xhUyzeQgty6WnJPHZXMHBy0ifiRuuH1zQyqAIYx7Snu4AHd1CBLUS1ELEFa8PvXfjHqwocScq4zwRt8cTiMRO481IMKQPY-PJ5Mq4buraBEYe5bscIIEsEQHtQ3dVmKjkuT~kiQd601JZcMlQiWozC66DVopb2YRbxTPKoCDwYEgCHseTTKzQe60cp2NmwxTeuh5NqKp2U~Bo1Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 823,
+    "speaker": "S4259055000395106",
+    "dur": 0.303,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/823/audio_filepath/audio.flac?Expires=1795786559&Signature=rEDAphw2H0-Rynj9bOzS4ShwD7GU21XIujndW5cjodQIfyg5DvxMROU2vWDSBpp1xbiO9T6mOWkUkq8J5ix2oaQm5Ev7XGGOO1owPrmZps7p2R5xBkXnsvjnVXMGaIIwzQKKDoj2ifd5juNSKcBssDTUkwE~ZnAZH5v7A4I06m5KvUQatCaRY39hqPeTmLopNPGrsvPUzj7WpBGhPQ6usPqTgE1J7j~~w3mGAq0Fb2iCWon1S-9TanuKFuFCf-PXO8phZyfJAw3WzmCKZYo65TsOHadZQZ8NKTVHgMT-OAuCpGoDzOoPat7Ceo6saVjuSiGdWMvFsaxMx4UyI1juVA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 825,
+    "speaker": "S4259055000395106",
+    "dur": 0.35100000000000003,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/825/audio_filepath/audio.flac?Expires=1795786559&Signature=fedCgDFabZ4ncQoesB40Hk~g6aJhRLN2JcjLEs6SOOdxOC7cfXmfXFF5uNue6e2SNtIxFpnbTTZ7fDow9eFY511ZJ3qALpI6RyUh395Flk99iij8T8qITANaQFo3t~kXcSrfDbXDIz2hlv2DPsLsOkSwMNRe~NAxbfU9R6Tz-lb3rMMo5z8Qw1PPpPhAjDLrqz6yeYoP3jCBl7XtrL3ZW0CjtnCrlfR9WTdNcsQ0zYaYGUSxVcx-e44ZgEflkNDX-D1iySs~zaiCaotkWierL5tds~Y~xx2eHtBOkUOPEe58BzLmr00G8~8eWm8vIDhwB55dhoM0SX0gRaZGuPZprw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 826,
+    "speaker": "S4259055000395106",
+    "dur": 5.279,
+    "txt": "हाँ मुझे <unintelligible> से पूछना है यही सब करना <unintelligible> फिर अपना",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/826/audio_filepath/audio.flac?Expires=1795786559&Signature=bqzMsxo-NoSWCd21L405vik7NYdgDfpdNg-gVCNyHs0C5Can0lJ-Mh4JWclKXkqBdyOIbaAvwk3QPaHebv8AVRvZQH7M6JGubYBTgwE7-kO0IlQEenZ6wQDTbZz9pOBtvdNZkyFcPM9ksiAnW3ap9US4yBGaiGgI906vdmhYsDT6-JPrPfh8o3-am08Ba49WfT2GoNcydXERmB4QHoqN~JKVOehU9FULjdW5Z~sWoK60Y6EjMpS~Ykf5GbE5DzV01cku0e-VqgRSvf63OGzGyBbOgujMk0nuDzhTECevIIqfWAXkhw6VNb8uR4ObhIc5gkMR4BZlWaMV0afrAJrOug__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 829,
+    "speaker": "S4259055000395106",
+    "dur": 0.543,
+    "txt": "ठीक है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/829/audio_filepath/audio.flac?Expires=1795786559&Signature=qcVOhVitS5pA~rr5aQ0DUUJS4DOOu7ZDHswS~ZO3tJZzunUir~L79gl5NC4BmuGR6kKEn6WgoCO7Kjl4dcCQK4HyMb-hw7PvWmAK9RIV7Ep4qcc04Hf4-XEIpXnAjoOVBtoDUMXFtPq3zVZmoiAIynvV-2uDyHjq~YZg29B~kpXKUa8SNJqfyRhnJUPxEYy2awHA9lF9WvbfueDq1K9GfIAdgbdiLp9P-Y0Osa6VaA2t~cG3sw9Umidr4cXE0jLbIRtQ-75rVE9zQhXGqSVbl~3Q2Fncvn4TCcwNws709Ybl4KlDzp0n6FrMg4QsdYXfZ3p07aT~sLW5agr8cMjE0Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 851,
+    "speaker": "S4256066300326902",
+    "dur": 6.93,
+    "txt": "आप ईंटें जोड़ना घर बनाना है दीवार जोड़ना प्लास्टर करना",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/851/audio_filepath/audio.flac?Expires=1795786559&Signature=hrJKzbMNxdaqfmsaZOmwXfl4X0FjUFjsqcWOVzg7OQDtNdkOaBAgXV0OS4IXG~jYNg7JtprMpy9NIcMiJje7MUY-BsUo5X2H02zeLCSrrJXb8ysL7FFIfqGzDnAWnwkJp7NC8HqcvOSg0jkO-DUomGJ~uyKwwQZwsTQDXwQFzgbOQLQxJ0zNHFBGenagJZK6FWf59KaAwfjy9PK7mvA0PEvX6B9WWhNnZv0VemR-~rVAid5HoNAH~Zxlq8-DHzqoWmjpLCMSzJRCvlckDTF2ttrbf4ren3Simnaa8qcNXphvQIdyQQr0CVZjrramTYhfdlR~Og~PtAF5B~OsdUTnHA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 893,
+    "speaker": "S4259665800322626",
+    "dur": 1.837,
+    "txt": "हाँ खुश रहिए बोलिए क्या बात है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/893/audio_filepath/audio.flac?Expires=1795786559&Signature=w1MbrUpENjTiC5WNLu286wp03MzF8IlCj8X2WmGcHtJKoo977tjSg4N5Kz3mHcOD3iv2RJ3Nxp3GRmAGKZtmMx0xF4PmLuLJMgUEJ6~BGcmmHNSVS0rKGkKYp~KsjQJkLtPXLJANxAfE7WZBS7p9vWoHDx89hpYk1po-5SXATCxivWQuQNiC8c1rD4ABIfST6N5jvM8a1gtpRF3ZEH7uHfce3V19sICdLX91v7Fjv926n94arG7AfNAR4JEnpiN3H-WXxrEzHjtViSQ6VIcGVFk0yNYaiHOQ0Of8Q1m2j1MY-7qJlHZt-q1XAev1iFSho-sgkwAkKpkIVXJnm0hQJg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 895,
+    "speaker": "S4259665800322626",
+    "dur": 1.9849999999999999,
+    "txt": "हाँ बोलिए क्या खाना चाहती हैं",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/895/audio_filepath/audio.flac?Expires=1795786559&Signature=fXj8TbX~np8lhUV01r7l3VH6naac8DC3I~52pbAqvAs~8hLYM92HpFs~UhreOujp5tQTwpYlC9kL~MmWv9A6bfM9hZ2XtgzH~9d8PieOCJKQKzLthp8qLwmDP43LWRt542nX4c01~T8igLS0SN4y3K01VDXkbxAnK5yjW084jX14myp-0LGC7r2i5lvp~IQMBgdnsS4wflY1-rgdmcdwF9bvB-Te6YIBjN8jhXkvNsVjnmCKwHAW8dlq74O7H7xPQW9bmJUY7ofNGKJgNPmDoGx3vFCfRpb9x7wDikMPHD5mJC5hrF3io6NFQW6DmS8OWFCRcrpT~ONXDNQe99hlVg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 896,
+    "speaker": "S4259665800322626",
+    "dur": 2.412,
+    "txt": "हाँ नॉन वेज मिलेगा आपको वेज भी मिल जाएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/896/audio_filepath/audio.flac?Expires=1795786559&Signature=a8-HBMWnc5KmNmPv7HlXlUi0WoPftPTC~iKlTk5nqirs0AXmlABEV7SgqlLEM0KzYrzUDWjkuaR3-GPmxAkG6AAyhhggW4ikVmDj4LrEBxf1VjxFT~VAJ6iFeDsdQI3in6~TeDZYQyr1yxuRYw4JfvT0wlqoie9~vgIJBxSFkakLfajtEXScXVdMkRCGeRJpo5MmCAlPwNNmGekwF8ETDXmYnubSw1n8ONwyMPS89ydl7ILBSRdywnMahQ-DY-NPvMp8~Y75WkuZ7YeUk~BUtGCp8Tq3llmcdhsycM7Pcl0lKVi2e44AUmxFRZnziWAaIY9upTkck5FvU34FXlU5xQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 898,
+    "speaker": "S4259665800322626",
+    "dur": 1.984,
+    "txt": "आपको किस रेंज का चाहिए वो मिल जाएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/898/audio_filepath/audio.flac?Expires=1795786559&Signature=Kufqyw5O6Z-zUWiWwQ1IKqLUnULhuy6lJsPMcR96jGEy2cRP0V3EBJ8hToeJgdoj44dzrgsQQ6kMur89ssjdAR9dyhw3gPWC~pHM~paOaG6xY~V~efDP1B5fvM2y3AkK0hF0BnujmPrRwuWv7CtGDI0vN1CIw1a9O1Z5hpslworU5bWHByH~tF73xb0bn6n9llTOaW2WAgpqG0z8rUzqHd-q~wQZnAnCpQ2bnxc9roX5XuKRE9pUPwbtOI584BVOHECZwTgtzXzlVD1R9GIEfMY25RgOjmJZsiuDl7UGotlSBeoifEgtBt3FOSU5yypmGKteRO3ovAeHQ8Tvt64qOA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1009,
+    "speaker": "S4258009000349508",
+    "dur": 1.875,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1009/audio_filepath/audio.flac?Expires=1795786560&Signature=vcug9kBdpse2-1z4JiCTL0UDDuP5rgASeE1bJ0zMFUnAAYYoJqf-vwYXNVFn2EduR7MCb528o8eRFB8zW4xGR2iObnDVsNJHdA7Dk4Cw0DmOiYqPiAKZOiXgVmKQukL-XRKXZc5Qoju6Ss9ex8iqYjJ9A7Sl-5R5XHZjYJg-flBVd8wgxPiuX~KOdZDPGdMyxWyVrIj-Iq9z~KfedTB-lIdSZrfb7mQ-abpEcal1wb51mNQQSGPj81faMxInih11Mp-0MvEk-wx-1adeUWddFqijYUeUZYlOFmCANTFsSIJX2Edxpqr-T8ssTcPXS36~9BSgW~2jDT3ACcq6eSpISQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1024,
+    "speaker": "S4256096600324920",
+    "dur": 0.441,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1024/audio_filepath/audio.flac?Expires=1795786560&Signature=JtfHNLFTaK4G8ECGUBQrV0Q2bntw0Dc6ubHIel3crGRs3XjALVtbCJoaaoAEsOCdRu1u74Y2~hUYavVFzJ0F5aPvpNkOqyFX2k4HCmQxm2m9nqQN-nd~AN2cPIefCXH1bKLC4jDEOpThigJeMN0DEjphKyA4-AiWTZuHVFgVjrC5P4ggmOYE8IAhKa0c58HCyD3DMtipybNN5KJDEvH1X5fdOnj8ctS6jKrsY5S0zGTG0V778gFCsc9K06FVSuY5Km15ro4SDhVlUoy-FUO3oKP5m5Qfsc8hd1COfovtqplAu~AE2L70MrR8IQ0rdu7l3I99VdS4BgCpEHyvyO8B9w__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1026,
+    "speaker": "S4256096600324920",
+    "dur": 0.397,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1026/audio_filepath/audio.flac?Expires=1795786560&Signature=ua7Qwk-cwlvfYuzj3L5GMZjTJgWlijAqCLWUQ~a7rcjZQiqFY3OaFzvTQSSd8ZjCScKnOSlOUrtuMIYwoo87j-9wI2nlMpZdYDLwlA0C7VeZ~C1jeMM-UAxrLpERuTHyeFC6zawjuU8f4uWaKOYVlNnfgiCkIehZb1-xNqvuZCvsJXIPU9CUYlqtyu89wPqnargoWfBT-Vk3oDZC8jWUj5Y-9B1DjcpsZIr0YtodKRkr4BzEehzHK0toGWiEWagrWIOAEPUd13Qq8jgOwgdaw1UlPpdWtya9u8D8M47Q1DdM69NM4ESENZQsqbspIKSyXSlrxFFEN5Ji8O-JrAFQ5Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1029,
+    "speaker": "S4256096600324920",
+    "dur": 0.31,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1029/audio_filepath/audio.flac?Expires=1795786560&Signature=rM0B2uLzSNfsjQ3FFMQpiyBuklNVGNOMh55CH-o5WokYbcIbRjD8SoczB6s-eNPoFWvEpg-ODO8g9ONXDhhgh0YABcshYx~UAnB0eZ6xobxCNa-8JR8wagOAMzwURR8mjQ5279URsJAp6RVNHVlvpRL31OhP62PFV2REGkdakiJLs-yFCR33PM1Z35Og~t07PKcRW3uKOTl~mhaS8CRTipaQNW5mVyrsmvOAAAyb0lqutIHm1NKXGplBUktQtBt306bTabf7xfamQeC~X1cTEEKlKKFA6sWVRXL-M8EaJ58YItc7ISNobtNZpg-m5Zkd5AWtni7PJD-YU0LQ4y4QYQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1030,
+    "speaker": "S4256096600324920",
+    "dur": 0.272,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1030/audio_filepath/audio.flac?Expires=1795786560&Signature=iNKJ4E5bFW9Q5zVi1OA5pH80AbWN7mFoaTdEMExE50-Eas~pzJuRnkgaq61IguVvLSF--8lWzxAViBu4hJtbgFrU1PZc-Uk1gibPef2zCgNaxo1QMXbRHY-gchqC522Vb70ocOcah0DUf3eSVycOrOQX7bVD3oMdtVAmTONHYmXfRb~rGb96X9q0Dg8cVru7~nO~NmWaznUlHgkGt8SFoempSh~dBlUTbNI~ksT-2EyAW-6sGz7oDjGpLNSqiXMFLw5fma5XKfPiHJOsfnkG-25Cu9ZHMR4M1AFN3a6vxpcoLm44qB9ViaG~q~GJp6h~BIUbuOTESPkM8Om5YACoiQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1033,
+    "speaker": "S4256096600324920",
+    "dur": 0.4969375,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1033/audio_filepath/audio.flac?Expires=1795786560&Signature=JxjQZVLcXGCCBnxlH0wiE6Hv4603bT-HTKf5PBk5iwBxJsLShm2iv-JpCe49NUqK5QzPPsuqrUGPLRU~8U3yxBIh23otSRS1UqoRA5OlGP6VRNDDA-8J5IRo2SeaBU-N8ua8KtNQGwaaDY4FG5XmHBL919IMTuSTJLF~yEQLvZO8DF3QXVrMTt~sEefWnQkI-NID35ipBQQL~TVNyKiQIi~BH7k9K0Of1Riy1YgfunxMhzvsK0OAm9S8WBQMhUj7kGKnV4g7lWPEYgKm7JUgKwjuLO8Xlrn0VXPpnmvh9aqBBbSBd0UDuBTKTWEG9M7UaTnsUJUfBrQys~riJqUDzg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1036,
+    "speaker": "S4256096600324920",
+    "dur": 0.441,
+    "txt": "ठीक है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1036/audio_filepath/audio.flac?Expires=1795786560&Signature=rYDzBDLzrJfyURQy7WrkFKDZ1JwOCs2a4Oy3iRPxKwaIqin5L6aU7wqsHA9mmKJjgwV~CFeBMEupkPlSqBpywtgM9zzk5bZn8XcFti8Jou26ncGdpJqgo76I-NC3lcXurqOlvVkHxfcmi~2~vP5K0bSjKiJXDob8ijuyIq4-lknNUkAtBNSAV1wEkxVB8lhwhgG7Z~kxZ01qDF9ZR2yPv92yfX9qq5po4Siq-9DExzSbkwjxEPB2wuWpO7~sTr6NqVQOh23DVvDZ2rkasRKfuAs5FzROkO0NsPErl6RhiZVBIBGKkv26A6WJp01AO3pbpnt2u--rnjOjoBG9QqfH3A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1039,
+    "speaker": "S4256096600324920",
+    "dur": 0.322,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1039/audio_filepath/audio.flac?Expires=1795786560&Signature=SHX4fYagS9chqUbeLi-ad5J-k~NK~OW4tSmcaogzlk1wdSufOg4oc-5j~CyZwYZIcspiJqLJbADLBis77fZwQDb5yjT0Z4QtGQei7PyPCJr7Jww5UV0Qe8IUzFWfOgUbdkgeKUBf7gNUIIOlw8qqEHTO6IoH5tKdaZ-e3N5vcu4iNqSAjB8U4xdvcQ4pUF3JN8eE1pXNsZrRckwDTbHnQ2wqIhFrWGtxlE-PQFhXAQJumB7TqVW3WEYjvEwIBs4voqWCqbMy6fGzete8kOqhXzV88wQ5b5~aVRq0j9txg-b5HS8jPi1Ep6upWuf1DUa88ukeb9bfUafxmmvCZNEU5A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1040,
+    "speaker": "S4256096600324920",
+    "dur": 0.336,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1040/audio_filepath/audio.flac?Expires=1795786560&Signature=c8qbUoHeQ4gmAzsp4wI06ygE6WkuvcsEKF0iULK7eA7VzAwMVwAnqX6JPBICHc9FUjO6cWpIUoGWOiJNW71vE7R19AkRRn375~E5Ov2YqaxIWB5wKWEeV8VO~3wcDKUYUbduFPi2tRyUHgft-fsx7OJpS672SYRbkUNFqOScF0x1u~emGaaiGckPFlwi0lg98oRK7T0LcUl1~wQL6KqjSZvSRgK9QqRhu6TwG~fuIySBUkk6SkCuPUcuw2jr0SQdXr23UT~7nsYz56yjb~~vBO6lyl5kw9dcxGJEJzYBg8Xszc5yo82C8R3z6Ns~MqULdqf1cjCA8y6X9q46BqngpA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1042,
+    "speaker": "S4256096600324920",
+    "dur": 0.534,
+    "txt": "अच्छा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1042/audio_filepath/audio.flac?Expires=1795786560&Signature=IG8ICFKAeF2io~6L1U1QyfVmfBEF6D933CKp1H5QlmFvV7V1c6sAvggXrQ~vEDRFzrgZpkIutJc75stJUja3Ok1kD9JaECa0nIG9svRy9bvhCWVykXTPNevGwWBLoVbhL2r2CBk-YdQ3lM3pXDK4V6nkoQzDdsMYQnfxENIOARAO~~6VT-NCKWGxGYniGKD9OHb3Y6pfo10kbzMgb2jt1k7yc4JzNlzsDfPYSRQ4tJ0c3JtQE807AFNUqwpgeODXHATZ29HLCi2sgckUTwMcOqDKYxEALQiheCzFzrDdA4dzWsr0X2IVd6moqlusDTBgOiqjkS0OiQxqE5WbpNKGkw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1043,
+    "speaker": "S4256096600324920",
+    "dur": 0.31,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1043/audio_filepath/audio.flac?Expires=1795786560&Signature=LfUiUWOujUzV34FJuVWNkfj0RvaeIegrWagFMk2fse4aCaBlBxLmq9hzkHp1TlgBbA7OkGphIFx-yK7Na2KPZp4efA4zhcuPYtwPgF3BVekYumWaueaMHLaHwD-V~5Auo87zKAuDWcDlFlqeFsj7CRPgy4vbd0ARtwQE1mE0eNGmDC-XejWoWBBpb2yhhQx6VM5tqRoKOTejgPHGbI3JkFzZTKRt6StRj9wuXA-GJL03VIXJM-xZmZW35NyEiRN5FXAaBalTKQpdvnwNvE~xNanOU0o1EEwnz8~a41gMkfk-Wr6rTaIp5mxFtGsaJaDdefEjphhqNSCXUec~X876nA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1044,
+    "speaker": "S4256096600324920",
+    "dur": 4.446,
+    "txt": "नहीं अब आए हैं घूमने तो देख लेंगे सब जगह घूम लेंगे",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1044/audio_filepath/audio.flac?Expires=1795786560&Signature=sb79Pt1-AJAZI4WYXCn0f~vtC1o6A83ROLKh23srKCiQZNmeIbuQ58yILFx1lyXVofCVjzIO~nIXeC7kCBIqr5TB9-dpONe6HB~EeScTsWgL0-JqUfeAgN1~8PPIGEAly67PWbZV~lgNx~rAyhh5zH5l379ozMsuO9zRWlWbhsvjh50KSOlR~Jnz9yl4yIdxYe8FE0ljhtu7A3BbdmOgSRVxaXf8eHRVf9N-RjFyBEYYH7-RLRdGl5KHO1A~96uoL7gJ~k6U40JAo0-FPpjmh4NUX4lPXIlCmG0BFplbA~v3oVDPc9jw4HyzMlF8whpwv47aFK8COiuEe9jEp0Pm8A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1046,
+    "speaker": "S4258586100339539",
+    "dur": 0.452,
+    "txt": "हाँ जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1046/audio_filepath/audio.flac?Expires=1795786560&Signature=rJhr-1Z942zea-Tt2baC0pZ5ewR0GMx1NEx~tQ9j4GBH~hPKYg~tShtC1D02VcoHVqpuATqtiPNJK-ZCSUPF0jH2q4WacoPDQE44LS~K6gbF3TK7Gf1SNO9CNX1YRFJ7ERURvrcy4t6rESzXCPO7Ja0Xn1tzMaRgQofaInoCsLwxMesenqGzuVWYoW1hQSpP6wQzp9Ie5KcI-iJTVqeP44RjPT6hrGAJuu0TY8u1leNOOdUTQF9-ZuCrEb92iJT9IeWkKxxy-U8mXD5gOF59krNdsNeHzlxG8E5ByaGmSqf8G9qNrH7p2c6LND4huMDmXfpLf-IoptgNiS-MkPD6Jg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1048,
+    "speaker": "S4258586100339539",
+    "dur": 1.9260000000000002,
+    "txt": "उसमें क्या क्या डॉकोमेंट्स लगेंगे मुझे",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1048/audio_filepath/audio.flac?Expires=1795786560&Signature=g15q7iXV~KYvrkJf52sXNlu2Lvc8UNliZcApLfQhKGmSk9GKtj2MxEnnEPQaCPaqNSJPZd2xIPiPY3bFSGRcJ-oDJOzFkjfyIibeDJrHFHo1t~UHh-WNXd4f0vZtvZWostDGQQABf5hIY6RPeVcjDOPWRsgGLEkvjBbYvTXdvL3j6pHLFlvgHLvIq6Z5XsJKVNEgCKPqb83VmaiFp~hNXEyzIIWsGMjngP0nLOu6YxEZU~zeo1H65ml1T1VQTcMt8t6xbfvZdO1~FpNFyUg7FgfU~0fxE5cCrIHzFfwPvDbvPhD5RspQc9VnxF08NsreknC1ZPMoLBuMDsXqQaPBQg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1050,
+    "speaker": "S4258586100339539",
+    "dur": 7.575,
+    "txt": "जी जी ठीक ठीक ठीक है मैम मेरे फिर जैसे अकाउंट से पैसे वग़ैरह तो नहीं कटेंगे ना कोई दिक़्क़त तो नहीं आएगी आपकी बेंक की ओर से",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1050/audio_filepath/audio.flac?Expires=1795786560&Signature=gG-LXuneG2TiSebFIfnBJXoV9Zbs5m7X~DrNrlH-qXRisCwpJl8hoQWvC54~xTZShd7Xj-E-gwOH8ZUbU1icq-lBS0tkTJFxzW1UQl2kqDzSNgUsNK8V78MBknDboGKPYhHqsVnkgHRtSuLqn8Mj7a6RHi8JEyK0ANMrAG-1n1QKbOvEJb2y8AS8SUDdWqUrWCVXjEXUML80bTQo2PuXd8cpdUqJcQBJj4bxmqYp7Hun3UYSKdlRwAnxS-j8p8tQimQ-k~SDlu3UvCjJVVftDuinlzmMA5~sM4PQ68QYrGbckLopgh9JB8tKCRKktxYIVgwcDPZP30azP~6moOqDcQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1053,
+    "speaker": "S4258586100339539",
+    "dur": 0.424,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1053/audio_filepath/audio.flac?Expires=1795786560&Signature=HTL8Dupc5KbaXq7Jj5dCHLWB7f6Ai3RvrSLG0ygiQi2V0fpNuCpQIX-xJn1KazJPIJBmdupzVuc79EE6jRZFOmbnQUcjdgn-QYkuT0Rqqx9FtvIjkGg-FOeqSGNZkhim~7iDC-C~F~hbRab5Y~2MdZTbppcQQIaEEZogIs2GQSwQjAvXItfne2oeGszJVhHgiFSPHjlVj4LV91Q8yv88Zpnz1ibPpi69Lxy0y9uIY3n4Cpuk-MeHEM-Ljr3xsdPlNauXHyVAJpQpQ3ENBk6qmyXZUvpNJGJse05jM9KiRc9HpQ5WDPb~4vlW8HfqP8Yov3cL0CQgua17hcpU9dWsng__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1054,
+    "speaker": "S4258586100339539",
+    "dur": 2.357,
+    "txt": "तो उससे कोई माइनस में तो नहीं जाएगा ना अकाउंट",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1054/audio_filepath/audio.flac?Expires=1795786560&Signature=VfY71bC4qwhJzyILl87gB9HyOcwG-iR5FAnSo9Gywfw7WcVVN45mRhDf56C8sO87oFOvstvWJINOKzChLSfN6KRXIQ88KyHhYfNpfVrB83Q1PnQ9bCL4s82b3~~LomI5A7tL1QWIrt2U6A5cNyGtujOtpvBrMSj97Mspf1jbjwGbw7odMTdtDfFi0l96w7NUVV~rfd9a0yAPuU6VlU3EVTJcXiBqO1p8uZWdRfrknojyV-yf6ZJ5ePyeCxpxG-O~RRMV4fkYvLPeZJRLNkR6Kvj9qhGCoka0jnbzC2xFdVTgpIo5j~z1RXpphBoXnzZ060Rmg3Oksh-Dhry~UgLlBw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1055,
+    "speaker": "S4258586100339539",
+    "dur": 0.533,
+    "txt": "जी जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1055/audio_filepath/audio.flac?Expires=1795786560&Signature=Wc~vS3Y7swGPvvlfDeWGUjeQW2FJT9pArO1kH5BU20-TdwQ8-IgZWujZ~VlKz2XPj9h7oZt-~G8UQgz67wedH~ITrYsMV0k17USS8Z1dDBcPftC~xAph10im8nFYFqUMtvLjea8E6fZ0XVkz9hoGD3MHWSeMhFkIDh4EQV5L1~wtnuwVDdaP~OCYzv8RDZ6~Hz5rsC-LXX6vsmfEt7gvH0QGg3ZigLT4rbcGKndnLW1mP7WbsjRu2G7AkDTwY2OznmXM-3BHFWaZKxStIF3BIsIdbNbs8W8pEdYpsqa7l9D3dUTXOPnx0yZWrJrntMcq9~4xRX0FLEhwVK-ewA944A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1061,
+    "speaker": "S4259087000335811",
+    "dur": 1.313,
+    "txt": "जी नमस्कार मैम",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1061/audio_filepath/audio.flac?Expires=1795786560&Signature=QiIOq~fU01nYUt73omBVZW9qcKBywRIRbWWYtLgWh89HwoHa~-0rmNXdo9whW7bZ1f7AJCuuG-MTtPOLrmZnbjDMw0m2yYL4Kj9h2hw93YfqfofOhoBgafPFlNS3FgizIAucl9OhsICOGIXSvrFVAQ0CaQB6xnvdKpHVf3IuUa0uDz1YOdBLMdc7qeQ6DwGyNFsbLQSHtL09dIUnSleHI4AworMyo-U5FK27BO539ChPwfd04hxnuJ7p9nMznwJ209W6YCUbLf-8XFRoJ4fb1CoKYwWsz1dx4IOQiCvrukQeXW-6gw~aG4syQkCRFYxbT9idrbz8Vm4iosnVUWwS9Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1062,
+    "speaker": "S4259087000335811",
+    "dur": 1.249,
+    "txt": "जी बताइए क्या काम है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1062/audio_filepath/audio.flac?Expires=1795786560&Signature=tm3Nz4c~Axy2ajdZfs4ouGJtHV6z3AXrmQbO6fTcFnQK9cnx0FKk1mqCs2j982NT1FoXvptw8KWET3RkN6zVBfDGS6QTIIT0~-MGNFhF-20zjAWYOKSRwS1-1b3IIwRauEUJi943d0xaDGOghflPwD~M9fuTrDT03uPqlnfQpCuwAo1togqkjBTj~rOf4tv0581~EfMGvYcmM4iV1Gw7lfAocWCrmFAU-YyXBXCDwhbu53-kgfst-qLZ8y883XrQABD2H~OR15nl3gaqUtsmSK0Xfo~~2OUjA9MbH-yDwfoL7I8JZu8V70p0dbQX7vq0MAjCLeAStx8lLxZAteruQg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1063,
+    "speaker": "S4259087000335811",
+    "dur": 0.307,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1063/audio_filepath/audio.flac?Expires=1795786560&Signature=neWYVJTwsTW3F8Gg6sMnrmegwNHA0383irCpzsdSKduG9PHnk9gCXx5yX75F1JPxqhbspUGxF8m5pII7ZW8mtp61-inCTtxlAooHcQFsRoLpyJgI-wI0LTklWxuzOZXYsTRNfcjiunzrN3DOXgoAN-POAOljtf5I91PU6Vi5Qxh2YKksio0VnqD0zURcYXpwy~bheHJOHQDQDBP3Dg0rQsOqlR8verK45hwdwYJzjNawx5kM0Uua4J9otonG4F5fb8P~NsIVkM2k7PN9i2nMUWZbAtvgrE6kSLXz2WSjWXHEpsyrb6zGsV6Pf-1jAS1qw7B8A71yS0HKEYixQvxoFA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1070,
+    "speaker": "S4259087000335811",
+    "dur": 6.976,
+    "txt": "जी मैम तो इतना प्राइज है और आप पूरा फुल सिलवाएँगी ऊपर नीचे तो आपका लगेगा चार सौ और हाफ सिलवाएँगी तो लगेगा ढाई सौ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1070/audio_filepath/audio.flac?Expires=1795786560&Signature=qpn2AIK~Tn9Qzt~DqJPI-51eQoD27jlsb8mNyZaBJ6VYhMB06iAycyjJVX8oVRl79rslrsSI7Bi66AZadAkx2wi-s5enPiBzmdgJImr34KMQFldYGt--aU7AspJhBENlv3OJPdIeadBW-7LIwnHWI0bh3v5xgl0~IAxt9q0vN3U93qgEPfhvwD3GcMA4t0DRwUWuOPzmT1-NeOYjonsT~utn-juAuimUlu8fcToixVxs-0tPFlup1KSP3JKWN6qnFm2Rfv64UI6abTb~NmTQK7tot2UdjFllxsG5yLWODcarRd5Gp2RWDQUXQQ3vzqIpgPpr3Pa6SM7zAJlYYLl11Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1071,
+    "speaker": "S4259087000335811",
+    "dur": 6.018,
+    "txt": "जी मैम आपको सिलवाना कब है कपड़ा देंगी या फिर मे मेरे यहाँ से कपड़ा लगेगा क्योंकि मेरे यहाँ सारे कपड़े मिलते हैं",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1071/audio_filepath/audio.flac?Expires=1795786560&Signature=UTNx9vdwzrp71VLSpMc10DgASIbGRThCzMpQfilyYX1Uy8pUEzYzLpC8NHC0D43ZuurwgVUd4Zd2S7-tNuFAkaNThGqHw9uxZ-acioBtYzsMwTFx~Ehw6fYDWfLh95PAGnCkYXOYJ8vl8wTSBAGwYhTFoQ9KMveAvYG0X3BkVm030z4RGZ37I1OfkIYmtnI9MGPUlueQE2JhiL90Mcsc7KHm3~GoEtje80yroOcdkRNY1XZguxLQIznOrCHtmMtMZFjYYAW6Q1sDSdC-AeoDz3IkA7D3POlDmEZ7w9QaYme~GTsg8G~75SPg87vilYIUp1WHMlddqjo1i6TzYPzYNQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1076,
+    "speaker": "S4259087000335811",
+    "dur": 3.614,
+    "txt": "कपड़ा लेकर अगर सिलवाएँगी तो फिर वो आपका हजार चला जाएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1076/audio_filepath/audio.flac?Expires=1795786560&Signature=o6pPou0SGcouVPM8I8-uzTNaAweeC3cnMDLpatdcBOzHwc8k-LUAa2ghBkYXArpVCSmXw7PtrqqaV693BYuIRDRZJN12qOCHnD50hLaCutbECUPsWQtackXLnsguBQ-GMVXDRZglMHPXQPEjI-cQd37dimZm89JicGoEMrdIhLIncZ5jkLN9-kjgD2QLwYtB5IDHnY33J8TzgwOIKYKFM9ARlf2pHYp4nSwo6mQFN18SZavkaj1k9YBOApyHYfg6GVMsQsx6SEhqh5sOzi2buHVXA9pH2KNUaRN1t0wG3wHvI~~3eG7A0PPLolPmfUuVC4DZRfU5WVSI89du1Qsqtg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1080,
+    "speaker": "S4259087000335811",
+    "dur": 3.624,
+    "txt": "आप आइए पहले मेरे दुकान पर आइए मिलिए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1080/audio_filepath/audio.flac?Expires=1795786560&Signature=iEBsjZldSeZgpv67q0rjlReIJgJURhOZgimLjX-iNZ95iHiZBvkYrZNmEcombnMaW3KAoMeLe-hR5NJ8mwCCgIB1F6ol5jklMBN1ThcA2teNWTfoigYRQUYyQ~Uc-WtefRcGVPA3-OcXGsHYHeoUJ12KptAc90PFB1TX4hkEOiC~sL6fHh8ghiyhURjkjJyZdyCL8N1MJ3u1rSlDmFjKC1xDFG7dXjxcMDjEAcjWLbfeg21f53xzj6FwzTrlOS4WBKfg5C9QRj-vhCIZr9knw3q8gAklZ-rY0j4rtesQH~nssLwF8tkvd4DRUNlIwH9tooSITdAcDiD28bdrZJy6KA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1085,
+    "speaker": "S4259087000335811",
+    "dur": 2.078,
+    "txt": "किस इस्कूल में स्कूल स्कूल नेम बताइए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1085/audio_filepath/audio.flac?Expires=1795786560&Signature=aRiAYk-EjhnDlvsX96M-PS6ETYQxxnPatO5Qprm1NxFrE~q~1KdcdJ-yMBpGEx75YVCIEdUj1~IApS0ZJOz5DtnLBJukZvY~ZexexkLozIRPMhmwtsveFxqd71-hrCCNAzqppn0rRtc2NiT9agR8qCsnYC7AgPOBha8NpM4iLxJz2clNhnS-UJYdYDYp6lWFcdPZOqOD9wRaoF~Mn4puJ85Z~ugFWh1qqIHosowVptmkCZlhSYy0~Q4EPPfA-7CISHLhTyz0768yDm7K-LVsPOjibaPgntU~iKiQzMPL-tE3gaMDSX51qnd1jispR6LzA1BytUcnBY84Qj0YoF0jSQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1087,
+    "speaker": "S4259087000335811",
+    "dur": 6.248,
+    "txt": "जी जी तो बिल्कुल आइए देखिए अब आइएगा तो सीधे दुकान पर बात करिएगा फोन पर कितना बात करेंगी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1087/audio_filepath/audio.flac?Expires=1795786560&Signature=IbCqKoB6dTB9MzuHpG9fyVsfOgrGAVH3i8SDUQeRivfn1zcsrmaL-O24bTvnk8f9I893jeQ77EqxOw54lf73RDWKB~bpmXZ3KH4H1o~0A-qKPkCZBmmx4nIryXCxBPQa51iHWqtxyoj6pLFAQJ9o0eaKWyI4IXk051D32eqm7LGNR~8PGUvHno8tclw1qFlLx3g3IoX-sHhZ~H1HDpufqzVBFjLsNRKV-rLfevHcVSUbBlAWJt2PB46I7oFbJrh-zYHiTiS49-1xSWHmrGeG5MIyZ1aDdN0Ozs~E29Pao4XJD~4Wz6jK1xqNdtxV6gzpPXodPdFGVNs3LdNpWLqHUw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1095,
+    "speaker": "S4259423600356852",
+    "dur": 2.907,
+    "txt": "सर पहले आप अपना नाम बताइए आपका क्या नाम है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1095/audio_filepath/audio.flac?Expires=1795786560&Signature=KGaV67O7MS~uLFY-1elC5D~-UQzRQzF1y1nO2KSRDXahvsySDUkGfcSVnqPXwqLSm1MEpINeayGIaW7aISwrILjRJ3UXY~SdkVriRYEaCXSB4Vnb5GM4MWEXQc1VUpd9geweBxA-j3a9FIue3w-suCl8mfqa16htgGKWLYjMgUIQFS5RnPOGU98ckf4j3vJydx3itbL7rjaHGvtaRzCH2FGgDr53NpBzxTWVyuuEra4OihhAfqanb-ZkB7SFmDWA~hJJ4jfxQ~WEbWfbYPKG7hIdO3uJXLyXdxvpay0Y4FzjDyTdQfHLg0cBXTLaks1Rt~17Cakut-t3iE0sRagEBA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1096,
+    "speaker": "S4259423600356852",
+    "dur": 5.84,
+    "txt": "और आप कितने मतलब आपके फैमिली में कितने मेम्बर हैं फैमिली मेम्बर",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1096/audio_filepath/audio.flac?Expires=1795786560&Signature=tslSB48NuSLsVUeLTS133wg3kciCiujKC1KCH3b9wGpFFY~SmeJwavdoGFVHWO3XbcG1H44gL~FHzSulWzvhfqV3lfjWiexK1z4LjFm1wRU-mHjOv60resdsl9QuSB89laaVOij9CYovnSAjdS1srd0wnx7eVEHe5ob0lC~ALo-Bj0vecEGm5XsyGx8aUu3yMFhiQyZ~Lo7haAM4x67JRJAU5fit8xDRp1VqYCEEFlQru4Eh71xZy4j9aEVOKCv1mGf7eCm8JziuH1GOUxCdDuVQw71EaLRPpM0oJSmsYQI40BvH5k9KtvWcHI0mMrWTvtLv7rgr-q6cpBFy2YOeMw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1097,
+    "speaker": "S4259423600356852",
+    "dur": 1.713,
+    "txt": "हाँ कितने भाई बहन हैं आप",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1097/audio_filepath/audio.flac?Expires=1795786560&Signature=mheDiB22RLoXliyNbSqXkYU~Wv1L4I-8I6Z4M5Z1JimdGbBNcM48hjNYcyqyN8jwLtoEgMKqUWw5JgN5llGqA4RO9Ver4j0fYxXPBKvmUZLdCPCdMr-C6plDbvbmcyQi72XZp4BewGpq2pG0TARND-ld9STJi1yDNR91NWsQ8uxz0qaoMmHEDqIFnlwHCVw7iTDS55u08Wj6gutP61hOEQpJHi9kAUicgfnm-9mt-WBEcqYbATs3Y9g84W-yl3tNQryDydOul8PnjPYU7WPlJHrVKVn7tbpBgmmNIzwH6H7O~LdHvVHYmy8XYGNXfZTRdT~E2tuWABMtmzYmtcnLVA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1098,
+    "speaker": "S4259423600356852",
+    "dur": 5.042,
+    "txt": "आप भाई बहन कितने हैं मतलब तीन भाई या दो बहन ऐसे करके",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1098/audio_filepath/audio.flac?Expires=1795786560&Signature=FQ-9c7XSX6LmyfsB1qwm980AXhePt~5fuiiQWAFAZVwkDp4hLJ-~ys-Uy-uobdsAibDRf6zlUMbiXPOEE871ySWGuEWLYkmd-C3SxUI1Qv5pbPnaJNULMJfpJy4WoBSI7RZO6JBGCOc9yrOWW5kuQ1NCV4LSSRvNBU9~vcA-9OxfYO3O~s~1FzxM~IjU8-7n6TP6ghftWwePFToJmkMhC13wN869KOIyF9k9D8sN-YriJux7qAvfFpfCaoFKiZg82FyWXj~ygD8MTOOBROHTOfXkrdJzPXdXexX3Rv3nw2AawPX3XDMY9KRMiL0NnGBQFFGUgYMa2NsLnFLJ7ZMFGQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1211,
+    "speaker": "S4259250000368026",
+    "dur": 1.5350000000000001,
+    "txt": "सर नमस्ते बताइए जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1211/audio_filepath/audio.flac?Expires=1795786561&Signature=fQlo2pwkdPwRDB03ET48yn4Z4~M53i4JTvjwtrHtXNxa3K8B0YzZqYgv09YmYc1Tiyso3GWcIF9z~1WPFRBv~T8aUmr2h6Sg6oYIaW9pqxZgWHpUzKYGYaxKZqJL81lEM4lw2PiEcm4pXPvNxaLwCXwbgWFWiDFPee5GysuCgRHhfVHd4VYJqEJVjjlRdpv70IQ8hI5X4h82AxJQDfDvFWGbq-wzIlOfK1ysTQ0BW~oK0YmnmGyTWv6y9-Z-tV~XZSanj5oJQNM0lareTS-TNKcq3iJ56JClz0GxLWsiMzjW52Ur~16O4irCn4WFVC-JPabK87jMJfSN1Q-Wh5XW2w__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1212,
+    "speaker": "S4259250000368026",
+    "dur": 2.186,
+    "txt": "जी सर बताइए लकड़ी का व्यापार करते हम",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1212/audio_filepath/audio.flac?Expires=1795786561&Signature=XeYuc0w9-hgGT1T45e~0SsMa2ywBqCbbZs~AeS~mKRGQiX1mPWpwKFUCAh9kOTJ3KiJpN8jWaKSSPe3yG76HTbjDYvnbWSQWyC2VwAPdBo3Sr6-YJPeGa0J9RkhW4kTORqhPolTwPVl8MXDFo8Jn8bXKKkXwsXAqW5Wo-WVo4ntNTBPtDjJKc-cUVXuSAaiC4ILkNUNLSX6v3AK87~0XeeZisS3eaTylqwb8rEaJCsFIQ0h9Y5VgX2u-~9Q-dm3DaR3zht6JgK-Sa5~CJskLQxfYEfBR~~Yptvi0Yo5OpjLggvuEtfe~fQZQnUPdq0vKiz0kYHrVdxy3Vc9oqeOhjg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1213,
+    "speaker": "S4259250000368026",
+    "dur": 0.398,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1213/audio_filepath/audio.flac?Expires=1795786561&Signature=D2Kitee5VBYYd2CgZ5RCz80Yrob94lSWmsimIAh6JkC3OGcFmFpP9gGOItZEeFjERhDhhsx7URdM6Ko6vfWUyJxGbH-9pt-H2PusKO6wsssoLg1TKeyxEvX3TX69gtYpBrM3nHcdhOoJfvE3cSWn36CeDZHmopwCyT-6OKFqIwUD0Yin~TvZq4sPvhTP4Onh9Pqxgniq7G0P85PYYLpreluGNRzeFIvxOiXLJ~lstzNuviwTKATh5~Z4vG1csV4cISHghZCj86wSVsY2XOhLorFZ-nlKQCOVlRvbYzwwRbX5yxK8QNO17Dy6AvcmxuhVgpp7oRb3ylXHjKc0DemcbQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1219,
+    "speaker": "S4259250000368026",
+    "dur": 0.481,
+    "txt": "हाँ हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1219/audio_filepath/audio.flac?Expires=1795786561&Signature=MhGxNS6ljJ39NtZXBZogH7on0Ue2nRB1Zvt0LXAixY5NCKTF3bJXYjxzTIAZOHmwmLVukE1M0yXPwA-ntXHFBi5O~DOL4XFlrysAQKyGTklWJ2L8DPeHHSjNnmXeIremHr-7HU8EUuBEjzEG-gGkXnrtoK61kz~gsdhYGwikQWv2gx4HAwiT6QXOq8ICv95GQEGPBYaZqh6F6R~DBDQnyFhO71ngN08zjYhGpw9ivO03xfCpV66wMmp0m8Eya9YKMi-OXD9eBVKYvkPeQUYlwpcvH9P2sKpwyEDhqpqzh---9ZAAZNyXgiiYgDEJwaswHbZZwGVCB4SDqNPBH~RGjg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1223,
+    "speaker": "S4259250000368026",
+    "dur": 0.307,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1223/audio_filepath/audio.flac?Expires=1795786561&Signature=pie6YlFdjtF0hsRAjD9bvy~2gTL2LDZhAYRIOflqYswFszPpGMpWGS3zmL9S4a5Rv8DDte4lgNZVo-jUT~uUVGGMdw5uhEsBrDmVkKcoy10RYzJMcRCs2j7IKddgO9P~K9DcRQWygf1fu0~4n2qBq7-QM-AlXAd3NFw8FfoA8h07sMi1vZoSVwwHVe0~0ipMmmghqLiaQ1Tl17ypcvHwEtvuvWXuXC-XpcTVQZuxxyaE-UgdgwT1QNj7qzrTpAaJETKUgdK7HLvYzYkbMLZTtbuukWQOtjQMlGfCvFb-eG0I6twctXq35uSjzkwPAKNQO0a7Qmk-cyt3z2lKdhcByQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1230,
+    "speaker": "S4259250000368026",
+    "dur": 0.387,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1230/audio_filepath/audio.flac?Expires=1795786561&Signature=JQx5yVyCehcs3wqBjiOlL7lKJA9xq~jk08v8411LUT~ynVpJb0xflDY7qdwO4a-zCSdx95vPFEYKmL0T6gd8Smj30mj6dfSo0TxV6TfjAmHEkHB3L83ZYUovjkovPgJEFoYUWmvEB-EjfcMesP8Opn2oOoh1fRWRpgoUwwiYaihp4njleZKFQ7Z1FI82abtjTVVEJIHw2g4YNhOQxkowKHhCH5xWYeMav7gyje6M72W~YopbKCwtBr7fuRSMeDlSmoLTO8QhtmzKKmhPQrUiJpj6I1Ovqv1PwAdOZV~0Gk6~uaFDlPywjyROZhSFNg6WADWviKdXXlvIQiBxenxiVQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1231,
+    "speaker": "S4259250000368026",
+    "dur": 0.34800000000000003,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1231/audio_filepath/audio.flac?Expires=1795786561&Signature=eb~1lG5iyHc4sTdN~UM2u1bJfPBysstS~1SDoV6ITVJzOBd-QA0LcCVxO5e7Ak-ilvYhGlh-vcaSoBn8ZXm-EXCNNZjovaHmUUlZotJLTVjlec-bNdTj0IG-dcHPzyJWeZBMHm3B14CWga3KVp94p2qJvYkYJ5~ue0BNwAvipcJvNEOh-pVv63LNW0gQO-x4-WUjFJXVXccCwP3vtZT18CoqEYiBJCvT5sLN7JzBA~K7wZJgN3sx5g3XExiMWcnJEgvvQO0-IX1RBaJQu03VwVFsPOxNgKOs0NqJskDl6~yQL-QRoqYxtQHgRY1GUQFjsGQu33evHOp9PSfosNWzrA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1235,
+    "speaker": "S4259250000368026",
+    "dur": 0.257,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1235/audio_filepath/audio.flac?Expires=1795786561&Signature=WJLP78M0Us0BBT6WKdThMWJbP9G~AivBE1Ag2D4twffaDKO1unkxbHdYEQOIqEghSTWYfE4~kiJJJ-B-ESobugf3GdqzDlhfpp25DI9Wx5ncBFFm-pSo4ZJUDNqW8djNpO8CFuJsU3IaUtvpW7UhePUNSYcqN6ERkikZzvwSE8R52zZieXRzsyWaoBUEuZGldHw6~8QqlXBRphMH80A3KCmOrc2xRZa0ky8tcpaIG7k1fHuqFGsWlTvoVwH5796lIvg8itD~Q1fmDln~k4YelelBM8hTvhVJ~2aV-z2F6Y90fgQ66d7cXp38v7DfzKXSecQmw3smySGwduCtrXFKBg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1236,
+    "speaker": "S4259250000368026",
+    "dur": 0.327,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1236/audio_filepath/audio.flac?Expires=1795786561&Signature=FIzBmJgugUvWMIya-uBeo5Gqr3d0ud3gQg8pR94L6XzE3TWv-sBavgSFLiYwRdCbhR46AICYECZHa3o-mFlENvvTDNW1a4zM14gwVNmkPHmoPsZIfnaXlG~rnQjUJo8OAFNyZXpOjmSkvGFHdNUtKuyJn9wLzxswlwfDshLkgTwoZoKC98OHkejRES6HG7UxE5F0vLw8UrnRi1uErSBn1yif8DBSeNwPvtqZTEzPi27ndTjcewlTEW-X0JdzcQ7PpKVOirNTaUnmnReKAbGFWe6hAVKdbUaFwD711O7Yy8CtQoz1Nb4bCs8CHXsYAcorXt69CS~90eI8jrujhdkxMg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1237,
+    "speaker": "S4259250000368026",
+    "dur": 0.291,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1237/audio_filepath/audio.flac?Expires=1795786561&Signature=CaOrUUeoQXBhzShFX3NXm1ztcSbyYYn~j1QEvtRI~KZbZhhtbbm2SZtv8O59FcvK~hSy6rg3CPyq1d25LfykehFqZ4uI2tOwVjslv2axnbssYtu1qdDG6KCzXBhQl1eqrnQx8fgySJRVrGQ2HYpBXcnwS~ROXcoJza2gjOLST0wLnK0qbA-hkJcdgq1xOK-AwFXEXWwK6p~j2TAIqzykrD1R5I64UiAXzpVVjGOcNjShmeWeZ2GEU6Q9uKAm1XHF~BfI6HS5Nn4Su8b9KRSGQ9Wd20Gl1OehVNUZpj9ddaRqGeoUS0FPfXkcMUCdB4~NzK~IBALcLEJNfTwg0-bsxw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1285,
+    "speaker": "S4256517000335328",
+    "dur": 1.744,
+    "txt": "नहीं नहीं घूमने के लिए आएँगे ना",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1285/audio_filepath/audio.flac?Expires=1795786561&Signature=s1v~dwbpqhx9frVFyuqscePxlEd8Nna950qDOIVMWCevEZ3S99HCw-JhGUakncgavleR5hL6Y2pYZXgkw20y0wfuHi8eYPV01UfVYQo5MGB1-GFHiL9587j8GziYTGRqog6-Zpe0iL7pkmnukREJb4pdbuUTeeURl5SoygKDqrX3bM5y9PoHMoleHkBxF7u1nGvCix5kGmZE~8T9kahBlG7vU~h1migu4SLH53nIAz4YyZYiERk2Hn4fsysW1mo5zc7EVfPTw7rXZTf-KAw4dRDoZ4u~Q9hNdCmB~TTnycP3VdDDJ4jq~uVp~fC0n~KXi6Qs3AgP0VweZ7oHT5-qhg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1286,
+    "speaker": "S4256517000335328",
+    "dur": 0.223,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1286/audio_filepath/audio.flac?Expires=1795786561&Signature=QJdI77HtvNXqFFeQRb4WoMS3hzMMAd6gXyovB255F~cnmeUPjEXB-1OtiVDGouk445As10aOcJ-p-gpmg6tEzx-cYm3ihiVLPHRMDiswc-Q-ucOH46oiRVd~~0ldYi5U542j1vBTOvZKTLvKJezvchZFm3Bc5vCp3e-P-CBPTjeG2e33Xe3rjVbFvXKnwjEhzkMQDxti~lywkNbB6zunl6BSaQegnuOVkxmtkeG90zlslWhPh9eFKI45I27lWJeBMrNHlO3sT0xuWVusIgOUbKR8M4spG7Pd1hb-5nklHPSZP497jjC5vChg1YVmUZaNsHBLss1nt9JJ8n66KmArLA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1287,
+    "speaker": "S4256517000335328",
+    "dur": 1.458,
+    "txt": "नहीं आठ तारीख़ को",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1287/audio_filepath/audio.flac?Expires=1795786561&Signature=jogeXfpPdgzkOdzAhoLeoOiqVrWDrgoqhKlDLVQBtspZdrECAeBgLtZUOscm5IUXaKC7uEvS0YQ10uGcY4rDkVgg3KwZkI2n7GHSUilRXoUI2uoxJzugXautNQyssKEq-7DyY5PA-Ro0b4ZaAGVsrADUhoVAaODWBYjaXafIFegW0cK2xK6cLTo4dq22RNWaY-85W9Jl5zsJwt5~b34E4YIN~gl9FjN7P8MRcb7dTtuieTTHLBp8Q9ARUOjnBL39HhMOCR322nSSZ6qTkGCp~isHNywgh7QpCLZhjOU1SaCr5wjipoCdg2RDsHir3wgDnY7vrKh8ju8ETRRtEJcBdw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1290,
+    "speaker": "S4256517000335328",
+    "dur": 0.928,
+    "txt": "हाँ दो बार",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1290/audio_filepath/audio.flac?Expires=1795786561&Signature=SAq2PJiKmw0KP~RDud8G-C6mnhWfplPtgHvP~5dAibY5bTzHXbvb5qlC9r15gCySbTY1p71rTEuaw15KCvq2kLxJm1kAKAbZFf3sZ8SpBpNyP-hO8weA2xzvDCMa8UAyrZ7Xi43IQrPff3tGqsfxuZnbYo~TQQAZi-3zJt-E3m~t2EJKZqeYmzpam4DFwsyjX6ceLhNbVX1FGrh58NPREa0t2nXn4sSg7-ImcFgrfLNLonNBLtgSeAvMPq8uu9Xv5EboEQ1EqBO-2NMchHQRKOjfrXiW1SmqP~HiWkBPsr~79qFE13BFpMfa~wkJMlgOC~SJOrUVS~8BmVlwgx475A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1294,
+    "speaker": "S4256517000335328",
+    "dur": 0.448,
+    "txt": "हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1294/audio_filepath/audio.flac?Expires=1795786561&Signature=ULK9CmHxC5LonZVUathF~PXLF3pcMm~7avCD0PU5y8pNEQEpanQeXKT~9XsDckhulHVx6j49jdA7jOXiH2MpHsHDCbKd-DgUKMUhRYcZXtYYWCT49rpM2oKIoikfNO0RcC87UHjgbC091w74vsiZ1jLbVXMB83jMv49HjoOAX8~LatELOJbhBZBMysh9~uClYBoBHwkycSTka3TpZjdd4YkK2qKj5IXgLDbEaWX0M~QEb-O3J-j2DDOvpzGDLHYeDwVmHht-J8Jp~jvgnMNHg-WGIqSN8sWdvuKPVL1lsaAU8tEIxQQQpZCLBVkbnVjwErbW4Kcpd5eNl4dEvJgJpA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1295,
+    "speaker": "S4256517000335328",
+    "dur": 0.833,
+    "txt": "हाँ बोलिए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1295/audio_filepath/audio.flac?Expires=1795786561&Signature=Goh0RHfTztZJZk0GoxSfpRp2EdO6UnmJKKrl8QrDFGxo~-ZCF78NFgy~63bwfPdEGROCpMD8zIbETfyVqIiVox1114209OyPi6jZDtsHKv7r9ZfMdmf9Xeamk5prstOzxuviwB6cohqk~D7OMU4sjjOGWUzEe10X2kIlVxm~LYtAS~Pb9cu1oWYEnGFEFRsaafu6zSDT0m9xCoAZ3k0hxNGgPI6~HDge1Ry3CupzDR6Zd~aBfrxcggTOHsQnKlBcb~YoknLSh-dYXixLKVQnXF21VsF20FfCchfIJhgp6kVeIX6YPokrqrxdBGW7hu-zqjU1A1Paa6L64rxCi58eAg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1299,
+    "speaker": "S4256517000335328",
+    "dur": 3.0,
+    "txt": "आवाज़ नहीं जा जा रही थी उधर से आवाज़ कट",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1299/audio_filepath/audio.flac?Expires=1795786561&Signature=pMgLlkVBL8m3lL6q7zDBS8qNn4sPqd-0vHy5SzyI8UbFHDhLUVP-0rqoLds95inytl3SPLlydcgFRvWh1dQYpzi-k9nNhGE3-iCDGOHFdg~WsOK5Iotj0xZQkwLMzwg-4cCNbzIncXsQMSliBMN98HO4eQBGXUcvv98nAenFnVKcxnR68UJMo4h5VwIILSodKZoM0SI1C~4yXvAWGUhLUOD3CE5tU884HCeJ~t4di9-sYch7FUQTLUhh9eJa~CwjL8qnyxEz3N0rI531Y8On4J1u1T~zfjCH7Mlf-fqK1LslbzKj00KI8DvQ3NES9kNuQV4TCPxKOFcM4vx~bF8xGA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1401,
+    "speaker": "S4258830100381344",
+    "dur": 5.151,
+    "txt": "आलू यही सब सींचने के लिए तो मतलब धान में तो समझ लीजिए आप",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1401/audio_filepath/audio.flac?Expires=1795786563&Signature=FWe-njI~pXKlQOZ4Wne60-dyZmnZq97YctqOIP78GFa-EHk~BrBpQd9n8cVZWUSvqUSIJ04NgvFr1WZcJmXG~wQqelYHbMC4dOFUqiOEKwK6aXc75~gOFVdHCmuGKxqMNaPrAjU3W46A4Hc4z-x3SYw5RlXHbkXVBzdQVsA7pxgT6OX3i4QsmDm2peh1O42zVi1cDSGB2QghPft3AeAeD9kUsnJ-t4HBEVEcnRpNUjveqk5wUZgJ3GVwYQSVTYMcqVphlPnuZKr8vWpZTFhfjjtGdGZJmTGVzrvHWrgUBPW0dB2~8LeQYa6yf6RXl1cyxgBLN2piK4PY~vVQa0YvCg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1434,
+    "speaker": "S4258397100376712",
+    "dur": 7.102,
+    "txt": "नमस्ते हमको अपनी बिटिया का घर सजाने के लिए आपको ऑर्डर",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1434/audio_filepath/audio.flac?Expires=1795786563&Signature=aLfUQM-BrHaCZX9GeIIlc6BGpewje3GCqkDWljh3QWYGax2qXPVkFbyv462n9f8~dL47UOSK2D-xHihR~BQLnbyyAHVT3ZWFxp9LQSjTavi0kfmn1mrAkh7PZGSCsmLUwqppz6i78P1ck-Mawyi4HdZ-Xm00feJeqYEtbmMiLtPqom9s0O7DRiXs3c16sAcj1bqT0SI9VBIqme7z9raNsOwtk7fDPI60FAC~Y-T7bbIZYyVvTFKTO~8DxQ2F8YZvxA0K3hCGmv2SJcRd0yqNrusFshfJ~ETVLmpKhkQH4omcVSnNHeHiaLD~xrwynTFeRQNxOGnjS11eyvPrlNinyw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1441,
+    "speaker": "S4258397100376712",
+    "dur": 1.305,
+    "txt": "जी जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1441/audio_filepath/audio.flac?Expires=1795786563&Signature=AwdC6LbGKtQ1GjxavYSTeuzo~h1YeyPBJtYOaEP9f1C0vsHuWbor6qQSNSuETGJnFbnv25d0qyzusUG2c8zhMmtsqigJA5gjFv3LB-PuK~Vbx~D8rNED3ZOPXhazRjQyrPFhBkCJVcUdAMUZL54zeAjr~2k38g6ipNbBrz~b17fNDN0PQ9Ev~MhnVFCAj48v~9pvcJC~0QIa9FOIZoSCsyGg4aECNMCps79y5yHHL~UstwHOtS~gs74N9xvIJ8OBCkuRFOdHih55CrVeeWkdjkeM4dtCwPUrmblMKcO3uc6ij58f57qitdFd9AIAmAqb~eSMW5~f97fI8usxc~5Qsg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1442,
+    "speaker": "S4258397100376712",
+    "dur": 0.20500000000000002,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1442/audio_filepath/audio.flac?Expires=1795786563&Signature=tKb5asuYk3NhX7Kkn-W1ZaQ3D7xvAqVJApbc9D2Eoz-3edfacHvOpj2fcxntkE9gsFGy5-kMjUd6gjtxAVc1Kts4BI0GrP8r4eC9FUlVjRXBCsr8b4LntJuRBZBEP71qCYtSxSfQnMtC2ev8s3pxzta2oTWsjoBnlmkImJq04GE4ZtrCFz9~3CjQT5VYxjAwyAmB5DzQvEhQpkkU9RzKXEKI6MXhrPdk5xt-iu5oaEHuxtWShC3OIBi6o6RPfq0AdocX4yLVuHa8QwwjbnQ7aUKrB6CceTfw7yALcQX4ie8D9akQn3kYZQnj37cP6rLlF0XJOQP5242Ndf6U76G7wA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1444,
+    "speaker": "S4258397100376712",
+    "dur": 3.61,
+    "txt": "जी <unintelligible> दस हज़ार लगेगा इसमें कुछ कम नहीं हो पाएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1444/audio_filepath/audio.flac?Expires=1795786563&Signature=rOby0KuPbtJe80ElBwy05tAOUF-WZh7xBBVtptRU~Mv8w~-NoEm60JUm9ENjxVSP~dP32xzvFZaHFgadYV61xFaCEmBKyH-0lkkWM2UXoM5s0wmHy8txUrYv3YwmbwkSj9D4NrVsGJshJyzhqbZwdmw6iM3ZFJa9dsds6yiNz~BeMzODINm-R-TjdYJrkxaNdx6vMi1-UUBIh7EEaYzMqBT1EWWDxlVOhulVK~M4nyaapnGbiNPqO-2lYRSqHWzwT3VDgGBqKaak3R3AxRTyU6YeYlmGDuZxpbLrqXZ0yjAhvBg7KOPh9f6EqDnuzVZxbHOSqJV0OYWcC0eBans4yQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1449,
+    "speaker": "S4258397100376712",
+    "dur": 6.11,
+    "txt": "हाँ हाँ वही दो रूम है थोड़ा सीढ़ी पर लगा दीजिएगा बरामदे पर लगा दीजिएगा यही सब लगा दीजिएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1449/audio_filepath/audio.flac?Expires=1795786563&Signature=HFNdhV9t3Zy3CYUoUDLoMwLvfwiDc2ySp04whrsEnGE5jlgW3YRTJXpRC0xFG6OHhlphgthUdzMBdaH4TWHgUHuybPj6Y-ZHIEDVaN09bTUWpV5lAvPtcpKer0vqOttFx~ond9xBb4WP3xGB1ag1w~0q~CjjGo-i-xv9qaYXk6pcUeLPKPEBPXSjk6RZrDMayyfbZzBv1uJw8wEfNjikgLpsFosgbNO~0oE41ZCRnw7-ZkDjvzHSj1wp5LyVf~4snWYCTxVqip10S3igOId62sr1goKfWWNjyEjvEFq676lhmKH70YjNs~Yk8ENO894Vu86iVQfPIk~ZoxoPPZVWlg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1450,
+    "speaker": "S4258397100376712",
+    "dur": 1.889,
+    "txt": "इतनी सज़ावट करनी है आपको",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1450/audio_filepath/audio.flac?Expires=1795786563&Signature=S~uKBLxy7HY3jkWN6H6ghyZWiBidFBM1VNsmvyAn7zpbX~NvOHO187awF6tfZYcxjq99-R7~KAjzFyD3~j-KGQoFu6iz2edzLzUBFN9zbfjFF~23V7VQu1QY10QerhobdB3B06RdgvEDmRy9LP5L4cYvOzlarvv3YpRnTugqX5p8K8DVizIECdQGwCfeU33V6Kvn98cZibdQzq~~eteYFxCRX21YBbBTtvBGO938Xpe2yemAqlaoXfewzoHaKnXqbXkAXHUAiAIxVQY8sRjjiXLOmpyHVN2rGzLWGoJu6w3lVXev9jujc4tetPlrUqiEKb-eqGUFA90NIMEYojlAcg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1451,
+    "speaker": "S4258397100376712",
+    "dur": 2.88,
+    "txt": "कितना टाइम लगेगा कितने टाइम में कर पाएँगी आप",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1451/audio_filepath/audio.flac?Expires=1795786563&Signature=C6JWEApmgUPhvdJoxLj1b2eowc33QDWPuV0n2Ym6s48~PlU9PJU-UQzJcAqNQWgvirfxhPcnburnH7kym0hkRV0ln1JLEYWU9mzu60ujpATMi3y5HjqrRx1C-dNKFbcdgqZG~E3MxFqei9S6Dc2BkDuqAL-73xuAU97IYSv-N5yVJeLXaUVBYow2VnccjBV~MYfr~dLoJ-q8FkDY2IYfYorDUxNAryRaGMOnxo63HDXHk0pHVwi7wdBL4ezjvQgPtceybUkmXaGD27H2411XLOu8AO3fm3b8ZcEbXlDoRZSzoU-a3RZaWb7QS8kDhV7eDqRcDI9ExhAuyH1o4BJPUQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1454,
+    "speaker": "S4258397100376712",
+    "dur": 5.598,
+    "txt": "और फूल उल एकदम ताजा होना चाहिए खिला हुआ <unintelligible> नहीं रहना चाहिए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1454/audio_filepath/audio.flac?Expires=1795786563&Signature=TdwCzeM6QNn-ca6z-0fgI7Wu3Lg3U~F8TRSGjR7cmFciPFQceU4FDcSVzDgP26OigURa37ojS~cCpvW1xTtvcWnkmnA-7NsDxoG7CtAActBvJ8qF-5OXpow~NnZM-EB4QpAeCJECA-PHMShF~O0E4GXjp7b-xsk8Xag5a0bODgTCIpyX66Rcbh~5Prh3XEjZ1XkO9YlhdmWFYUjf1rEuo6SGQ4Tjg6XbJpqGC87g~WbjPJIvLokie967rlMbyr5hPrioD9vVMBUeeN-K~tYk~Uvc5nFA7uYdsZnnaXKRhXqL0FOxbvoVDg1MMzfQKRJh5mm7FlUHbz5VDvcHir9VdA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1455,
+    "speaker": "S4258397100376712",
+    "dur": 4.287,
+    "txt": "हाँ हाँ ख़ुशबू उशबू आए मुरझाया रहेगा तो अच्छी नहीं लगेगी ना फिर सज़ावट",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1455/audio_filepath/audio.flac?Expires=1795786563&Signature=OhCPQAlkkCofIrWBm8Yg6POp-F-HMAu7-12XClYi9R-cDZq1i36NfGTaHtadBx6viFjuNPciX4OaLSLacyFMbYJRUyOcxVYOx~QJkrrFi1R3rRTy7rIU6Inl-PUaTPZrjzIbjYOlCENxcUXRhlfF33OrQgoSpTAtOM4wVqWf7585YkO3xSIhrnYp0TZCQgGZIHc2Wd7N~RC6xhwoCi7qJRDu1wAoEMlLPgpn7Df3ekIVKcSCEFXQ5wvIGrkL-NymDGx2NSttCMnZJTpPavEVavYigJvbEKhKozHlvMe8giQo2zDEcd9WmoPn4mIcu1YUNpIpxVvOsomxA337Ag5gCA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1460,
+    "speaker": "S4258397100376712",
+    "dur": 8.821,
+    "txt": "हाँ <unintelligible> मत करिएगा आप लोग खूब अच्छे से कर दीजिएगा आप जितना कहेंगे हम आपको पूरा पैसा देंगे कम नहीं करेंगे आप जितनी मेहनत करेंगी उसका पैसा पूरा दे देंगे",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1460/audio_filepath/audio.flac?Expires=1795786563&Signature=uFaLzTadsaU-kBpyNjelM8DE-jhM8ccu76UAtaGYWV08UEEF76gnZeQLxatE3Akt1UQBiZmfhS~pT9cZCx1S-WyicPoDhGUVFNKCRMsIPBfyiwVKm08L~nYYlf5yImbjU~sKWfpIsg5D2vR8XVYW9YkA8RNvh4IlaqrFyEdZMlNa0~ROvwCiGycb31GQ2gMkBsTZ-J4cuhrD-RRot2oEgFJllCwXbv8t-sVPCB11Jp6TYTRZZ17hYUlQW6p6e0nQUrb9aTplAMkbfKzxwc6xF1h1GIJ4Ud6J4s3d0VYNIUJJHbQBUZ5Yppx1PuCMasVxQMBDoJBAmttkjKmiGb0TKQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1471,
+    "speaker": "S4258147200320205",
+    "dur": 2.378,
+    "txt": "तो चलेगा क्या",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1471/audio_filepath/audio.flac?Expires=1795786563&Signature=A689-nKN1Jnjyg~gr07GLVFnxQFhQnOpRhU2uBd4AN7VJj55FxMhV7fkWXt2bDn-JDtlNobZJvoGmNjtAhkkjqKCu-pTrnuhAvuK-EeDsqEmHaxaGcpuuesPu7eNw26DpfA82~wD1TvWQAkHTldb2UV89F9hXVvRLeybKmASZP8RRVW5K5W0UgGk7XeoHw3upEaXMgwq1DmOxNpJmLLyefFrsD0EDBy8VSiNkMFs3LxRU9cr~tQKn3RVtZn9WKihNGjiuHvx8s729bnNdIKMDy9hzH1GPNi17jk15EcFuy8IKCTdLy-la~Ptj2gsEfK~HheF3pZzN6mEStCcTLXhdg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1477,
+    "speaker": "S4258147200320205",
+    "dur": 4.418,
+    "txt": "नहीं पचास नहीं जाएगा संतावन में रखिए आप",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1477/audio_filepath/audio.flac?Expires=1795786563&Signature=vlXZAUXs49rWiBTb~Wq5mfQRgwBOOMl7oeeT5msfa2W6WG68VKQBjXGUzoz8M1Q~MTwJm1~bLDGLwA5HWvMro9QgZdJJYttUupPvS9~Fd2Gu9CGavjXauj-fofZINIoCnYMq0uFVHqSIzYOLpC4YXfpaPxP6SVJ3DROpwE5dM~QjgY5E32OxwZ-dg~uAMRek3WpSLqPwHd1bgrx86uYfU4z18vmcL-1527MFOmiPVNm8BSI9xfOMCfOhpqFBBR~bdK-42ZzFCQq~-340b9i~Mhlb8fl3rW0-t9YBGauCcouhsm7s94B6i4QDFzhICQvTYNMCwLxT~FzIRZUkkyEVqA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1478,
+    "speaker": "S4258147200320205",
+    "dur": 8.229,
+    "txt": "संताव संतावन कर लीजिए ना फिर हमको नहीं फिर हम नहीं ना हो पाएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1478/audio_filepath/audio.flac?Expires=1795786563&Signature=gEbLVKoCJOquQ1dirZIDUmFPq69Oq-d0MAyO2ooyr1yeTKVseQkdy1zkpSuqW7YAGfGplkz95BOVEGdeH68MdY4VQCsEJ~iVTt3SiePPjkVxe-hqIek6rSRzcUDRQGmYCrc4JZBSiFy3F8jk2O2NGXHt2qYuYGJ4hDWCozVIAQEpRhQoUeF9rFF1nZ8DR~Qc1b6TwGhPzkmYyRO07jxp5lAaj7almelretPhx1gy9gLuO9RRCySnINIpHKkNmOxwyOXZRBtxlyrF0KICqLQw~6b~XG5XxHJACL7i2gUko4vPP-~h6ZzEr2~ts9qovsH4pUm51wuEmal~jp7Pl6QfxA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1479,
+    "speaker": "S4258147200320205",
+    "dur": 6.704,
+    "txt": "छप्पन तक रहने दीजिए फाइनल लास्ट नहीं छप्पन रहने दीजिए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1479/audio_filepath/audio.flac?Expires=1795786563&Signature=wuM7PQaxaUsAsDs9YusgD9gFFZ4LERDW~AHn9PXHeKIvFzRev3D095hUdNA7SQTZkJB8uh8cIjAQ75IrpbJJPtPZfWIDyNBIW8xmanT3pnHRUuBD7RpbvaNNZFrS8LsRBeRUzs2ShuYtlCPC0PABwvvgY43GwHRYlG76eejncquCyIgRkvIWWpzm4~mAWFU3A6sjufNKyQsH122K0PAKYl77i~ImXOR5FQwt8yKz4I5fR2ePn0t1~pqDHkkRkZDZL21xz3D-xWG1071az7ncRZ9u~VFP-K~bCfpIUIUw-zt1jpKwyEsmShN7p0zUrH~pi6kU-3~vZGaxftQTz34baQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1483,
+    "speaker": "S4258147200320205",
+    "dur": 3.922,
+    "txt": "ठीक है तब ठीक है उस टाइम आप आ जाइएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1483/audio_filepath/audio.flac?Expires=1795786563&Signature=jBSn28MrbimIfYoUY31UkJQPnwdrrg4YWzOJcBpwcM-7XWcIFr--CMC1txs60NifqcwPJluYjsrfvLNQOOM3~JzVEyTR9gjeVOvrknC-91Z6qJa3hXHYpk2s1NqrPcA2wg-xX4QlBT~9RDLgU39LelePQiQX6fMxfH63kYNY0YkWwlAxzWHoM4zRNECG5U7Xu9pElf2O-i3BjLxXi1~4zch59AVujSu7DF6q-CRBsLw6iCJQY3pL8FcS45KkPgFR-4TDJrDK1odiU2POMHdBoPEj8wBqsEBkmECQsoBn-poEBX6szXe28nZxE4d7TiLcjPFw9ewcEP1wGPl-w0s4Rg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1486,
+    "speaker": "S4256011800337790",
+    "dur": 0.641,
+    "txt": "हाँ हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1486/audio_filepath/audio.flac?Expires=1795786563&Signature=Nzj1ifbzRkYOChnzL2mg83P3aKRnylRB0zYjcXK~~XKj3lhCMRY~HwqqBMAKiAk0Q-OeXEW27YyDL3NUgmlSxPHnhg2FZWmwoSXKI~G4MkVcqqwD451DEM131NZrTsJlew9BYm1HJ3mN8ie3hjwqmoUXfh8C9JjFFMFDEczrllK8MH~JwgvYESDMUHWzbjIjOX4~g4C8tiBVQIy~O8K6H8A-6QjB7GRV1qncwocSu9tuoM0opVSGiImxvLB3TSwO9LnQfnisIC4jiOSN4htePYz2OAwH3jqTsGFYicdb---MUE8qc18lnYj-LhmI0K9czLJgllaJ39136u2N8r7r~Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1488,
+    "speaker": "S4256011800337790",
+    "dur": 1.21,
+    "txt": "हाँ बिल्कुल खाली हैं",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1488/audio_filepath/audio.flac?Expires=1795786563&Signature=EbM9y1bGKZImDd6dYb~j0qJDUsmqClyctfQhSuyjS1Qq6yTckLxr68d69fOeKPjDxtWclLJFz9kfcPXyVglCrxdv74No2gL1TduJQHAH8zWXTRrSfK~BMGPjfczVRnoQT2v226hnvKzjVdUNXV6kBGwrebj92cgjIlEMmSsqoG45wl87ytYGCgaD-ucGe8EMaSz-xba4ZSe0yvGQMrespW39j~QHC8L0ktX8K79uoE~YXBiDk33hSAcrF8Ks97xECD5jKDFJFzPYYQLkyyw1GKwG9wcE-auyZFqLp41aYzOFJfPg0rp3v~Ik7l8SFY8JXuFcesvxL-HjvXA9fYaWlQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1489,
+    "speaker": "S4256011800337790",
+    "dur": 1.217,
+    "txt": "ठीक है आ जाएंगे",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1489/audio_filepath/audio.flac?Expires=1795786563&Signature=fmkRRegRcdgrqFzy0OHulZRowgc183lavacPjkcbeI-kgsTBhoaucdxlQZ~VeTHxF-1mWkzc9W9bQSq7-e0HlGe7Y2sOC49GcZfaqMMAmcQV41h5iaa0PIW988ug7Fer3F~IiJNKrQc3necgrNrhX-tOq40sIMuYXsLZf7bfs6xkcDBuk6Ds7QqGqeKEj-bmotAQJ8NLpzEz1bG-xz1M-AJMzChlhT6NHwJiNQHZQJMly4XvFdLWj0~CRXcxfj2~RgSEKGKpSPJr4MCzIUGsMdrdT9L-AezNS7yffv7ob7GptLMu8gK5g~fJs27~NYI6CKk826SUXbnxMYz~q83Brg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1490,
+    "speaker": "S4256011800337790",
+    "dur": 1.7930000000000001,
+    "txt": "खर्च बहुत ज़्यादा नहीं आएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1490/audio_filepath/audio.flac?Expires=1795786563&Signature=CFlew0xBDyyF1D8pSa4e~KDlmTzzszilVE-8wMcofhCm7N2jz0BrudZb2LCK719J2QiYkjAA19Z0e06iq~~6j0veI7ub~v0PLloExv6DXHqQxKf0Hqe4PyOM6V2Myaycky1Hl7I86RRPUgBWOjcfuZy7nzZIhjO2dHU9kRbP3tgxKlFPywKqggqwycPz~Jev1dgw4YYQCXQ5TO8~ZWO1nc2ZyNMm~Aa5KfjaWF0XvUaDtAj1wnWxrLqG-PPiQwsrnEsukBSyO3cV9b9kjtSEZKE57OpUMfU2J7MMINyn5dLqvHc4~ngW6I-boSXtDSs4RLFtyGS807X8aDLt2TqgXw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1493,
+    "speaker": "S4256011800337790",
+    "dur": 1.217,
+    "txt": "ठीक है आ जाइए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1493/audio_filepath/audio.flac?Expires=1795786563&Signature=e1vIPoDTB-sypfLrbWZhFnWCqFSEiyCbKxq3YyGHn4pcTo36IId6alA4u~2O6V-xpSMWTIMvGgACZ4hGDQBHB7~T562m-US~MDugP4HdTOC5FWRuELiN6S9LY7rZiVe4YE8Yj2Z9MSQ0NefBEX02meVowCKXFlC9Ukd5bTzbov65uQ3YYg21-64FVvchDvDC6PwzgY6HfGsJPa-okvM9kNQKfNlZVEnIEn6ZGlCdBRZHc6fx7PIfqSg4A-w~637ypRV6LDlbhNTvrPg9nP3PrE-ZySV12N4BcOtsO2cfe929NGI4v73FKtfN2OIJIi1iW8O8fO4dTV2~yGyWp-0dPQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1494,
+    "speaker": "S4256011800337790",
+    "dur": 1.6,
+    "txt": "ज़्यादा खर्च नहीं पड़ेगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1494/audio_filepath/audio.flac?Expires=1795786563&Signature=qRCrXm8bYrU1Ig8nCkaezmp1jXEur0i-IhQ4LQrgZrhwi77nY5iDHXhI-r3Fo5ioGyDZ7mYeb8nhfv0RFpxZdB0mRA2IffGNPg6tNerEGHZUJmrUB3XbnJseScfrLsFXruOBXhqNR7IUHUpiS6~PDVlo5VcBxN2eEFkNbs~bsIWThBTVxiB6-~WNF~kbP7EypSyOumCL2AzrnzJ3ZK2pKmDvgbwuaH292t~reTP63Rm5tvYGEMGBt91~j52mZ9lIRM7kkwdL5muoLJCsX0ejjluUQwpu62E-i111YsNtTGiP5damNPToxGxrD2ob6TdFsPc6~G9IRGV2Qm2x-1tPEw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1499,
+    "speaker": "S4256011800337790",
+    "dur": 4.288,
+    "txt": "ठीक है आप नाप कर ही उसका रेट लगेगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1499/audio_filepath/audio.flac?Expires=1795786563&Signature=fK8~p9666UOZmNAabkjufsWoy4dU9TqB2aA2xdbcPJOG0FjbN--ndpY-noQeOvQ7HbKIJcIYC9bfM1sbktajke4itg7JL2xqzqYrho1jWdNLPSGLlaDiqCPC3DxE4QVvUF1jOC8D7mg~AX1fY4aC4x0-1U~5IHXLvRGdUItVEZSGurgq3BmXeTL3Q7f70yG4BRv8OAVjDRh0O1BsGQAd6fWZBao-SllKiSWbIEHtXl~5oh6ak2d3xxMyv-RwrPa8n4CboxVA~3ARn~fA9ALaCGF4wfR41GNqYO4-oLgK-srAqZxxZhA7qCNCPZyWsMcpESK37qoL809KLyokjGSPTw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1602,
+    "speaker": "S4258928600328567",
+    "dur": 0.5720000000000001,
+    "txt": "हाँ बोलिए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1602/audio_filepath/audio.flac?Expires=1795786564&Signature=svZUVGINOacoO2xozD1RPnLUVoC827Q5aJcGFh0vWLLM5Nw6CzOH-Jt9KNohJKwpRR7oMjxHDIlO3r0dc3zReBFoQsag-XqqbT7sel4RiwkkuOkbX9ntERba0yJh-PsTHfNigVdt0qsTsja6AQB4FeMquHpFqS4TFxdlOM9zPvpv7jvT1GLYyR0pBy5ngb6S9dgahEbdk886Z7obc4kuCJ7Zne996qGGCZnw4-izzUDku~g6Hf8xXe6Zgey1HHLdvKwMSUO743lpaeXjzJO6zzcyVJIbNtTAmx8P-lyqR~89c4Ar-ADUhRVYR1WXOYk7-G1P4SNc~NuhtgwXCaLYeQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1603,
+    "speaker": "S4258928600328567",
+    "dur": 0.911,
+    "txt": "कहाँ से आए हैं आप",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1603/audio_filepath/audio.flac?Expires=1795786564&Signature=D4UhJJ~xZI15lihFaDJgyO31JhiNrSbMkiBFbjK-xc-l834mw1aeAr2GOLylv55EJkqoOO3bqopEWsiKmYzLjwrfI4UL0abcvWQqXm0YTwq4NAIA~e3DuqB8XOV1KPPnX~l6KatVw69LDposAhU1HlRcj9c0Ng8RCbi172UW1bLWqXOjF9ZVc6zW1n3inPTgyb8r8K2y7bDMgZoonKnJIApx~EjSYlRw~OMdA~qz9V67x~SHbrSzih-KkG5twWB1DkaLOtYZE3ZGfwiJxC38Armwjx8Tp-~B~cicniUezWPcZE~H4BZrqJE3Xn-5kxWbxyRRDFUCEgUhE-qbYWtdPw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1605,
+    "speaker": "S4258928600328567",
+    "dur": 2.312,
+    "txt": "मतलब आप बिहार में घूमने के लिए आए हैं",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1605/audio_filepath/audio.flac?Expires=1795786564&Signature=WKz0izgOlUtR9AOQhQklSljA06xQWhn6e7hX8yjf3bv8RzWlowI5ZgpXBjNCp8ymez9liacSmCkNofjLUBaWLJiaJI~k1dvgPKzDHFqt5~Fsvm6TJjKWACDNqmunzcS8t6hGQQGGI5lAAuB7W4zU2zEdx~9~nNxVl9SYFApU1CK-qo6BHapFiWYm4Zhsm027KEhpR5AWox4sCpBw3X-e3CpOvQAQCh6T38v2C1LzAIqoamEeMkrOCSwjTKVdzTbiiicCAm-fRwNw7eN7JbLRGSTQAOd-Gy-vkGf3oVRHhaiD19J9JVrgie0eoZ7RCXWKZOpTxkh2sWYE40kI~BnjCQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1606,
+    "speaker": "S4258928600328567",
+    "dur": 3.05,
+    "txt": "हाँ तो आपको घुमाना है बिहार में न",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1606/audio_filepath/audio.flac?Expires=1795786564&Signature=N-6sFfmoqjfx-tciHO26TudenPmLR27aNLSi8c9Kzp3PrEeWEEI74JxFr95NQPr26Lwv7H2Jo9T3Dq2VVY7TpGqjmrUrYY8y29QbhcwuFx-Ehe6cLQt-u0cNte0g8oJEku9a7EBthUubxFZLgRNzJg9TvB94dwa5shQ5rcQQ6SSpufDkUbyg8ccc-WsTnjVUVNT-Bpa3OyszxMvkanALUXINAdl4Oo8jauHId2Y8vBqTH2KungfwXPgQPo-rkSRlSddXaxRPvXAkoNebPFQGK5CO7FT1Lapbyc~ylKq6j5p1GCPMXYZ30cLFSD4GqXUxJF9BqB2cgH1I5RDrHiGIXQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1613,
+    "speaker": "S4258928600328567",
+    "dur": 3.988,
+    "txt": "तो झूलने के बाद आपको पैसा लगेगा मतलब मेला देखने में",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1613/audio_filepath/audio.flac?Expires=1795786564&Signature=sIuR4VsB6IxvkVYrowv-VPZqbQlKmXuCE76NJZOzh9AZs86F76VjHoUutLQVNB~IkZwrJO6PaAGfss~8cQSwBvSgZHDEPa86jPeZgZogGfL5acO8-IDoLz5qcu3ihOol0Dm2gJMs9nnU6NdBe6mvZAjrK88EHs1dSkUUPGh3zIU1GnZMoQUs90rkVVp7pcuao2Ew30HA69P~a2cK66eCRD0HwLiZgRpvmiAi4R75Pp5bfi2TEtPnW-1xHz3dMuLHeW-EreOnJ~WXmAUQuVZxQCBkRTyGcz8QDMqLSnZp0jKPbjg-QUCvZmkJqM4fZ45otuJBxiOYaeE0DJHfw8nKew__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1614,
+    "speaker": "S4258928600328567",
+    "dur": 0.735,
+    "txt": "अच्छा लगेगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1614/audio_filepath/audio.flac?Expires=1795786564&Signature=jTB036rcFl-SgB1xfrONZv214UYcCIEVzO1Ufb06-GKBjENdaLIh0UVpfNYm29UfAYJj~DIlmzfzdVnY0fHJLvLzUg8psEt9ARijDXryYAAqNHmLN7HE-Kn~YWceqxAgjUWmr0Vs9X8zsydzHi2kXogdup3GhPfnZIJvlKvHmyZwYYwKTYZFT3V~uYPUME~RfIyPxbFrwpamzUuxVdTp6e3yoH-WM~r0IX5nag~J4o~aF0SZviy0~wHVr~9iT9CUiOd6gtDkbb6WhPTYHlwNz7HW9WQzFYW0p0yXfnN~9fkco8nlGKqFGAWVjGTP0O3cOCCgFza0sOjptN1~LQO4JA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1615,
+    "speaker": "S4258928600328567",
+    "dur": 5.157,
+    "txt": "और सब बताइए मतलब कैसे हाँ आप यहाँ तो मतलब आए हैं",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1615/audio_filepath/audio.flac?Expires=1795786564&Signature=XXdu3pKYeogU-wTcvc9fEf-imjr6MKbOx6FBR4NA7swCbo2BAYeL9C1G31HyhsJ6gaxTi8iVldUvfbBPMVYF2ZvnxOHFUI3PQcxHC29hY-NPTmYfr9bMDUT90nYvtHiko9KfJ-xbivzRC0x9AYSpV4MRgR3RY5LOK9R8h7zdQBcHcMGI7MZWWBlw5di8oN6g2wIdy8J~Ym-p1C5QG9V4~2QcpCF-eF4dAuRnQgoleTQViLvpzrFS-oU~oQGWf3OP2L6BnlPzbIzViUC7aRvd6lD-kths1JLOC4rj9gNMH1DVWCwcf82MbI6n96VCRrFmX-HAghvMnuvuXr7oLlYzUQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1616,
+    "speaker": "S4258928600328567",
+    "dur": 5.353,
+    "txt": "हाँ हम घुमाएँगे आपको क्यों नहीं घुमाएँगे जब आप मेरे साथ घूमने के लिए आए हैं तो आपको क्यों नहीं घुमाएँगे हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1616/audio_filepath/audio.flac?Expires=1795786564&Signature=ISYsZWQs9YsmD46Jz0imeUWEWciDNHhn50PgFUubnGK7xvRMyUV4Z9RIULNI2juvKh-fH5xWLzZHp9zcrnkci4woYYrXo7ClnLvbySE15TU3qIUuoRaH4WsNkGM0O-WrsQ-Nwzm3C~s3yMSpj2UWyN-psg~cHAmXB2~io5kqEI3i0Ja2EQsR5KUYL~lvie~DCe2XsaBE5I2eI1Zt7oE3~WOhAl9uqhQYQWKwZCdF8Nb8cBYHxvUsi73N8Mj4E5yBogmO9KiYqMRIJMmF-5kLsV2Qy15TbGh7H1BN-BwaBZIwcFDgpiM~Di1jyhDeG2Pimw-Ff4xPu7FnX90xRbCT7A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1618,
+    "speaker": "S4258928600328567",
+    "dur": 2.464,
+    "txt": "गाड़ी से ले चलेंगे आपको घुमाने के लिए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1618/audio_filepath/audio.flac?Expires=1795786564&Signature=fSyUXD3UhS~ygoqFZrR3h9hjEvdiPoWR2RGgRoDoyO8ByAKkZ58JCIz1rof4lB7isxHzPAx61vw85B1ZV2WUKAnMKPOWB2~d5jXiRZlN~~zIzu9inejyKZregN1hUshL4NuS0eqfFX9zDfaBme5g2vkLfSWH2xarNC~aydxj1bUW~P9fvcT-zSIbgzvX-Es4EeYvJfB~txKNlwbbz2aaSpSkxXL5EcfVun0pBhesSHh32yEVUSaDZkue40CpoIbm5dCHHw1VuF5fbyKHPnOS7V-6ugSYydzvKNDxX3XPoihH4uFS6KouKSEYB95VZInGW1WLe7A3PC9LN85ozsJ8DA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1619,
+    "speaker": "S4258928600328567",
+    "dur": 5.095,
+    "txt": "सारी जगह घुमा देंगे आपको हाँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1619/audio_filepath/audio.flac?Expires=1795786564&Signature=Ca5cXkimTlnYLCoEqvWr0DQ6SCGImXGR9fQaoNwb74uf1G7Tm6F~yBVxwM1SESO2BlMCQfPOEB~zXytQpLNhp-mrWoInqyWehu3P2HuHe-Qv9~f~fPBE04xpd9S7ivYS6AO5EDUZOC7jaFviLTK8f0ZG~af6NhQzah6mzhHg6K--RKvGlbC0Pd9qmgMs-~VJIjtVGaZBDdPKrxlItn0AI1SCneKrnqzEsJv5y012AINSpN8yrJTg3nzm7eeQoKr-2T9bAswkcrLrNcs6cOtCduruo~ZvvuDGnppB6LPxUZnM~lrGIP~reXBOeNdplGJ6LdJ1ULs~9KImLznJlYwnzg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1620,
+    "speaker": "S4258928600328567",
+    "dur": 1.792,
+    "txt": "तो आपका क्या नाम हुआ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1620/audio_filepath/audio.flac?Expires=1795786564&Signature=YgxFweOgXFJWO5DiTbgPUrq-eUjd~PR7wHFO~YI3RpEEzaVDCL7P33Vt2V3VOI~jxAEzIaYOwQSB-2xU9ah2Q77~dnEyZLa6Nm-XfMikqUfUDoHvre2ScQ~UYi~D~h4hTlbxvGpK0dqf8spLPP43T1ctpzUd4dnWT~CsNwVwWN6BXaz8QpZuQsTzUopv1CyaEZDWo9r6nDfZksuRCafLwgvZHxlPWhRkEvlB0Xx6~Bp1mynel8fvqbZwQwQWzFBULgiJ5fvlHwFbSAOZKYe8Np0sccCITTuHW0HVE9epHXOJNfX63WXyNi20k5J35JWVmkV~q4nT27cTztcISMseyQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1621,
+    "speaker": "S4258928600328567",
+    "dur": 4.5760000000000005,
+    "txt": "अंजू देवी आप कहाँ से आए हैं",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1621/audio_filepath/audio.flac?Expires=1795786564&Signature=dobx~i4AzJyCgEBFlmqXft7n2ZCHgebSKJFvcozWfrIRpx-Xqs98cGaIwo8oSLMb9~Ly5LoMy1Wmvw-VPlzIyw6J6akse6WOV~Lov0N2dx1dTFK-uz7M5rDRFTtKck262h1mEABhFmT-m9p59xjlcs0xztZsJaP8ldnlTbC3M~zCdigA3ownAIXArvNNqtKN0Uuov0dAUKsOi2qDWBMhoUltfhqFb8TjySb~LUbLXu-vgEsfufxCm0REmmKD4UTCqGTQA5rUdgQtlmfzS~4uoha7fXK1dVBSpWcunNzhFeN8zGfnspwzTuGUtTIUGPHS2gMKVCT--kLDxVEGq46MvQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1622,
+    "speaker": "S4258928600328567",
+    "dur": 2.273,
+    "txt": "अरे आप झारखंड से आए हैं न",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1622/audio_filepath/audio.flac?Expires=1795786564&Signature=qkQ9e50p9DK8Vx1X1sKub-5ufrSrZOXj-U4PqxX7eKFl-0NLHHnTSfwD-iSDSbBDx5l~U2E1Nzv2RuqDYIHl83RkbWj4Fr4kLPI21RoFEvC4KCf-320XhiwQ3Nc~NQZKIpmn5Y27WSDlAUs~MiheJQiiuWwXFThgMPqVC7rguwUEfPpvABeuDz0iufl8DgIUOhVka-1dUQuj8rH9JHV8kXYahjCK7Oyg6GBfuadZNeu0wD7pV2fdgUNwSNc39rBLED1UQeP0xdr7kZZ9a5sS9etLKql6N49~-Fj1XEzcQQNygs0Cldb97aCzHxkeDYUxZm1f6tEtkrGUy5LzSuseXQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1624,
+    "speaker": "S4258928600328567",
+    "dur": 0.354,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1624/audio_filepath/audio.flac?Expires=1795786564&Signature=bowM6Cwx06MO-TX-0Qzlc2GaGWTYNMcFlnpDyUGbfBZ5vYxn24h5Y1RM9hXCH615UrBJsPDTLq14vlxrYKaK9b45wxk0HV5QWLF6dm5Fghyn35EJG0odhGuAuAXKNGK-vhFr2NOxUYanQ--bw2DwJ~2~gLhjy2HwnltuKtwKjgZrEuyviX5a~ukdVa7b86Fg-Ap56pMbyj4h-iXWp4OWbq9P2WhfOhBPCC8jiyL6LODEXbEy-4MKYtV0S~kZ~uBW--XoUJ~J1AEHnOHuj5wCfRVPtDV48Nf4IoHwM~SG52ON8YoyWtnvJ9k9aa5rgwrK8WrTXRYSxfx1us057Pq~SQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1625,
+    "speaker": "S4258928600328567",
+    "dur": 2.464,
+    "txt": "तब और सब विशेष बताइए अपना समाचार",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1625/audio_filepath/audio.flac?Expires=1795786564&Signature=iibXvlqQ7JqOXUkYCh-kjp4sBjg~rlvamX4YvXauNiHfIn~nL1~EQxJejjMBJnpRbLUcsvvvzpfzCIZinjPEyPB0HYbyVY9HBa2R4GHLBNZgukyLtctVTdAHJ8pIVCyf~gG42U1N0wFVB-6Mys0cEnVhRKJ4fgtyz1zbhBnGwFMRCywFs60H2lbXF~6~jj8dAxxJrZ9qmQv3LF7rzheQDvRGEAkV5dftLsx6MheP~6VdOK~1AZxf22MqmbjtBqGwigK8dzXkYZ5s42-ZattzYw3~Bx7ZxH3TVm3IKp7J9fgYbrSAG54lXNSIFXDoY2ksGOY9J-eHJoxgRKVEvt6w2Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1626,
+    "speaker": "S4258928600328567",
+    "dur": 0.596,
+    "txt": "ठीक है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1626/audio_filepath/audio.flac?Expires=1795786564&Signature=a~tKlSeFG-elNbNLtf4IPCFrCUHLHjyDqDro1tEUZcFQOHCg~x~qTJdDTYn-doY4NWff0mfB6xotgX~IuhQk5f5x5pmQcmdvxlzDFUhwirw5VgrNkKROw23vDMSiXKuOJUsjXUXpoPkXBlYAwB2w-kqwm9XZ3ZpDnNWmjt1sNaPw4~ni0rHtWGhQwkUKr~U~OOmY8Gh7pLEjSs7m9PN1PTglLeDvlvv7cxmVOCnIvvT33z17V1oUNtiCQwd1caJk9r4IR5mUAgdAPi1fmS6sw67QEKHNaZCWv4M2Oql8h0fmnnrY-36YfyvafAzisS9zJnNRhF9XtJkR04RRZyMpmA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1627,
+    "speaker": "S4258928600328567",
+    "dur": 1.024,
+    "txt": "हमारा भी ठीक है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1627/audio_filepath/audio.flac?Expires=1795786564&Signature=s5o7WVz7rq2i6SBYjt6UxZAgUXV6G5Pk7d6XEqgpl99lfHljAuk3U5g3UtT2XCSO-ZJ1ihxiUyWG7GWaDnzqK6hLLF5E5dSlmI60l4Paz8MBwzhPI3NUJQsSx4FFSNJr7Tg5XGF5O085zBEgZezzH0YRYWbcm8w7pE3iPPzOfnr6xieQYt794t~RPQ4oNijkNJvDKS5qLR8pUN4mc0cFS4Xb0Iao8~rcNP-BGV6ieBklapwFdYMYS56YeEKp14vyuR1rjFhzwHvG3eLkYK5JjLtsMOeRsL2W2qGNmfOjYvhtagf6F2PEIM0wFLe2o5xNIQLFA10ot8xqqJZvbeTNJg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1628,
+    "speaker": "S4258928600328567",
+    "dur": 0.591,
+    "txt": "ठीक है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1628/audio_filepath/audio.flac?Expires=1795786564&Signature=oT~Vp0jg-UK7cgesWorgMRjFMOKD-ui58zRyBm-53W445vd-rMzqfSRXLlFWEOHlSsmU8Gn1bMhem~k1uLUK7v5oxJewjfmhtgC1RNauW3JcbV-seOild4FAUKkOgyTR~6Ck8tV7uUVfjGpamxUA25OF23y156IAgdrT0CA9~LyBGl7QBA3c4-Tq1qcKmv5YioOjpeUnTN4cihwLfF6aK3~dseW~1LKpZ4GD2kWrt195lQN~1wVt6SSDsk0x5FYwmaqptIVFOcPLAWSc6UcTT-AsN1tD-YgVVDxbI2jDlTgUR06qTIv~A6Uh-zpbeXGTudjbrRlQaBNmBkjmUnbHKQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1629,
+    "speaker": "S4258928600328567",
+    "dur": 5.612,
+    "txt": "ठीक है तब आइए हम आपको ले चलते हैं घुमाने के लिए सिंघेस्वर मंदिर",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1629/audio_filepath/audio.flac?Expires=1795786564&Signature=bFV1U71y39uVlUFEguNMCAn5JMRBsjwpXh-xWxAARfY3X4-iJNvkLkAwPQuH7GGAyWarojTNiNrSQotH7wqWSxq5dYWLeN1xV97KEos1E0uPZpLdYq52Pw6aQD7sPwL9LaPEWDUkVeUMjRqjQ1tVVuvrqR49oAG2WrEZg4xe5wb7O90-oZbUk61NDJhBHAeWqe7zFy8WyqJ48yzg0-TXMP2ieT2qywLlFq53OtuYUiEKEUzIZdFJ9ABr-yzNxjNH79yB19rryNHLcFOJUaliLr6vqSYjpROnt~zQEvQsJNBrQc9bB7j87ZBEImfZThfpghg3y3MXhmkZ6K1otDEGcg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1630,
+    "speaker": "S4258928600328567",
+    "dur": 1.31,
+    "txt": "ठीक है आइए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1630/audio_filepath/audio.flac?Expires=1795786564&Signature=PuhUcuVs6JRwI5jWVnE2UDkTVa3bItke7mjGOFVbVS9jsx1kTroUHjPaFRdPIX9YqxiCwE7a1j0-SFYqt9W2mkTbd~OPfzXkdXCh3SqRRTTsUJPkPmreEexcbOzY2ieI3dhtBbGzrlK1kTX28AzlwntJiHAJxw2BYBCf0hPdcOcqGie-pCXO57qGCk7~m5SFwNuarlKKh7bjd6sTouBSxLCg5SHp1sfoZ834EgOtmiKDjnjZPR5936ndl1UkfYPTOXW47qTLKSz8HrKmUElVVzox0Rn4bNtrWo3UymH5kPUxUKhQntl29oCBwLza7eAgNFL5CzpTVzVPSRSaUBxTBQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1660,
+    "speaker": "S4257127200345621",
+    "dur": 0.737,
+    "txt": "हाँ जी बोलिए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1660/audio_filepath/audio.flac?Expires=1795786565&Signature=fFZdfuhmWXhJV5mcVHMKRXuM-SUv5mwFgxyjTs7~fQDXv1KnLmpjEyDxz63cU~M~QM6U5AB8v03Ag~LjOj6D389FR~o4uZpVtP8miKKsTX7xyRf4LwKPXbC9aK8NZ4JL~Sf63y0mXZ5TlfMhoG33vXd322FSY9Ji8xuEMLXXPz6nnxZokVZJNdeWQ6BcWfJ9CeN0pK1SwEBT9If1oTD5oITAcMmSzdi~35xGvxrCIOJGN0qWDlFK34r4TI~y7-I7h~ZRtuOfXOao4ew4XnEFOMZmOk-otg~qVFTCgP9a9SZm8UVlHGJ2k3np7PcjFZtrv8bj4D-4v2YqWwsfKA7oPw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1661,
+    "speaker": "S4257127200345621",
+    "dur": 5.239,
+    "txt": "हाँ जी हाँ जी हमारे यहाँ सब कुछ मिल जाएगा आपको कैसी टाइप की चाहिए मतलब क्या रंग कैसी चाहिए आपको",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1661/audio_filepath/audio.flac?Expires=1795786565&Signature=oJHmcZnUM34M3Yjo5zQvKKZJNuyqNRvDLbWEbwAQhR7S6XxaLUviX03fxPHnGzNUtSB7JUjeIxdOPpdReEM5WdDIWQ-DHhMMEk~0KGjnyfb9M5ck2y4C-NhEWBLCQbLhk81AEqTjZ1n89CdYysKQ9nMfsHCTi8wOYyTOnxyPBdHOK66tl8k0cEFnJyscS5lstYT9AQTLbZDt2Q1hrqJBIuEnQ~EQlMmgnRFGVZU5VVFEFSeRhah3mC8NeWv-a8OkeVvgJ5FjYKNVeb9Di42VH~QbMezYqUyCWqQVkAGcZGn2wPUvI3-pkeMIdRwmaUSGdXMLxg8Hiu0U4DnPyWZYNQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1663,
+    "speaker": "S4257127200345621",
+    "dur": 7.455,
+    "txt": "हाँ तो देखिए हमारे पास क्या है ना कि चेक में भी शर्ट अच्छी अवेलबल हैं और लाइनिंग वाली भी हैं और प्लेन शर्ट भी हैं तो मैं कैसी टाइप की आपको दिखा दूँ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1663/audio_filepath/audio.flac?Expires=1795786565&Signature=RYnV5HCIgX28c~Hb9Uff9bGsBcr-RLMBgaQ2J~O6pP7X9pDKwEoCZJJE4tXGw9mfCyeJZ6714oenfwI~KNpnhFeB1YYCCKO9XtjUaruHHqfvFyNFYuR-IfLmuWUY3BwzMv-aFnq8Pc0wjX0BdMELOhkzzNCxPdxxyWRhG2yrPGaB53tDKf777h2wf074mJ~LZ8U4CFRGzj~7qvLAw9a1aVehBxRtETwO7kR-dDIVJ~r5RJs9v1Y8tXSwlYdmTTQVeTkOO~L5XkFdvhqEADRIlC3vtEGQQe4Bkb1IPo7saKIdlguCuOOUgKzHqlbO72MQ13SKngn6h0bwqFV65Om9Cw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1665,
+    "speaker": "S4257127200345621",
+    "dur": 6.111,
+    "txt": "जी वह प्राइस के बारे में आपको पहले बताऊँगी पहले आप यह चेक कर लीजिए और पैंट में भी कहा था आपने तो पैंट क्या जींस चाहिए कि ट्राउज़र चाहिए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1665/audio_filepath/audio.flac?Expires=1795786565&Signature=ROS9AVmzXhJ8Ycup3-YOiTa8z7obTHrtxkOPiR0tNp4a9UdZULdIxR2w9Vj644HYzP-XyFAFU5i70UyAByRzuhTdjJC7hF7VkJwZdxr~MYEbIBk6L8L2ps0KXdAGs-7wMtyon-ekJh~2mbm07esYLxbjAeYociDbF7s3Tr46EphPxb~FuDr55zu-s0GAFhLrkoatrWBcprqRucM6G-nTv3cTk6pZsmKRTIaMYKT9lfM7WEQvg-AC8Q~YWE~kqcvjphK8cl8Axv2AIoXy0G~P8rzVJPS0dPlLSPgzVaUUImeP~rgz83iNptVN~yWsbz-2lruxiofkoTEwndA4kq2Tgw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1667,
+    "speaker": "S4257127200345621",
+    "dur": 9.761,
+    "txt": "जी जी वहाँ पर आपको दस परसेंट छूट मिलेगी और वह वह छूट भी तब मिलेगी जब आप दूसरा पैंट जो है ना वह समथिंग इसके साथ वाला ही लेंगे और जो पैंट है वह भी आपको महँगा नहीं मिलेगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1667/audio_filepath/audio.flac?Expires=1795786565&Signature=NwuaRP3d9e349V26I7OwPUHvZHrLnRFh2VDQkaFtBvWgkmw8GdOZZCKtCS2vfxvN1AzFKnvrTCf83MjhdxuLGPo6tEDfWh2noeVzzLSPHvQxBDmzTcuC-4hqSoZ~OIWDREax-GBGw25oxaX6jAEgXbpJ~I2Tsyoy9ByumAC4jx5NPyGPadvIQ6Pv6NglP5aKAIfeGj8x1i5eOGmvG4v75gj3HSsNw6RCAop~5qmCxf9L0U4upPa48moSB8975biKT7mjoeioAs~Cuk~KD2nyhSsJFNXQJjed0m-AqIlVvJoQQWEro2U5RSq5VL30SgXFSgrlTPnH5dXm4XZfaP9CqQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1668,
+    "speaker": "S4257127200345621",
+    "dur": 4.632,
+    "txt": "जी जी अगर आपको सिर्फ़ शर्ट लेना होगा तो सिर्फ़ पाँच परसेंट ऑफ़ मिलेगा आपको दस नहीं मिलेगा शर्ट में",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1668/audio_filepath/audio.flac?Expires=1795786565&Signature=oRmZ6h40bv0zVuNFtgiXD9~irHNE-S8goqLoNEuHmYMpJpJg27JPZoUssJIv3URYzFBuMlgzm9UwLIdTj79XgfP6wPeFnjVi10VFt3b6Nw2FmAAYfiFQnL06QMHsZpHmNZEB4LQLyTzwj3SHbjqUuDPmF4umpk-7V7Z1ucyecxpIMqa8wgXLsotadhs6gun1FysHaPx6~Rvqe2O4tAYWKBK9998pGSdV0Ya~7MdriON6zziq2wQOnMgoRQWqrAVG01T-D9HypNqN-XfEOLu4mkY1-DCmzTwNyYWaqQdug6xsXKBw9HIpRinLw1rlwj4CuL3fXE0ivRLfjh7aPE9-XA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1672,
+    "speaker": "S4257127200345621",
+    "dur": 0.627,
+    "txt": "अच्छा अच्छा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1672/audio_filepath/audio.flac?Expires=1795786565&Signature=V-vFuJ7M9dNmUBYnGHGf8ip6boFk20bvTIAmjFp7eLY1BTGYIpm~qs8647Fa4OSLF~8zJqd4lK~1ibcNqNhx6eac6NhVIXEz0Tps67XxUIZBus9KIVgXSSgP75Ed~Rr~gezvIls8BqVDWF7S0jxVcx6GSsvtN30QMFjoYXY2Mp6uYjp~pX1udWjoOavQsnXG4eyBmaRLrnlDq9eFV78fbDMniF5xqB82OR2GH5rpEpdeUwEzUjBRQT1s7cM0GmFeABmBA5BemOspueDXJOYxMNs-PBs-ujw~4JwMgwB~k4J8gpP9aHcxe6h3NlSvnpop5VZ4IiiLQs-3Scn-du6~Tg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1676,
+    "speaker": "S4257127200345621",
+    "dur": 0.35100000000000003,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1676/audio_filepath/audio.flac?Expires=1795786565&Signature=lA2kzedqGEfMPeKuQ6gT~LqTvn2XeaaAFF4w0fChpkGT8jmaWmALK4HbpqkkiNBd4Hw2WEdu6rXn-pliTYK1PROCDusNq4J9l3mqNs2C7CBscEUEpVdhdmXlnUHWNHqubQooqNSPKFfc6LEeE0RueKhmeMrF9QIJtE5HffasELPQ5JX89b69tB5KSrsi1BE0HyS5LJ5TVxd4iPv3BrusfHCLZiinMXr42QlkceogCpIjF8xftINsmz6Gtx8xFK5-s-jGtFdlnrF-xbJrESC4bXErk3WJGXA8Cjn5VfUI5CuIpWAjk5gH6NqAkx5ou~zCBhByj53jZQVmiWfbOHvRJw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1678,
+    "speaker": "S4257127200345621",
+    "dur": 2.454,
+    "txt": "अच्छा अच्छा ठीक है मैडम आपकी मर्ज़ी धन्यवाद",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1678/audio_filepath/audio.flac?Expires=1795786565&Signature=cGQ9J9UgfqknqXlvb9L9~rah-8jzJ3XH5xUO5pLpZTuBRsdvHW8LBo15iVYLwIjUgipKQHtnFQNCGlldQqGO~yRiTCdwQz6~F-fL3DA2KcvWm0rHSWIpxznNs8zUFhaSLMk1t531QSXKAx~1~C5Jtg4MXjyu~QjeMLBNlbMQ7obrbMiDPf-qt0ij7KqIpn-BIjsTJUUbKdwllFo4~8DF0H9KT1VY7BSyq8f~75GihMi6ueimSrpS2cntrcwnmLvVNhUUM5Zklq6tfmpmYzGYRFxm5YL~AkRN3~Yx1rWlD9BahPP2KUlv01rmvUUWcfnt5yHBClcLoXAMmRBln81JXQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1680,
+    "speaker": "S4258974100375578",
+    "dur": 2.297,
+    "txt": "हाँ मैम बोलिए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1680/audio_filepath/audio.flac?Expires=1795786565&Signature=VCUQxD5gfV7FOCWfgQwWwK2A0~3U3cqyNe-3icfBPwMsxTyH6NkGYOX583iNKsJ1scvRwWnALpKgq~aJs3o8g8L3ZhAAWe3JofbA3efWy6zcfxnng~7I6j2ZSqACrNldva3R5IUR5pz4qo3vabpJeAVMZ-nBzXeK4Q6cGaqiY6i0cRwGjFAQgen-eg0dEiB2aDUNzjxUENbCLV1Ua1MnqnPUQ54bgHMSqRdRhwhT9Jzd5j79xcaP90MMZIrVvWuW7E3K9cSycEJeu-bWvrXSMZV68a1--3QINdkLfKTJgJj8NFPmEOk6vgExoxG2miTxWQ9Mk6lrwVjzWA~tw13RvA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1681,
+    "speaker": "S4258974100375578",
+    "dur": 3.183,
+    "txt": "ठीक है गाड़ी आपको मिल जाएगी मैम",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1681/audio_filepath/audio.flac?Expires=1795786565&Signature=seTlQD5GQpLTB-3x1ALjN6rzo0SWm08EZ3KcGSJX8Ra~Tck18cTdGRepCc6VzyRrJn2I8VB0qSOY2wUGPAcwT~TWK9CvRmY6IMYdCjA--piKe-Bj2Fakb8B69Qm8HGFp9ZZNZBZyJNATAVHKJS16zlUvNvHRX~5VIVcb7AHhhMkTGsNBgCB2P-oJic37ohpR~1MHIh~ED8uUDIzNXTABeSBf8L03mahvEtPijIyBUC-~IzXK-RWWcRxMiAZ-4Dk95FYhXRCBxQnR2rCdLezynSFtxmlJHQCyytrUZSNJLvW3jQG1bqIFemlkTU2PHl1y6sEfLbkyC38dS0pnC9LTVw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1685,
+    "speaker": "S4258974100375578",
+    "dur": 4.829,
+    "txt": "मैम बहुत क ज़्यादा नहीं है एक हज़ार रुपये बहुत",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1685/audio_filepath/audio.flac?Expires=1795786565&Signature=jKKdkyXiMb~xDcYgX-htG-3IGhlcJPQk7kGfBesLUAR2QK6PEWcEAM6v60PJNx40MHcc73aScc4oD~4Z5eV2WkcbCsAB2~mvnLWb7LuEEyhn3F3CyAxU9zHlFEVJ25Dlncgqqldbu~cD7r7dwB4H99ldqnu3wRGK6sgVtdkcs1PHYYN629RjHOjmk-r3UWha4QxejVjU69elwBr1Z1ibI6bElMaN2Po1Ufz49C3oRw22OxUDapg6uN91nZWEmQE05LzWthwBbMrXOyheleTYoHcHDsk93wvoqKXvBkWu9yU9n2wvV2O6HWIzCxurGlfuBueg7oaer1Joxum0w~oGbQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1686,
+    "speaker": "S4258974100375578",
+    "dur": 7.404,
+    "txt": "जी नहीं मैम हम कहाँ से कर लें पाँच छः लोग जाओगे इतने <unintelligible>",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1686/audio_filepath/audio.flac?Expires=1795786565&Signature=TvSnC0MLz5sjF6U2GV-Vgj6egAkJPJ0lKLKlvNRzpHWYQYmH-KIPI42MSkY1h6m-EMxm814gpO22OeMDAoQvkA3cRQk2vpk2~I4kHZx4Wc5YR6PZHpl8sS~gF8ALkyHof50oUoOkQ9DIrSASIXJOl5Wrq6yYIOZOQIan4z4ExtnFTouWJHf63m8qLduXHqirnsDXuUkT8iyc0FpfrChfN3LjTw80ib194TNNgLJmEwflWphu2sKtDwGwtA2dgcsh-NIzfcTqnZQ-UCv4suum2koTR71r0vnaBn-EY65GWyIcT5AapYKrJBKDHFgsk06ycXn63NACvoSi49rV16GABQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1690,
+    "speaker": "S4258974100375578",
+    "dur": 0.9540000000000001,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1690/audio_filepath/audio.flac?Expires=1795786565&Signature=gv-IT2CHOdq2C6gKu0eLA1WdknQU9np~h0oPPK~433iApCTnNIN4OF3swKG-dtY3vn~C~aMzder3ngKezCeRHCZwSEqtKz2I5tf9SUF-ASRv3YahqugO8ox42NEcJ0E-ole5GNjTD6hadFnwEIco9mCZT3EvdZe~klpbozodHghuGOu5xiPKWynBmPq~bQzssbxna3c0CdRQ05z4bwnALALJ1XhFrVhu8IKcrDttMxyrIw6TMvhyefU1toIKnC4iLPeIqNTXfE33CE1qylN3l9UM~ckEP046qTZ4ocw2s8ZZ9x8ADo7kB7b4BwqFI~x7TrE-5Fc46LFJxBavAgQAiA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1697,
+    "speaker": "S4258186400318392",
+    "dur": 11.344,
+    "txt": "जी सर तो सर आप जो हमारे खाने का ऑर्डर है उसके साथ कुछ डिस्पोज़ेबल प्लेट्स कांटे चम्मच कुछ ऐसी चीज़ें भेज़ दीजिएगा जिससे मतलब हमको खाने में कोई दिक्कत नहीं आए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1697/audio_filepath/audio.flac?Expires=1795786565&Signature=m-2I7V0uqhYNaAY~fAYpZIJCdmiuywccYx5BqKnReZK9VfWs92hsgi~8ScdR2umCVVyaNc6~6D~mVP8Xv4DBVuLw9LswUNWmSx8U3ZjwKuaziXX7NRE6vQp-keiCEaETf7kZ25VaQf269VwKfdyuFv37o3AWTMy8BqfRPszSLc0vrIWIPVX374zZeBiJbaSSkeh-jPAqcfKtUcF2TsqeWMaKAhYOKZcdSH6VUS0H4Nfe1e0OQ38mOgfybthALMrKaakX5AXpSF5YLCiqp5XAZDznVcUYfHos9Fl~flBfKu3gfAh4XiuGGJlk9VRe7cg20JvPHJWvO-9Y8tUEPY5wiQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1698,
+    "speaker": "S4258186400318392",
+    "dur": 11.179,
+    "txt": "जी सर क्योंकि सर हमारा मतलब चार पाँच जने हैं तो मतलब थोड़ा आप देख के चार पाँच जनों के हिसाब से प्लेट्स चम्मच वगैरह आप भेज़ देना जिससे मतलब हमको कोई वो नहीं आए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1698/audio_filepath/audio.flac?Expires=1795786565&Signature=FAuYQP1Jw-1CVMC-b1wiSFKv86Ty3jZRd7B4nSrEQqbugjKEsYcKyb0Vv4DM3EtEyf6-q-GXDPYMOktKYyO4mBW2zSexHZXMNANe234nhqE3LSIqEwroVVS0DVozyOCXdfHqWlufrgaWdRM6-uQer05m9eeYsOeKsj31WoWBDe8V7PFuBURquU8rbJkDrv2bfXugsM2wBuexTlOwpKMR3nTTtIWHGYElsZa3NWbTNIpRoGISc6-FC5otrLfG-BINNSFF7JvF1Pq811Z2LlWIkz2y4pNKIyvACYmhBGKbwiVY4Nr3ZDQv7uf9Tea~7zS5ou27GV7~fO2WxYfNQKoJJQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1800,
+    "speaker": "S4259808400373915",
+    "dur": 2.458,
+    "txt": "जी अच्छा क्या से क्या चाहिए फस्ट में बोलो सर",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1800/audio_filepath/audio.flac?Expires=1795786566&Signature=CkYcrMq5sp3KXLu90V0bVAweZawFe0~~fCWY3xTA81QnZPDIA29hC5ZM3Y9xwvLL6naFhsGTf~VCC135rOv1whsFHy~ma~fOKgQSEfCrTechdYddI1s9RHO3jSV8BpzD7UMUuZZPF2vwJH2~oIyABAfaA-OCCd6fpxonokDT-Po4HCgpxz5xi~bofPsmJqdL1733u-0VnSQznBcHSKYe9c21Qf91vvM~ypGfCwGf-BVxoqTK0e79UD6egACn2a40yE2aAGho2kdYgyisIOzOcNNeinEG6V5hoxNYdmuM~qdLkxJWD6YnSU7XWSMjZxrCvYqfEv9f67Q6xmJxnNBIyw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1801,
+    "speaker": "S4259808400373915",
+    "dur": 0.93,
+    "txt": "ज़्यादा सामान है क्या भईया",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1801/audio_filepath/audio.flac?Expires=1795786566&Signature=LUMeHNQp10aAs4spSokCl3OziBNMFru3UNkeb5fJ6dRuC1SYpn5ak10PclCtPWOOJ6NCTxXtleDUDgQoK8Fr8ODvRfBNMqCWnYbMvhc~f~pkAVrG8g88bfxDAVvbNRt2WlDXE9WKRjrWsYt1L3RdFLYeFsrntuRdzwuLuOZoy0pEeXcP3wTAGkBOuKSlU81vP-aSPfnw4401P78trATPgM5giSce7oO9MeJN-rDHMDYR1~BnQTvyVkXbXWTuNOhWSq8IKlnKLwDJhPUEH09n1DvnoX9bXfXii9-5aS5QcaLuSpKChpf218Y30YHCFqgPRZwp6qgNJerq-ncAtCoIKw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1806,
+    "speaker": "S4259808400373915",
+    "dur": 0.35100000000000003,
+    "txt": "जी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1806/audio_filepath/audio.flac?Expires=1795786566&Signature=XqS-u6-JfkUnfxojmoDhsXdwFfNLYkNsZy6xKBm-s0bX2Z5DlSU89yildTRMFWAkpL1ZROVMvhoxTT7mhO3P4GC8eJMojFDXyKE~lSluqqB0LoXaPpzoLip-VUbQfrmgMOOnF8XdWOI6~xynqIEvQ1REr4EhdT~e91DtREQPxNzo95iax61R5zP1opVmQ6SG-BA29NGv54fxe8I9Iw3XGGhbQ4~YjLJOgglGJoKT60YsEajyD5fqRiwvQc1JlOzTtyl9ipHEiCHndxl4psHfJjR7Yrt11P0Hf6lPDHylpqlyXXqiEATZLlGR2vAR5uHbjgO2tnwvszUXgxJ3cz3bkw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1809,
+    "speaker": "S4259808400373915",
+    "dur": 0.929,
+    "txt": "ठीक है ब्ल्यू और",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1809/audio_filepath/audio.flac?Expires=1795786566&Signature=oVY5VFmCkQthuaw~q76i94yM~hFanVtsh9D8jW2-V8jrG9tSUbXa1AoMRLiLFef1FLTHjJsnoY8GmFZgrNHX2qVJybplQm46SuADhPKcsbfAINDaUpxJlccrHr1VfRcwKmuG6siSza05z7RjEHAzIOdQKykxKrnHmpo1njbict81TX43LZhm9o3atb9XP3Pk--h1MWkAHzgsB-CxHBwLwFTrZqwrlpn-LqytUQUh~CyYOVE3bBMRWmhuI2URnNE4gQMMItRMKcRCurHoDio1MDH3vr2tB~DJuYE594imYgtZb6kUcpbG4sQiaRit3jGJlylntz5bYeI4uRoW3tvDbA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1812,
+    "speaker": "S4259808400373915",
+    "dur": 1.312,
+    "txt": "ठीक है सर और",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1812/audio_filepath/audio.flac?Expires=1795786566&Signature=X9we8xskkREdK5Xq71Mr4gmUZqNOLb7edeI-V3jlGC9qMxuglLs-pa3VAhXHSKx6tyhpgowTEdvglYaVVQV6ePEX9RFqHwWigNG6vXJH3GwI8qRJBdOlW4z-gbBpfZyVKu4WZVWY~xVw7btccClkIBcLLp8JBsR7jhdEnSOWhQzFb0EGLnc9VOb2AwJvEeMOI1P4EDxibPnas96JCiXOPrvKkLteKIyRE~cmix~~XB9GcxXs0TtxLZt5FnrFK0JsfUmAJwJEWMK~gubVCwfZF4DK9FGHQ5gtJvHPexpXI1xVd5YPwvvP2WNJNdWmEugoucgymb85~60PKO3lyyqlgQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1813,
+    "speaker": "S4259808400373915",
+    "dur": 1.407,
+    "txt": "ठीक है सर और",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1813/audio_filepath/audio.flac?Expires=1795786566&Signature=mFxFv02p~rEctI9CwYvr942EKc66pA0V6BkgpAJQzcW394NFMnUO9g0IOluSNCGZrha7~VRT1PxTk5J5bxBtXyEnOUO~IqmZjtjBQa5tSpNTWSSKkYQNJ3It075U1OnKvhHVMu6Mq-Kxrk8395r0ZyXM8GXRBB1lU-SY6eR2JDyB-r14QDXQyyGeH9UktiRHq5-gi7GQSiUgGVhrutr-ayJFVXXWIP6JQ~49J2Pb9YnyVRMQhha2LNG-mFPTmYzZt0JbeBPXHix~X9dG9-gp9z-jOENnMIO0-xOMarPzRN~NSVNCVJMHh0VttBK-7p-7VZWzT9glmY1QAfTJwdu4tg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1816,
+    "speaker": "S4259808400373915",
+    "dur": 0.891,
+    "txt": "जी और सर",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1816/audio_filepath/audio.flac?Expires=1795786566&Signature=APZuZ7wD4CjSD27o~GAaoumnyUQUF5PqE0PAYq5uZ4~PQzkv19yID1PjJ1pAvFfbwUqWnX2QIowQ7xUrOWwo9w2LXZAxID0oWWaI8istvbnU~Nz5quYFhzlEA01YddcoMxjoP-be0U98ywl3O1NmPzO2W8Dp~M~w7mHtH5CLpO6ZpaMaMrE8iWjlEISS0TRMGOXDJphE5A1uzQdOCI7ea2fWfkNJGNrj5CLnjmo2IUn12~LSSsuvtrIuRTviMVCKqUypwJ0R3H2RUUVdeTXIkJ8HuFh~pr3Z2JLDPK~dR42oKC8z76jatxEJNcniDz0LmqaC3UTrWrajy43Uj1kbbg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1819,
+    "speaker": "S4259808400373915",
+    "dur": 4.302,
+    "txt": "अच्छा नहीं आप मतलब कुछ काम के हिसाब से लेना चाहोगे मतलब कुछ काम क्या काम कर",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1819/audio_filepath/audio.flac?Expires=1795786566&Signature=R1v6x6Dqybo9wZQWD63lpwJ~liXxyM0ZjR4I1EuJz8YNN7Jv20IDzgYmwbbyAtSKnHBwqVThG55hdT5S~gRicJj~VMiPutmJJTxYweEvJBuUco6Z6zp0~~SxQTDflClsucwQDxkJF0XwNkTsStVPonpaGAInstOYl8b2QjUVzBTfkakbfIQZnpDH2Ure80Og5SK6LmbjgHcVjlZHvO3sP1xCeZBve9a3vAND9v~qDSH3AQBWhxTZ8YF4MymjBen8VfcJF4JbAzQJkjWmRP2y3X0C9U4wVsc9D7A7ozVmS70Bos50STfKQ-rJLvlj3cTvrSAsd9VrhpG9DA0M0sPgGQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "hard",
+    "row_idx": 1823,
+    "speaker": "S4259808400373915",
+    "dur": 4.346,
+    "txt": "हाँ नहीं सर उसमें ऐसे ही जो ये नॉर्मल वाला है एक तो प्लास्टिक में हमारे पास",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1823/audio_filepath/audio.flac?Expires=1795786566&Signature=APeZmZTnrLMnfyFAhNxMgkiePDnEJ~8y-g-JzqN5yIxmYGokRWUQ2~MipVB2e-Onz-BTuTbcYhXPAPixW4fPbgr3VmnXVFJ5L8pWwi4-PMHYfftZAyWtGJdI12PCsM13-PqT7LqY7e7SsFbLIx3uExWSA6-q6SQM7lpKANYBy2KbakbrW80RbaSz81Ci-Vu3RelQEC0aguZWofWqSxN6e7GQ5FAbc6wtwaf0~2c1bUO9RAYVx4YqKPMnslVSarr7d~YmUs4Lo20pwvvVXQCRuxK2ZICXG~EsOaelNkTHmBtkezryTYR3FPM8QglGh5NKos~Z5RWk4RdIIUxM6ckrHw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1826,
+    "speaker": "S4259808400373915",
+    "dur": 2.448,
+    "txt": "तो सर एक बार मैं आपको रिपीट करता हूँ सारी",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1826/audio_filepath/audio.flac?Expires=1795786566&Signature=vd~FCdnDBH576S5SQjNmf2pr4Wn0g2T3wTF3pxQddvXnDmt6hV-TnbHD2j7geFyyAtN88beVNPJ5zr72LK~yavbNZcqhAGY-IUlS1XX8Rq95yDcFwoso2RdGVcXBlzsZMDQ5TcWuicdpECJPURzLyab9eELEdpxF4emoZPmMfu71EKDCGW8zvgUxlw-NTDjfHGtmo2f5ZcxTus5vf6k4AwnbGwTfo2N40WZgE6cDatFFPeXhg~TFSiNEoqQpcL20NIo-WvDNEItMjgo5NnNrdWZoxxewGTxVEXcACnf7vCgqd5KhEEEc5ZOlDOhJhp7UROBVm0~cTkkzc5FBUGwZ8g__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1827,
+    "speaker": "S4259808400373915",
+    "dur": 2.236,
+    "txt": "ये आपकी करीब सात आठ चीज़ें हैं",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1827/audio_filepath/audio.flac?Expires=1795786566&Signature=TiY64KQDnbBWxM15RrFGm9E3H4CQqXIsmWvLBcNONna-4UFU~HwBmQwmNM12eG3Bz6ckLxmFvQ~ZnQfAZS2x2Ds7QzOZB4qDTXGuII1pE1~KVp5~tL4ySmHotJ6nlLJeXnX3qrA3NU~RArGoHAPKg7Sjo0tpi4OH8gsVMmCBbcgtuGRL~oPu2-7~djGWLwHm9S9nu7IkgvRBmhBoB5X5iV1N3sYWNXofIAcsqxxyyk2EdryyrLQtn0p4xGTBS5BCfq467zpu0yw6SNGNjvIzNPaOAUVsj6It4VjpJic4oK4w58bgwN1TcXSx3ExAzn61FPT97PVJgl7yNy6NyMVFRQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1828,
+    "speaker": "S4259808400373915",
+    "dur": 4.095,
+    "txt": "पन्द्रह तो <unintelligible> एक मिनट बताता हूँ आपको है ना होल्ड रखिए आप",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1828/audio_filepath/audio.flac?Expires=1795786566&Signature=IB4o0LQj2egJLrf0lc0NC9ssOQ5yhw4qnFjKari59LqqMBMQuIyCWaAsQnaQI82NiCeDsTGDW714Ap~RB3-86uctkGUhimjZ-FHr6WfIDCXBB9TdAvAePH8mgpcpnqUqAkhh1lBlTK9W1EJWmVkv7SsEuWDnHXcvr5rZgPboEBghrNY1GuzHFknOgevmQD7WdroOA7C1ulO0Hbd5sIlApDumB0o1FKUILKrW8qSkZC4bkq913GReBN1firIRE2sU0Vfhvq8UYJLKQNdhxSMfvPC0SX~q0SulM1oGGapoSXT7G7KSo1NQ-wNqJQ2JSNC6-4jfF18BPd5-8slL5NnH6A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1829,
+    "speaker": "S4259808400373915",
+    "dur": 2.751,
+    "txt": "सर आपका करीब बारह सौ पचास का बिल बैठा है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1829/audio_filepath/audio.flac?Expires=1795786566&Signature=ncasSGyOk6mJGsrxIodPdzfjjEgllfbnEFtdKYkhWXIXYif2fUpTXRYOwFbR7Jvk7oT8HRNfoMHiDvdOuAMS7Zvmlvg0tV-RnJCuA~L7tDKW3zRkmjBwY6bAZ-mB2SGApn7WhkOCPFiqHX5e3g7Lmp2XfmUA4agR4LdF~Bc4Maa4VsPHeKuT191l5oSJc7hu~T~t-jtDYgF-y10fr-86q0a~5tmLgN-xrVQR8Vh3NM8jLOU~G5LVyjL-BxsnmD6PxUmyCSmZsfRZJnNKMtHdPbG1d~LhKyL-LeOWao0ADIVCF-AODceoLAkn8QcAGUGSFU~O7aL-EqlSFM-XrzMVnQ__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1830,
+    "speaker": "S4259808400373915",
+    "dur": 0.386,
+    "txt": "जी सर",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1830/audio_filepath/audio.flac?Expires=1795786566&Signature=v-wIu75cBGXSORCrTVQQpc6x-VBvmVy9Kdq8XibgUjlsoUWl59stOlzbiyaC1B8bhifxb8a8V3NRk6O2uzVC3gzfqz~Wkf-FrrbW1RjiWt708xbbBP-eK0jAOG8pspYXmU5Woj3VjOu9quL8PlXxhSLaj6zCEZWo6ou58lQcKBLkIjCRsYdcB44NvqEwwVHlCxHbEHmU0pJHHYA-FyMhOrOhB67GkCr0~QBtAzIV0mtIbwdbl5cDTHu0bXfiKQaa0ytqB9xaRI5Tjf6yMrFumuwvDi4d7PX76cKe7C0~DpiR0RwqfaWh4E~LNkB7S1iz6kGaQVqbWGu45uCbTZO6Dg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1834,
+    "speaker": "S4259808400373915",
+    "dur": 2.425,
+    "txt": "नहीं सर इतना कहाँ से हो जाएगा सर",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1834/audio_filepath/audio.flac?Expires=1795786566&Signature=HAPGLNvGgs6qkL-ul8cCzpc9-0ag-Tt4YBdtOE7lPjMMAKUTb1XynK7ZSPUeBD9CgohUiHfcmmKzxp9cfxC~e-O-SBifkFkLomQgv2yVPIRq7SMNHwYZyl12tgTS7LqvTc~BQN4kIiorytsW-eoKpxy16CZi6EMlDIe-pI6bsZgBUc~IA90Jtpbg9SchfWm331KI6oAkCgy78jh58ks4ymdr7mncX-6F9SVZ803tCA2f3eTr04IXnF7k8WPNnc8OOXmK8-Pq3CD5ALNfyOJgPaSpib9yR3grEFPrrYt-yDD9qKnfFyFRg7ObdXd5yYC-YWhl~~frQ~Ny9LZ5BW9POw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1835,
+    "speaker": "S4259808400373915",
+    "dur": 2.273,
+    "txt": "चलो आप ऐसा करो ना हमारा ना तुम्हारा ग्यारह सौ",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1835/audio_filepath/audio.flac?Expires=1795786566&Signature=qOPf9rj1MpBHd0w~aoiuMFR3nivufN9a71KESIxJyzfOLbHwAJX-xUWh1ewcg6KA4gzsJQzk1iPtQZEX6NOqmdPVtTNMpUDGKdX0eNFwXDW52-6ymNX5QEoFzWUmwAM5xJxlxgfOOuJuS3Pcbzuxh5eonB2~7xY2Jy2xkFIbrF4mtRZr7UIjVytZejv8E8m1R5FnRUnqURFa~RzmaA-7dsFVim8UGhozJJ~cIFM72ObNk07X6kKHoIEjqtPlgQH4vW9oJ-0NhZ6swKj8eI5y9U~I71vjwmFrO3VmGw7aUMrkD9XC7jR9KwVRHDjYbaxZntD6geb6oDErNHYNwo~sDg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1836,
+    "speaker": "S4259808400373915",
+    "dur": 1.791,
+    "txt": "चलो यार कोई नहीं आप ले जाओ ऐसा करो",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1836/audio_filepath/audio.flac?Expires=1795786566&Signature=iSxU3pjTvGzcB0k1G0l6P6rQSpe7rk3eaOJCfmPSZL5xzW~IPckaq70FatgIL524I9PkH6Cm4d8EBTN4wzIKsLxMc5KPWRpi9NPzteXGxMXMS4~fRMudgV4qWlAK-M8GlwWK0Gvvtk8MLGpFUrJ-i0no1m6iiHaNwl63-~LbvJtfoqUJV~ekWq78JlsJkw8d4QoMt1fOTaSqRdx5RjKRU3DY1-EkR633d4MVRrlpBmGeb7mIvfoaYJhpUX3VhphGwyFkDmz3ULh1oOoa679GbKXSLFS49EtRUsv82iG1LQh6G84ZdnWSDvjrsortCK3lRfBihDBkQXP0RKG8EsUbLA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1840,
+    "speaker": "S4259808400373915",
+    "dur": 0.642,
+    "txt": "ठीक है ठीक है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1840/audio_filepath/audio.flac?Expires=1795786566&Signature=nBYUb8X3YFUiIk2U8vZQbttDRaVrW52O3s5QHqVGu1ctQJTsk-l3mxkObfcwp~Tk3kCyzorVW1MIHJ6IKiTBOCclIplyONGJfTNqBnqAdSR3~dtESi26L-vi3jcsWgqMQ6yBuwQhSuxBN9A7OzHXW92RVrRQLyO6Fxn5zloJBpUNLBnVkqow10Bkmo8fbRwGtVyh8PPeUJTdt0mPs-dmM1k1j8sDcmYzeEdjy2DlUNj90tsJMjKTAuxMgrPC3MxiHCEsO0IiFEHPBmBJRFk0LGs8Ga8u7LOFnicoLPmqZWxxW-mCKCMOGdLokpFomSH~B7zEyrl2oxKK-ElzS~qGjw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1866,
+    "speaker": "S4257755700325892",
+    "dur": 3.178,
+    "txt": "ऐसे नहीं मिल पाएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1866/audio_filepath/audio.flac?Expires=1795786566&Signature=M8fdhLDEFh4qmxa6AiZlfWZQeUoIVN3hm2udHirztuNbgoVVCUIuw5lVvId8HOBOGiVePDfr1v~szLv7Int76XFdF3CRQWbjvjgIMDH8qIYHESuChPeEqQQoHZoLSvwhSXi7Gds-ArlqFL2a5uISIZBTPiIdfunRewZiaPoVDaqBzLn9P7EUEvhtPSoQyaXtp9tZFhITGXKVLozuMIg1N9e6S93W-UJ3rTGfEnJXCDQ0mF63pZ4MgFOD7egk5kPm2fFsrvI21fYMWlwxNFLoB6t4lJ6x7flHiZpBzD4ZZ00FLWL2lfDsC6lY6j7YEDulXcEjxP3UGAnNwtf0bjemvg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1867,
+    "speaker": "S4257755700325892",
+    "dur": 2.66,
+    "txt": "ऐसे नहीं मिल पाएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1867/audio_filepath/audio.flac?Expires=1795786566&Signature=QFTwCGhmY~uyDT0bByVgWP4T2OQAxZ~QbmWv3~jKGFgrazdtCxFC1RBA2z0pF0XNweh~V3hXgYFqWX762WEnvnaiW8hrN7~4mGU0O4nII31CEfLimHhbIG-7iV1dTbbUFBx83rOhPO3euqdKnKUnVrp7BWqwRXuy5C6ecljyvq8WqyoIRDPSeBhBkEaOmfz~98INet892VrznCUs9kbS8fZUJw-Wig3XHGJfDr3DBNsn93wGSgPuv5ySg7rNWGWyw4F4cgNR5V~-ftGjYcXlGmJJUWnnJ7cTVKrPLwXT7CEk9MGnnXRIrd-hn1FS~ny1AmJkEKYSwNoHZx-0OXoeIw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1872,
+    "speaker": "S4257755700325892",
+    "dur": 3.085,
+    "txt": "इतना नहीं मिल पाएगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1872/audio_filepath/audio.flac?Expires=1795786566&Signature=urQ0-SMDzyvqtNsSFyxy9AviGBfDsA~apWK71NWaqReL0La9eiF8BemVEI~BjsLPoofl35xjSdAffkE26l~Sf5qsf50cOeQjNQmEeIC8zY8SlDUt24zT9ZCKJk3mVOIqSv2qzaU0R8taRQbTgASdHbDSdwTahxwENXFx-XrLYHmv7LMInIGNpEHdc7ozj5aihxklF0yntA7UNXE300vjV7IjHYUFcvpgy7bqkZJeSeNDVWwShkx0d1inTTJ39wU6Hn3nLm-mafioLuAlEz~asZSdjb7YzRl7KIXsVaNWts2-rD6smsUbuvvJxL5tfbZzKSWnnw9~lvxKNrxap-9bmA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1878,
+    "speaker": "S4257755700325892",
+    "dur": 3.778,
+    "txt": "आप दस परसेंट दे देना ठीक है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1878/audio_filepath/audio.flac?Expires=1795786566&Signature=f9qoeaDZn9Kj5qU4MhyC7FQetM6GkuxJLKsfQi8czP9KGuB2Uscy8Qr3uifUMxXvtzvmiEEphcyXNKJHyfl-oSzJcm6CCHZwmZlMZHNStfuhZtDHpsxCM5CId3U6FOEPznvE4palsZqNx92Zkv45Z24yFccHVWyV-IEMTS6e-mchiQ1MV1Fmbj~EcqcZGwIE8tILWI0cDwfLOCMGbo3y2NOylY2K599gXcqyfIfSdc5Kkw6EkgpVfuzlSlo19MDxh7I7LawFCkjivgXabuz9evMw6cPNKsKBKciWk1ObC87FNmgchXHyPa93RdLZoGo3O95fqGs6vB8wrIYyu~tP9Q__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1880,
+    "speaker": "S4259332300335329",
+    "dur": 2.9450000000000003,
+    "txt": "हाँ नमस्ते आपका ब्यूटी <unintelligible>",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1880/audio_filepath/audio.flac?Expires=1795786566&Signature=PLF4Xejcv8rXuGjDUQ4N8pRa2Gy6i8vsEFVU4rTpmlSu5t6fwVsNOh6TL~SZO1DeWwtL1CBcGE7weSkF22j4kvy4wJchx~kUB59myvSkguv2pqyY-nqrTfczBpp7BvyI7yu8cWznuWdAGW8Ir3RqlFYUyXo-DcyJ8TMRD9o-IrUfw84eGLWITFOScuEsIPsuZ8t72csjevXVFy4mUTMDb3S48IgiB3g6eghMIcMOWdjPHl9VMz0SMdWtWVZTD4vz4N1VtFWBla4azju8elAt~4J56sVuR7XMCI9NOHcSTdm1x7QQi4QRHc5tDunwyyjHXqLPS2ivcXKMtlfo7En2Aw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1882,
+    "speaker": "S4259332300335329",
+    "dur": 1.4100000000000001,
+    "txt": "तो कितना चार्ज लेंगी आप",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1882/audio_filepath/audio.flac?Expires=1795786566&Signature=rbVQNVby1qdPaUkgqj7NYT~YL2PMqxLY60nIWK4PFmwqFy86fycnQR1lo8NCYj-o4N17XGQv6o37gEmSFzu4KTdFmUj6fqFeSWKffRiNkoHNL6Rx91GEZKBf3sZ9VZPd90E4l9odFAIZKpHAZXojTz9q~SXX-PyvKTTaQ2vZE2EUf4VXt0zy2Aj9HmO8tNpcd3fJUkwnVyTQOHyz16rCp62qVWWgtzZ0JqlE3tmBY2iRTcZL2GDyMk~gspTICp4VdoZIYhYQpcan4GNPprjcsBCxtysCU5aja8EShvvkEpR9HIgwWp1vFQZzPp7CKIyQeNe~zlJsNK0nFZoTHpJu7A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1883,
+    "speaker": "S4259332300335329",
+    "dur": 0.634,
+    "txt": "अच्छा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1883/audio_filepath/audio.flac?Expires=1795786566&Signature=otCIUVoNCHKEucyg3wSLrkJfh7ogWuAQKBa58~-6sviNy0csHLejxGE1rBcbXXHkyFppQHKGrkxTqbj1n3mwZog~rERZu2w7vadH06V5MrY2T-rjmjXLiUXsbN4cZxH6OoxqRyWGBugYYjEQuRccC3oLzwPACmP3PXeLr-b44ZeK0cyJcOrmwyJtB3IgFbeURhczVFcBD5g~4imdU7rbdDOUoo7dZqdFoYCOzz776ZypM6LCwmbuccRwwtRZRW8Z1vTsi83XQpCCZDizNVhdgRG1deO1XXbjg2-G~NMwXLDUaQl92RWeJWFPMkq-5bV4X0gRlVGgS4m89gkUvNAG8g__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1884,
+    "speaker": "S4259332300335329",
+    "dur": 3.04,
+    "txt": "तो हाँ कैसा मेकअप करेंगी आप",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1884/audio_filepath/audio.flac?Expires=1795786566&Signature=OXBSOUURTBlRc1zhjQBRlvYnR3Iwur~HpOx9eUZoCdpSdT6BxDncOem6HZon-NHl6tIXb0ukjXMj6GHruragaFVoVNsw02nWxMph8Rnk4kCILUO5cIp-UTZ8YcUGpZKPhqpOe7ZJ8lJjYFROuThDdiyef3760--MV0K4eT92lDeLG3yhYXZVfMsBnmwrNaX4Hh8YxVKQVeVjtHmQRR6KIjsugYP1hUaCAyUV19S7gf3eeTIhn6S~zc-Vykr9UhgIGSxk6vN-hKsRiD5JiogirLDpfcr6rqMp5HwZV4H4Scp-NS51vsKvK591ryp8WjDu-3EP~8z60ah671wcQvYFwg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1885,
+    "speaker": "S4259332300335329",
+    "dur": 1.917,
+    "txt": "लेकिन आप चार्ज बहुत ज्यादा ले रहीं हैं",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1885/audio_filepath/audio.flac?Expires=1795786566&Signature=szsNihlMLm2XyZZiQ8zRRwaFs22Qg348XiQFJ~YwRMaez3YL17E6Xod0GZJp5YiZeiHXd27lCWO4-Q5lsWfjGo-EiqtxEujnjJmZZFtn5b1AqSztkoqqwsGcoanPMIKbNXiYehF3v9nESBltzWlaMCqC84uIY-mJDcsVO2loTmxu-g~iVCkvu1q0N4xI9B-Qs8VBDY4NbdsOBOxCojK7QmlUl7puK03gQh7aJOpeH2S~khO4zmVscYMA893av-eSWoDqISLwSGs0u4gBk9k1t37txqpFfRe0UJEOodL4Ad1QhK-b57TV6IuXdRXfySGIsh-WHG3gOg7hjq1gQMwp-g__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "intr",
+    "row_idx": 1888,
+    "speaker": "S4259332300335329",
+    "dur": 4.0,
+    "txt": "तो आपके आप घर पर आएंगी कि वहाँ पर आना पड़ेगा",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1888/audio_filepath/audio.flac?Expires=1795786566&Signature=OFTC3cv2nTDASsTiDQjYBlgxuCT2mTGN7IIC3HZIXd05LFdH1FJ-~yQmwg57TtNyCn7niOgCzTIW6zz-FcZE1p5wEy4P29BWtWBWzSgZArq~A-dON~RnXB2e7YsIhRH4fZbnkk03KDxEen0WNlABTnm6JpqOVnOFmoM1jQ99H9XeLLB4tPIGAUHDVCiRH3aU-7QvTKeSb1GBSCNkJG3R5vSf9Rt8DmzpFL8dL1JwaEYdqI5LxQMJmap3b3Z0jUp3SMm08CVRAle0QU1IRakg8B51NZv4INcw4WKZBD1z9hSaADNKv3ll5y5zsqCcH31zd-7dJhDvzRwC-PTU3FLJ~A__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1890,
+    "speaker": "S4259332300335329",
+    "dur": 0.618,
+    "txt": "ठीक है",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1890/audio_filepath/audio.flac?Expires=1795786566&Signature=KTOV3bIpU2Kv1azqspF8--8ewcMqyGaGjrybxGO5AzFMP3ZXrGmLewR94JuthYY155uLsQtpc0lCexuYk421qmcH~r3CyADhgY4hU2RhaPnI7vvqjbXnzoAk-V2kbs1CIixwJ4C3o00C682tTyghx3NfbtoKDpem5hcMsRFkVPXdiOSUHV4Yibq9WgCamXsucEwhJ7z37-I5HbFDbRDRq7gIVUN9DPq88dmeCCf2l27NlWvhy3kYZ3fRUpKWun67bLZ831xhmTp6a3sqCp9jpNZ5EIHdN9ygLcO6~q8ax72XTKqIWhfjaE7kPw2vVIRtBkUBbtsMF29j~kQwsPhI-g__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1891,
+    "speaker": "S4259332300335329",
+    "dur": 1.31,
+    "txt": "ठीक है तब",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1891/audio_filepath/audio.flac?Expires=1795786566&Signature=Ro~8NOBzwsKAnjnb1FdUn07XKyDCfTXbWz~yjfo6JqojjQ~ykG1Zw5LJUygGi6t9rVEy5M-rlwgMM8Ctz3qNirS43Uz2fytiSCnJkgaW7pKKsrgP45rKwGjUoQ5W5ZCgrivw8CsgreuZ4m9BcIpU4KZ0KFN5-nhWz9Lq03oqBTgvjRRFfodHIdOO0K1yqd3mKPqLdjEE-dZzKwKe6t1LZ1giRbPpK9Y0mgMjaw6k4EI3DYbIibzEOIG~t~fZAlomf0ogVCupCGWNUqfdGk89HSsMNlCP2OOVyJxr9y3ZVfBc50oduXUK3aynrKfT8eCnf4x1IYpdhFAIAIsglfYwOg__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1894,
+    "speaker": "S4259332300335329",
+    "dur": 1.12,
+    "txt": "ठीक है चलिए ठीक",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1894/audio_filepath/audio.flac?Expires=1795786566&Signature=JB3ef5gCh98u6A2pMu9h7m~IOxl6-IvpyPNTPku5d36f8KFjCXzlm4B4f2GcAXgfQXiJVDgAmb~DcJ2VdwWtviCLRPMa1J~bQx1Dm0nMiLKfX3abhNQvipLeIMQH6CssZbAHFOtSCqQ-qvnmqbXmyKIpCf4h4hV2RFwX8y~Rf3UD19-mCckkyaUK~a-SUnS5X6S8Myzw0IbJQHN5j2c-45RfXIcC3Iiz9DfuUcCPe9knVuSpwGXP7FvhBhGdotIMhPrjEfv1YV8YkNphecl~47jX1a4kief6vAY81JKjtPktlUFXubLyoe~vdbVRbi5PgXnGubJlP-IBcMPQOYbIdA__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1895,
+    "speaker": "S4259332300335329",
+    "dur": 0.8320000000000001,
+    "txt": "ठीक है नमस्ते",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1895/audio_filepath/audio.flac?Expires=1795786566&Signature=SWzf4GK95SxNTrtXVcfJuXDVZpP~GBFZ06YaM3snhCmsCHr2zaZ3FRyMlI9Gh7rCXu0Ew8kqgJV8G3tR-Sr1xBqOwzbj1eEONJZ1qo9x-V3lrVRnumbhJIpr3RdpDl~t3lMCz8uV1Ezdl8-fi2qmTUR-UnLVeODcugTJI0W5D~~n8wgYkUOmkYL-pnzQyWMPevmi7tMFHoecv9acRKmsLA5XnpYzDWKxhMMiOSUpNMnfyXCdHr9kE3OO7HLm3iNmGZ4fez-GaBFgWT41ttjNhqxYmMIGZsmS3o5nRKKxyW9lWgGAqyQLNiSy-679cdnhD8vHOJDRiyOLtnSVUqQetw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  },
+  {
+    "type": "bc",
+    "row_idx": 1899,
+    "speaker": "S4258036900327625",
+    "dur": 3.332,
+    "txt": "हाँ जी कौन बोलिए",
+    "url": "https://datasets-server.huggingface.co/cached-assets/ai4bharat/IndicVoices/--/c96f9088f138cf89d419da7e8e643e1f05c00a87/--/hindi/train/1899/audio_filepath/audio.flac?Expires=1795786566&Signature=KSSfp9Q10LgSP-yyoyykUVnSXDyk87WG6GmlxHXHBK9ShZrEbd-EDbKMvr8pk~dkBB-exrrM38cxcFtXDBahLgY5O6w4LVucUcH7~NXYxuaMT1Q0ai6jl6IsGBo04Nh0yOL~gS9mXOXOD4dYRfR8~cWuJL9zZGFKm3yPfejaGHDqS1ozpk1XdKcpJaHgD9uXA9Xb3TuVhcOFLs954lKq3HrXo5MGM0svJh1~v3UpSJkFNL8tzxwiylFIlu92ctTGJMENztnNDqoOzu8~OlfOkvqxX6bj01mt0b6JRgRi-HQtOZA00hpQdrvx0DM0L3cDy0xRqulVZCuEVj9X8xiXsw__&Key-Pair-Id=K3C0L9WB6U5DUC"
+  }
+]

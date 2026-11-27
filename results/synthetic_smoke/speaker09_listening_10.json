@@ -1,0 +1,21 @@
+{
+  "trial_id": "speaker09_listening_10",
+  "speaker": "speaker09",
+  "trial_type": "listening",
+  "vad_onset_ms": 2412.3,
+  "vad_offset_ms": 2844.3,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "haan haan",
+  "stt_events": [
+    {
+      "time_ms": 2692.341612840766,
+      "text": "haan haan",
+      "is_final": false
+    },
+    {
+      "time_ms": 2964.25050932864,
+      "text": "haan haan",
+      "is_final": true
+    }
+  ]
+}

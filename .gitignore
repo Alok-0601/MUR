@@ -1,0 +1,30 @@
+# Murmur -- .gitignore
+
+# Real participant recordings -- NEVER commit to Git (privacy)
+data/real/
+
+# Raw Gnani API responses -- may contain sensitive audio metadata
+results/raw_gnani/
+
+# Event logs and results -- derived from real recordings, not for public repos
+results/events/
+results/benchmark_results.json
+results/stress_test_results.json
+
+# Charts (regenerated from results)
+results/charts/
+
+# Python bytecode
+*.pyc
+__pycache__/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor/OS files
+.DS_Store
+Thumbs.db
+*.swp

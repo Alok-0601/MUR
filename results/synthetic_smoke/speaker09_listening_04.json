@@ -1,0 +1,21 @@
+{
+  "trial_id": "speaker09_listening_04",
+  "speaker": "speaker09",
+  "trial_type": "listening",
+  "vad_onset_ms": 1874.1,
+  "vad_offset_ms": 2472.4,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "theek hai",
+  "stt_events": [
+    {
+      "time_ms": 2154.080686359644,
+      "text": "theek hai",
+      "is_final": false
+    },
+    {
+      "time_ms": 2592.3787585277987,
+      "text": "theek hai",
+      "is_final": true
+    }
+  ]
+}

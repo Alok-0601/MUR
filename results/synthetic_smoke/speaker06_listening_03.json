@@ -1,0 +1,21 @@
+{
+  "trial_id": "speaker06_listening_03",
+  "speaker": "speaker06",
+  "trial_type": "listening",
+  "vad_onset_ms": 2880.5,
+  "vad_offset_ms": 3390.6,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "achha",
+  "stt_events": [
+    {
+      "time_ms": 3160.5318536715686,
+      "text": "achha",
+      "is_final": false
+    },
+    {
+      "time_ms": 3510.591837430338,
+      "text": "achha",
+      "is_final": true
+    }
+  ]
+}

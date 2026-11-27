@@ -1,0 +1,26 @@
+{
+  "trial_id": "speaker07_interrupt_05",
+  "speaker": "speaker07",
+  "trial_type": "interrupt",
+  "vad_onset_ms": 3059.4,
+  "vad_offset_ms": 4165.7,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "wait hold on",
+  "stt_events": [
+    {
+      "time_ms": 3309.4,
+      "text": "wait",
+      "is_final": false
+    },
+    {
+      "time_ms": 3569.4,
+      "text": "wait hold",
+      "is_final": false
+    },
+    {
+      "time_ms": 3829.4,
+      "text": "wait hold on",
+      "is_final": true
+    }
+  ]
+}

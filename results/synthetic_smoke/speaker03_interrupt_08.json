@@ -1,0 +1,31 @@
+{
+  "trial_id": "speaker03_interrupt_08",
+  "speaker": "speaker03",
+  "trial_type": "interrupt",
+  "vad_onset_ms": 2823.4,
+  "vad_offset_ms": 4199.7,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "nahi abhi nahi karna",
+  "stt_events": [
+    {
+      "time_ms": 3073.4,
+      "text": "nahi",
+      "is_final": false
+    },
+    {
+      "time_ms": 3333.4,
+      "text": "nahi abhi",
+      "is_final": false
+    },
+    {
+      "time_ms": 3593.4,
+      "text": "nahi abhi nahi",
+      "is_final": false
+    },
+    {
+      "time_ms": 3853.4,
+      "text": "nahi abhi nahi karna",
+      "is_final": true
+    }
+  ]
+}

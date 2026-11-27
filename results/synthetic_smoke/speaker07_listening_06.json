@@ -1,0 +1,21 @@
+{
+  "trial_id": "speaker07_listening_06",
+  "speaker": "speaker07",
+  "trial_type": "listening",
+  "vad_onset_ms": 3930.9,
+  "vad_offset_ms": 4327.7,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "sahi hai",
+  "stt_events": [
+    {
+      "time_ms": 4210.94012314063,
+      "text": "sahi hai",
+      "is_final": false
+    },
+    {
+      "time_ms": 4447.691850527926,
+      "text": "sahi hai",
+      "is_final": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "trial_id": "speaker06_hard_04",
+  "speaker": "speaker06",
+  "trial_type": "hard",
+  "vad_onset_ms": 4321.0,
+  "vad_offset_ms": 6121.0,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "achha lekin payment fail hui toh kya hoga",
+  "stt_events": [
+    {
+      "time_ms": 4641.0,
+      "text": "achha",
+      "is_final": false
+    },
+    {
+      "time_ms": 5171.0,
+      "text": "achha lekin payment fail hui toh",
+      "is_final": false
+    },
+    {
+      "time_ms": 5721.0,
+      "text": "achha lekin payment fail hui toh kya hoga",
+      "is_final": true
+    }
+  ]
+}

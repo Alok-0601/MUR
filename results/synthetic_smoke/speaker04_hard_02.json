@@ -1,0 +1,26 @@
+{
+  "trial_id": "speaker04_hard_02",
+  "speaker": "speaker04",
+  "trial_type": "hard",
+  "vad_onset_ms": 5054.7,
+  "vad_offset_ms": 6754.7,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "theek hai par ek sawal hai mera",
+  "stt_events": [
+    {
+      "time_ms": 5404.7,
+      "text": "theek hai",
+      "is_final": false
+    },
+    {
+      "time_ms": 5854.7,
+      "text": "theek hai par ek sawal hai",
+      "is_final": false
+    },
+    {
+      "time_ms": 6354.7,
+      "text": "theek hai par ek sawal hai mera",
+      "is_final": true
+    }
+  ]
+}

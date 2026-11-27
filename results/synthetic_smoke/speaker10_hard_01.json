@@ -1,0 +1,26 @@
+{
+  "trial_id": "speaker10_hard_01",
+  "speaker": "speaker10",
+  "trial_type": "hard",
+  "vad_onset_ms": 5486.3,
+  "vad_offset_ms": 7136.3,
+  "duration_ms": 13000.0,
+  "ground_truth_transcript": "haan lekin ruko mujhe bill check karna hai",
+  "stt_events": [
+    {
+      "time_ms": 5786.3,
+      "text": "haan",
+      "is_final": false
+    },
+    {
+      "time_ms": 6236.3,
+      "text": "haan lekin ruko",
+      "is_final": false
+    },
+    {
+      "time_ms": 6736.3,
+      "text": "haan lekin ruko mujhe bill check karna hai",
+      "is_final": true
+    }
+  ]
+}
